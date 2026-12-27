@@ -1,0 +1,315 @@
+{
+  "uvod": [
+    {
+      "tko": null,
+      "zvuk": "zvakanje",
+      "slika": "portret-jelen",
+      "naslov": "Jelen broj 7",
+      "tekst": "(Jelen pristojno priđe, nakloni se i pojede Matinu kartu za brod.)"
+    },
+    {
+      "tko": "mate",
+      "tekst": "Moja karta! Za brod! Iz Hong Konga!"
+    },
+    {
+      "tko": "ryo",
+      "tekst": "Je li se prvo naklonio?"
+    },
+    {
+      "tko": "mate",
+      "tekst": "Je, ali..."
+    },
+    {
+      "tko": "ryo",
+      "tekst": "Onda je sve bilo po propisu."
+    },
+    {
+      "tko": "ryo",
+      "tekst": "I nije ju pojeo do kraja. Kod broja 7 to znači da su počeli pregovori. Pregovara čuvarica Midori, na kraju parka."
+    }
+  ],
+  "mama": {
+    "citav": [
+      {
+        "tko": "mate",
+        "tekst": "U Nari, mama. Jesam, rezance. Kulen je čitav, ali karta za brod baš i nije."
+      },
+      {
+        "tko": null,
+        "zvuk": "grgljanje",
+        "tekst": "(Iza mamina glasa netko dugo srkne, a mirni ženski glas kaže: \"Ispočetka.\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, tko to srče?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Juha. Vruća je."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A tko je rekao \"ispočetka\"?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Isto juha. Ajde, moram, noge su mi utrnule!"
+      }
+    ],
+    "nacet": [
+      {
+        "tko": "mate",
+        "tekst": "U Nari, mama. Jesam. Kulen je... vitak kao jelen."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Kulen nije jelen, Mate. Jelen naraste natrag."
+      },
+      {
+        "tko": null,
+        "zvuk": "grgljanje",
+        "tekst": "(Iza mamina glasa netko dugo srkne, a mirni ženski glas kaže: \"Ispočetka.\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, tko je rekao \"ispočetka\"?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Juha. Ajde, moram, noge su mi utrnule!"
+      }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Kupi juhu s rezancima",
+      "prizor": "Juhu je pojeo sam, pred\ntrinaest svjedoka s rogovima.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Složi kekse za Nanu",
+      "prizor": "Toranj od keksa stoji ravno.\nJeleni su stali u red.",
+      "poslije": [
+        {
+          "tko": "nana",
+          "tekst": "Pravi arhitekt! Šteta što će zgrada biti pojedena. Evo ti tisuću jena. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji u travi iza hrama",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-nara",
+          "naslov": "Suvenir: drveni jelen",
+          "tekst": "Kad ga gurneš, nakloni se. Mate mu se zasad svaki put naklonio natrag."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Iza parka čeka te lokalni vlak.",
+    "kreni": "Kreni kroz park",
+    "scena": [
+      {
+        "tko": "midori",
+        "tekst": "Kad ti jelen stane na put, nakloni se. Tko se ne nakloni, ostane bez džepa."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A oni iza mene?"
+      },
+      {
+        "tko": "midori",
+        "tekst": "Oni se ne klanjaju. Oni su samo gladni. Trči!"
+      },
+      {
+        "tko": null,
+        "slika": "portret-jozo",
+        "naslov": "Sir Jozo",
+        "tekst": "(Sir Jozo se za vježbu nakloni prvi. Trava mu se nakloni natrag.)"
+      }
+    ]
+  },
+  "likovi": {
+    "ryo": {
+      "uputa": "Razgovaraj s redovnikom Ryom",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Kako ste tako mirni uz ovoliko jelena?"
+        },
+        {
+          "tko": "ryo",
+          "tekst": "Prije trideset godina pojeli su mi sandale. Otada hodam sporije i više vidim."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A što vidite?"
+        },
+        {
+          "tko": "ryo",
+          "tekst": "Uglavnom jelene."
+        },
+        {
+          "tko": "ryo",
+          "tekst": "Čaj? Samo ga drži visoko. Jednom sam natočio i jelenu, pa je ostao do proljeća."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "ryo",
+          "tekst": "Tvoj kulen je potpuno smiren. Meni je za to trebalo trideset godina."
+        }
+      ]
+    },
+    "nana": {
+      "uputa": "Razgovaraj s Nanom",
+      "prvi": [
+        {
+          "tko": "nana",
+          "tekst": "Keksi za jelene! Bez šećera, bez soli i bez okusa!"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Smiju li ih jesti ljudi?"
+        },
+        {
+          "tko": "nana",
+          "tekst": "Smiju. Jednom."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A zašto se svi jeleni klanjaju?"
+        },
+        {
+          "tko": "nana",
+          "tekst": "Naučili su da za naklon dobiju keks. Tako nas dresiraju već stoljećima."
+        },
+        {
+          "tko": "nana",
+          "tekst": "Čula sam da je broj 7 izazvao tvoj kulen na utrku. Pobjednik jede gubitnika."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Pa jeleni ne jedu meso!"
+        },
+        {
+          "tko": "nana",
+          "tekst": "Zato se i kladi tako hrabro."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "nana",
+          "tekst": "Kad im se klanjaš, gledaj u pod. Kad se oni klanjaju, gledaj u svoje džepove."
+        }
+      ]
+    },
+    "midori": {
+      "uputa": "Razgovaraj s čuvaricom Midori",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "To je jedina karta za jedini brod!"
+        },
+        {
+          "tko": "midori",
+          "tekst": "Broj 7 to razumije. Zato je i digao cijenu."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Što hoće?"
+        },
+        {
+          "tko": "midori",
+          "tekst": "Zamjenu. Jednom je turistu uzeo hlače. Vratio ih je, ali uz uvjete."
+        },
+        {
+          "tko": "midori",
+          "tekst": "Prima špagu, četkanje i kekse. Novac pojede, pa ga radije ne nudi."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "midori",
+          "tekst": "Broj 7 još drži kartu. Izgleda da mu se Hong Kong sviđa."
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Daj mu špagu s kulena",
+          "prizor": "Špaga miriše na kulen, pa je\nza njom otišao i komad kulena.",
+          "poslije": [
+            {
+              "tko": "midori",
+              "tekst": "Broj 7 je zadovoljan. Vratio ti je kartu. Uglavnom."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Ovdje piše samo HONG."
+            },
+            {
+              "tko": "midori",
+              "tekst": "KONG je odnijelo krdo, na drugi kraj parka. Javi mi kad si spreman po njega."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Očetkaj cijelo krdo",
+          "prizor": "Jelena je tisuću i dvjesto.\nBroj 7 je na red došao triput.",
+          "poslije": [
+            {
+              "tko": "midori",
+              "tekst": "Ovako sjajni nisu bili ni na razglednici. Evo ti karta."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Ovdje piše samo HONG."
+            },
+            {
+              "tko": "midori",
+              "tekst": "KONG je odnijelo krdo, na drugi kraj parka. Javi mi kad si spreman po njega."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Kupi mu hrpu keksa",
+          "prizor": "Broj 7 prima samo cijele kekse.\nPolomljene prima isto.",
+          "poslije": [
+            {
+              "tko": "midori",
+              "tekst": "Dogovor je pao. Broj 7 ti vraća kartu i dva mrvljena keksa."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Ovdje piše samo HONG."
+            },
+            {
+              "tko": "midori",
+              "tekst": "KONG je odnijelo krdo, na drugi kraj parka. Javi mi kad si spreman po njega."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "midori",
+              "tekst": "Samo razmisli. On će zasad žvakati polako."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "midori",
+          "tekst": "Drugi kraj parka, ravno pa kroz krdo. Jesi li spreman?"
+        }
+      ],
+      "obavijest": "Imaš pola karte, a pola je kod krda.\nJavi se Midori kad si spreman."
+    }
+  }
+}

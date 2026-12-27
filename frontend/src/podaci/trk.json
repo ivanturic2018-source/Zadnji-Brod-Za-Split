@@ -1,0 +1,140 @@
+{
+  "brzina": 104,
+  "kraj": 2830,
+  "pocetak": {
+    "ime": "Razglas",
+    "tekst": "Brod za Split, gat 13. Zadnji poziv. Stvarno zadnji."
+  },
+  "pocetakKasno": {
+    "ime": "Razglas",
+    "tekst": "Brod za Split upravo je isplovio. Trčanje je i dalje dopušteno."
+  },
+  "susreti": [
+    {
+      "x": 290,
+      "likovi": [
+        "haruka",
+        "fumiko",
+        "sato"
+      ],
+      "tekst": "Snimam! Ovaj put trči i čovjek!"
+    },
+    {
+      "x": 468,
+      "likovi": [
+        "reika",
+        "trener"
+      ],
+      "tekst": "Gume su ti meke! To je dobro! Samo ne koči!"
+    },
+    {
+      "x": 646,
+      "likovi": [
+        "emi",
+        "daichi",
+        "hana"
+      ],
+      "tekst": "Nakon Fujija ovo je ravnica! Samo diši!"
+    },
+    {
+      "x": 824,
+      "likovi": [
+        "sayuri",
+        "kenji",
+        "taro"
+      ],
+      "tekst": "Bez žurbe. Ali malo brže."
+    },
+    {
+      "x": 1002,
+      "likovi": [
+        "midori",
+        "ryo",
+        "nana"
+      ],
+      "tekst": "Jelen broj 7 te pozdravlja! Kartu ti neće vratiti!"
+    },
+    {
+      "x": 1180,
+      "likovi": [
+        "ren",
+        "yuka",
+        "ono"
+      ],
+      "tekst": "Cijeli red navija za tebe! Redom!"
+    },
+    {
+      "x": 1358,
+      "likovi": [
+        "robot",
+        "wei",
+        "lan",
+        "bo"
+      ],
+      "tekst": "Statistički gledano, stižete. Mašem!"
+    },
+    {
+      "x": 1536,
+      "likovi": [
+        "zhao",
+        "hu",
+        "dong"
+      ],
+      "tekst": "Ja sam već bila na kraju. Vratila sam se po tebe!"
+    },
+    {
+      "x": 1714,
+      "likovi": [
+        "mei",
+        "fen",
+        "shi"
+      ],
+      "tekst": "Slijeva! Napokon netko trči sa mnom!"
+    },
+    {
+      "x": 1892,
+      "likovi": [
+        "guo",
+        "su",
+        "jin"
+      ],
+      "tekst": "Predmet 8001 je u bijegu! Samo naprijed!"
+    },
+    {
+      "x": 2070,
+      "likovi": [
+        "ping",
+        "tao",
+        "rong"
+      ],
+      "tekst": "(šapatom) Trči! Knedla spava, ali navija!"
+    },
+    {
+      "x": 2248,
+      "likovi": [
+        "chen",
+        "yan",
+        "luo"
+      ],
+      "tko": "luo",
+      "tekst": "Slikam te! Ispast ćeš kao mrlja, ali brza!"
+    },
+    {
+      "x": 2426,
+      "likovi": [
+        "hrkac"
+      ],
+      "tekst": "Hrrrr... pšššš... (I ovdje je stigao prvi.)"
+    },
+    {
+      "x": 2604,
+      "likovi": [
+        "mok",
+        "kit",
+        "lok"
+      ],
+      "tekstKasno": "Brod je otišao. Papiri su vam, nažalost, i dalje u redu.",
+      "tekst": "Papiri su u redu! Trčanje je besplatno!"
+    }
+  ]
+}

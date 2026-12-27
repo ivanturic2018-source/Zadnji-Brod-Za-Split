@@ -1,0 +1,130 @@
+{
+  "pocetak": {
+    "minute": 0,
+    "novac": 20,
+    "energija": 100,
+    "kulen": 100
+  },
+  "polazakMinuta": 540,
+  "rok": 3540,
+  "noviRok": 3660,
+  "prviDan": {
+    "dan": 8,
+    "mjesec": 1
+  },
+  "dobaDana": [
+    {
+      "od": 0,
+      "doba": "noc"
+    },
+    {
+      "od": 390,
+      "doba": "zora"
+    },
+    {
+      "od": 480,
+      "doba": "dan"
+    },
+    {
+      "od": 960,
+      "doba": "zalazak"
+    },
+    {
+      "od": 1050,
+      "doba": "noc"
+    }
+  ],
+  "hodanje": {
+    "hod": 62,
+    "trk": 118
+  },
+  "san": {
+    "minute": 180,
+    "energija": 40
+  },
+  "radnje": {
+    "osnovno": {
+      "minute": 30
+    },
+    "A": {
+      "minute": 10,
+      "energija": -5,
+      "kulen": -11
+    },
+    "B": {
+      "minute": 40,
+      "energija": -20
+    },
+    "C": {
+      "minute": 20,
+      "energija": -10,
+      "novac": -8
+    },
+    "razgovor": {
+      "minute": 5
+    },
+    "mama": {
+      "minute": 5
+    },
+    "posao": {
+      "minute": 20,
+      "energija": -5,
+      "novac": 10
+    },
+    "posaoLose": {
+      "minute": 20,
+      "energija": -5,
+      "novac": 5
+    },
+    "hrana": {
+      "minute": 5,
+      "energija": 15,
+      "novac": -2
+    }
+  },
+  "miniIgre": {
+    "odlicno": {
+      "energija": 10
+    },
+    "prolaz": {
+      "minute": 10
+    },
+    "lose": {
+      "minute": 25,
+      "energija": -10
+    }
+  },
+  "drijemezUVoznji": {
+    "energija": 10
+  },
+  "bodovi": {
+    "postotakKulena": 10,
+    "minutaRanije": 2,
+    "najviseMinuta": 300,
+    "suvenir": 50,
+    "mamaPoziv": 25,
+    "odlicnaMiniIgra": 50,
+    "najvise": 3200
+  },
+  "bezMaminaPoziva": [
+    "hong-kong"
+  ],
+  "kina": {
+    "od": "sangaj",
+    "pomak": -60
+  },
+  "voznje": {
+    "tokio": 25,
+    "drift": 70,
+    "fuji": 170,
+    "kyoto": 45,
+    "nara": 50,
+    "osaka": 480,
+    "sangaj": 260,
+    "peking": 70,
+    "zid": 200,
+    "xian": 300,
+    "chengdu": 330,
+    "guilin": 190
+  }
+}

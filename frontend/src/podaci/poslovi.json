@@ -1,0 +1,438 @@
+{
+  "zajednicko": {
+    "kreni": "Ajmo",
+    "kasnije": "Ne sad",
+    "preostalo": "Još {sekundi} s",
+    "uspjeh": "Uspjelo!",
+    "neuspjeh": "Nije baš uspjelo."
+  },
+  "tokio": {
+    "upute": "Lijevo, dolje i desno šalju limenku u stupac njezine boje.\nSloži ih barem {cilj} prije nego što istekne vrijeme.",
+    "uputeDodir": "Dodirni stupac u boji limenke ili gumb za tu stranu.\nSloži ih barem {cilj} prije nego što istekne vrijeme.",
+    "gumbi": [
+      "lijevo",
+      "dolje",
+      "desno"
+    ],
+    "trajanje": 14,
+    "cilj": 11,
+    "ukupno": 18,
+    "brojac": "Limenke: {broj} / {cilj}",
+    "pad": 0.22,
+    "zbunjen": 0.55,
+    "lakse": {
+      "cilj": 8,
+      "zbunjen": 0.3
+    },
+    "neuspjeh": {
+      "prizor": "Tko pritisne čaj, sada dobije juhu.\nNitko se zasad nije požalio.",
+      "poslije": [
+        {
+          "tko": "fumiko",
+          "tekst": "Zanimljiv raspored. Evo ti petsto jena. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  },
+  "drift": {
+    "upute": "Naizmjence lijevo i desno brišu blato. Kad guma zasja, E je šalje\ndalje. Obriši ih barem {cilj} prije nego što istekne vrijeme.",
+    "uputeDodir": "Trljaj gumu prstom ili gumbima lijevo i desno. Kad zasja, dodirni\nje ili pritisni E. Obriši ih barem {cilj} na vrijeme.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "radnja"
+    ],
+    "trajanje": 15,
+    "cilj": 6,
+    "ukupno": 10,
+    "brojac": "Gume: {broj} / {cilj}",
+    "poteza": {
+      "od": 4,
+      "do": 8
+    },
+    "odlazi": 0.35,
+    "lakse": {
+      "cilj": 4,
+      "poteza": {
+        "od": 3,
+        "do": 6
+      }
+    },
+    "neuspjeh": {
+      "prizor": "Gume su sada blatne ravnomjerno.\nTo je isto neka vrsta reda.",
+      "poslije": [
+        {
+          "tko": "reika",
+          "tekst": "Nazvat ćemo to zaštitnim slojem. Evo ti petsto jena. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  },
+  "fuji": {
+    "upute": "Drži desno i guraj snijeg. Hrpa pred lopatom raste i usporava te,\npa je na E prebaci u stranu. Očisti barem {cilj} metara.",
+    "uputeDodir": "Drži gumb desno i guraj snijeg. Hrpa raste i usporava te,\npa je gumbom E prebaci u stranu. Očisti barem {cilj} metara.",
+    "gumbi": [
+      "desno",
+      "radnja"
+    ],
+    "trajanje": 15,
+    "cilj": 30,
+    "ukupno": 45,
+    "brojac": "Očišćeno: {broj} / {cilj} m",
+    "brzina": 64,
+    "raste": 0.016,
+    "otpor": 1.5,
+    "najvise": 1.6,
+    "baca": 0.22,
+    "bacaHrpu": 0.32,
+    "lakse": {
+      "cilj": 22,
+      "raste": 0.012
+    },
+    "neuspjeh": {
+      "prizor": "Put je čist do pola.\nDruga polovica ima svoj karakter.",
+      "poslije": [
+        {
+          "tko": "hana",
+          "tekst": "Do pola je već pola. Evo ti petsto jena. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  },
+  "kyoto": {
+    "upute": "Strelicama vodi metlu i guraj lišće s pijeska, preko bilo kojeg\nruba. Pometi barem {cilj} listova prije nego što istekne vrijeme.",
+    "uputeDodir": "Prstom ili križem vodi metlu i guraj lišće preko ruba vrta.\nPometi barem {cilj} listova prije nego što istekne vrijeme.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore",
+      "dolje",
+      "koso"
+    ],
+    "trajanje": 15,
+    "cilj": 12,
+    "ukupno": 18,
+    "brojac": "Lišće: {broj} / {cilj}",
+    "brzina": 150,
+    "lakse": {
+      "cilj": 8,
+      "brzina": 170
+    },
+    "neuspjeh": {
+      "prizor": "Lišće je sada ravnomjerno raspoređeno.\nVrt izgleda kao jesen.",
+      "poslije": [
+        {
+          "tko": "kenji",
+          "tekst": "Zanimljivo. Pomeo si mir, a ostavio lišće. Evo ti petsto jena. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  },
+  "nara": {
+    "upute": "Keks klizi lijevo-desno. Pritisni E da padne točno na toranj.\nSloži ih barem {cilj} prije nego što istekne vrijeme.",
+    "uputeDodir": "Keks klizi lijevo-desno. Dodirni zaslon da padne na toranj.\nSloži ih barem {cilj} prije nego što istekne vrijeme.",
+    "gumbi": [
+      "radnja"
+    ],
+    "trajanje": 15,
+    "cilj": 8,
+    "ukupno": 14,
+    "brojac": "Keksi: {broj} / {cilj}",
+    "brzina": 150,
+    "ubrzanje": 4,
+    "dopusteno": 13,
+    "pada": 0.22,
+    "lakse": {
+      "cilj": 6,
+      "brzina": 115,
+      "dopusteno": 17
+    },
+    "neuspjeh": {
+      "prizor": "Toranj je pao na jelene.\nJeleni se nisu žalili.",
+      "poslije": [
+        {
+          "tko": "nana",
+          "tekst": "Barem se nitko nije mučio s penjanjem. Evo ti petsto jena. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  },
+  "osaka": {
+    "upute": "U ruci držiš jednu narudžbu. Lijevo i desno dođi do gosta koji\nbaš nju traži i pritisni E. Dostavi ih barem {cilj}.",
+    "uputeDodir": "U ruci držiš jednu narudžbu. Dodirni gosta koji baš nju traži,\nili dođi do njega i pritisni E. Dostavi ih barem {cilj}.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "radnja"
+    ],
+    "trajanje": 15,
+    "cilj": 9,
+    "ukupno": 14,
+    "brojac": "Dostavljeno: {broj} / {cilj}",
+    "brzina": 210,
+    "zbunjen": 0.55,
+    "predah": 0.18,
+    "lakse": {
+      "cilj": 6,
+      "brzina": 240,
+      "zbunjen": 0.3
+    },
+    "neuspjeh": {
+      "prizor": "Svatko je dobio nešto.\nNitko nije dobio svoje.",
+      "poslije": [
+        {
+          "tko": "yuka",
+          "tekst": "Barem su se svi za stolovima upoznali. Evo ti petsto jena. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  },
+  "sangaj": {
+    "upute": "Kutije dolaze na tri trake. Gore i dolje biraš traku, a na E\nzalijepiš etiketu kad je kutija pod pečatom. Treba ih {cilj}.",
+    "uputeDodir": "Kutije dolaze na tri trake. Dodirni kutiju dok prolazi kroz\nosvijetljeno polje i dobit će etiketu. Treba ih barem {cilj}.",
+    "gumbi": [
+      "gore",
+      "dolje",
+      "radnja"
+    ],
+    "trajanje": 15,
+    "cilj": 10,
+    "ukupno": 16,
+    "brojac": "Etikete: {broj} / {cilj}",
+    "brzina": 88,
+    "razmak": 0.72,
+    "polje": 17,
+    "lakse": {
+      "cilj": 7,
+      "brzina": 70,
+      "polje": 22
+    },
+    "neuspjeh": {
+      "prizor": "Etikete su na podu, na traci i na Mati.\nNa kutijama ih je najmanje.",
+      "poslije": [
+        {
+          "tko": "bo",
+          "tekst": "Tajanstvene kutije se isto prodaju. Evo ti četrdeset juana. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  },
+  "peking": {
+    "upute": "Drži E i vuci špagu, pa se zmaj diže. Kad zapuše, pusti, jer\nšpaga puca! Digni ga barem na {cilj} metara.",
+    "uputeDodir": "Drži gumb E ili zaslon i vuci špagu, pa se zmaj diže. Kad zapuše,\npusti, jer špaga puca! Digni ga barem na {cilj} metara.",
+    "gumbi": [
+      "radnja"
+    ],
+    "trajanje": 15,
+    "cilj": 45,
+    "ukupno": 60,
+    "brojac": "Visina: {broj} / {cilj} m",
+    "dize": 7.6,
+    "tone": 2.2,
+    "zateze": 46,
+    "popusta": 62,
+    "zapuh": {
+      "jacina": 74,
+      "svakih": {
+        "od": 1.6,
+        "do": 2.8
+      },
+      "traje": 0.8
+    },
+    "lakse": {
+      "cilj": 32,
+      "zateze": 36,
+      "zapuh": {
+        "jacina": 52,
+        "svakih": {
+          "od": 2,
+          "do": 3.2
+        },
+        "traje": 0.7
+      }
+    },
+    "neuspjeh": {
+      "prizor": "Zmaj je sletio na tuđi krov.\nKaže da mu je tamo lijepo.",
+      "poslije": [
+        {
+          "tko": "hu",
+          "tekst": "Nije pao, odmara se. Evo ti četrdeset juana. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  },
+  "zid": {
+    "upute": "Koliko je opeka na hrpi? Strelicom lijevo, dolje ili desno\nodaberi pločicu s točnim brojem. Treba barem {cilj} točnih hrpa.",
+    "uputeDodir": "Koliko je opeka na hrpi? Dodirni pločicu s točnim brojem.\nTreba ti barem {cilj} točno izbrojanih hrpa.",
+    "gumbi": [],
+    "trajanje": 15,
+    "cilj": 5,
+    "ukupno": 10,
+    "brojac": "Točno: {broj} / {cilj}",
+    "opeka": {
+      "od": 4,
+      "do": 10
+    },
+    "predah": 0.3,
+    "kazna": 0.9,
+    "lakse": {
+      "cilj": 4,
+      "opeka": {
+        "od": 3,
+        "do": 8
+      }
+    },
+    "neuspjeh": {
+      "prizor": "Mate je brojao opeke,\na opeke su izbrojale Matu.",
+      "poslije": [
+        {
+          "tko": "shi",
+          "tekst": "Fali ih sto. Ili je sto previše. Evo ti četrdeset juana. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  },
+  "xian": {
+    "upute": "Naizmjence lijevo i desno razvlačiš tijesto. Kad je crta u zelenom,\nna E ga presavij: rezanaca je duplo više. Treba ih {cilj}.",
+    "uputeDodir": "Naizmjence dodiruj lijevu i desnu ruku. Kad je crta u zelenom,\ndodirni tijesto da ga presaviješ. Treba {cilj} rezanaca.",
+    "gumbi": [],
+    "trajanje": 15,
+    "cilj": 32,
+    "ukupno": 128,
+    "brojac": "Rezanci: {broj} / {cilj}",
+    "potez": {
+      "od": 13,
+      "do": 19
+    },
+    "steze": 9,
+    "zeleno": {
+      "od": 72,
+      "do": 93
+    },
+    "predah": 0.35,
+    "puklo": 0.9,
+    "lakse": {
+      "cilj": 16,
+      "zeleno": {
+        "od": 66,
+        "do": 95
+      },
+      "steze": 6
+    },
+    "neuspjeh": {
+      "prizor": "Tijesto je puklo, zapelo i odletjelo.\nRezanac je na lampi.",
+      "poslije": [
+        {
+          "tko": "jin",
+          "tekst": "Ovo više nije rezanac, ovo je remen. Evo ti četrdeset juana. Po maminom tečaju to je pet."
+        }
+      ]
+    },
+    "natpisi": {
+      "puklo": "Puklo!",
+      "rano": "Još malo!"
+    }
+  },
+  "chengdu": {
+    "upute": "Bambus na ramenu se naginje. Strelicama lijevo i desno guraj ga\nnatrag u sredinu i donesi pandi barem {cilj} štapova.",
+    "uputeDodir": "Bambus na ramenu se naginje. Drži lijevi ili desni gumb, vrati\nga u sredinu i donesi pandi barem {cilj} štapova.",
+    "gumbi": [
+      "lijevo",
+      "desno"
+    ],
+    "trajanje": 15,
+    "cilj": 7,
+    "ukupno": 12,
+    "brojac": "Bambus: {broj} / {cilj}",
+    "prevrce": 5.2,
+    "ispravlja": 7.5,
+    "koci": 1.5,
+    "nalet": {
+      "jacina": 0.9,
+      "svakih": {
+        "od": 1,
+        "do": 2
+      }
+    },
+    "granica": 0.5,
+    "klizi": 0.34,
+    "lakse": {
+      "cilj": 5,
+      "prevrce": 3.6,
+      "nalet": {
+        "jacina": 0.65,
+        "svakih": {
+          "od": 1.3,
+          "do": 2.4
+        }
+      }
+    },
+    "neuspjeh": {
+      "prizor": "Bambus je na stazi, u potoku i na krovu.\nPande su pošle za njim, kao na izletu.",
+      "poslije": [
+        {
+          "tko": "ping",
+          "tekst": "Pronašle su ga same. Prvi put da su prošetale. Evo ti četrdeset juana. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  },
+  "guilin": {
+    "upute": "Svaki čvor ima strelicu. Pritisni istu strelicu na tipkovnici i\nčvor popusti. Raspetljaj ih barem {cilj} prije kraja vremena.",
+    "uputeDodir": "Svaki čvor ima strelicu. Pritisni gumb s istim smjerom i čvor\npopusti. Raspetljaj ih barem {cilj} prije kraja vremena.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore",
+      "dolje"
+    ],
+    "trajanje": 15,
+    "cilj": 14,
+    "ukupno": 30,
+    "brojac": "Čvorovi: {broj} / {cilj}",
+    "poMrezi": 5,
+    "zapetljan": 0.55,
+    "novaMreza": 0.4,
+    "lakse": {
+      "cilj": 9,
+      "zapetljan": 0.35
+    },
+    "neuspjeh": {
+      "prizor": "Mreža ima više čvorova nego prije.\nJedan od njih je Mate.",
+      "poslije": [
+        {
+          "tko": "chen",
+          "tekst": "Mreža te ulovila poštenije nego ikoja riba. Evo ti četrdeset juana. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  },
+  "hong-kong": {
+    "upute": "Namotaj konop oko bitve: strelice pritišći ukrug, redom gore,\ndesno, dolje, lijevo. Treba {cilj} namotaja, a brod stalno vuče!",
+    "uputeDodir": "Namotaj konop: kruži prstom oko bitve ili gumbe pritišći ukrug,\nu smjeru kazaljke. Treba {cilj} namotaja, a brod stalno vuče!",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "gore",
+      "dolje"
+    ],
+    "trajanje": 15,
+    "cilj": 8,
+    "ukupno": 16,
+    "brojac": "Namotaji: {broj} / {cilj}",
+    "popusta": 0.85,
+    "lakse": {
+      "cilj": 5,
+      "popusta": 1.4
+    },
+    "neuspjeh": {
+      "prizor": "Konop je oko bitve, oko Mate\ni oko jednog zbunjenog galeba.",
+      "poslije": [
+        {
+          "tko": "kit",
+          "tekst": "Galeb je barem dobro privezan. Evo ti četrdeset pet dolara. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "uvod": [
+    {
+      "tko": "emi",
+      "tekst": "Stani! Ne diši. Voda je mirna prvi put od utorka."
+    },
+    {
+      "tko": "mate",
+      "tekst": "(šapće) A što čekamo?"
+    },
+    {
+      "tko": "emi",
+      "tekst": "Savršen odraz. Planina gore, planina dolje, a između njih nitko."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Ja sam između njih."
+    },
+    {
+      "tko": "emi",
+      "tekst": "Vidim. Izbrisat ću te."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Trebam pečat za pobjednika. Gdje se dijeli?"
+    },
+    {
+      "tko": "emi",
+      "tekst": "Na vrhu staze. Pitaj vodiča Daichija, on odlučuje tko smije gore."
+    }
+  ],
+  "camac": [
+    {
+      "tko": "mate",
+      "tekst": "Gle, netko nam maše iz čamca!"
+    },
+    {
+      "tko": "mate",
+      "tekst": "Baš drag čovjek. Kao da me zna."
+    },
+    {
+      "tko": null,
+      "slika": "portret-jozo",
+      "naslov": "Sir Jozo",
+      "tekst": "(Sir Jozo mu odmahne. Mate ne pita zašto.)"
+    }
+  ],
+  "mama": {
+    "citav": [
+      {
+        "tko": "mate",
+        "tekst": "Na planini, mama. Jesam, juhu. Kulen je čitav, samo mu je malo hladno."
+      },
+      {
+        "tko": null,
+        "zvuk": "skripa",
+        "tekst": "(Iza mamina glasa škripe gume, a netko viče: \"Novi rekord staze!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, što to škripi?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Stolica. Podmazat ću je."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A rekord?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Jako stara stolica. Obuci potkošulju!"
+      }
+    ],
+    "nacet": [
+      {
+        "tko": "mate",
+        "tekst": "Na planini, mama. Jesam. Kulen je... u natjecateljskoj težini."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Natjecateljska težina je ona s kojom je krenuo."
+      },
+      {
+        "tko": null,
+        "zvuk": "skripa",
+        "tekst": "(Iza mamina glasa škripe gume, a netko viče: \"Novi rekord staze!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, što to škripi?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Stolica. Jako stara stolica. Obuci potkošulju!"
+      }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi juhu u čajani",
+      "prizor": "Juha je bila toliko vruća da je Mate\nna trenutak vidio vrh planine.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Očisti snijeg za gospođu Hanu",
+      "prizor": "Put je čist. Snijeg je sada\nmalo desnije nego što je bio.",
+      "poslije": [
+        {
+          "tko": "hana",
+          "tekst": "Ovako čisto nije bilo od srpnja! Evo ti tisuću jena. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji u snijegu kraj staze",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-fuji",
+          "naslov": "Suvenir: stari pečat",
+          "tekst": "Otkotrljao se s vrha staze. Na njemu je ratnik s punđom koji gleda prema zapadu. Mate misli da je čep za kadu."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? S vrha se silazi žičarom.",
+    "kreni": "Kreni na uspon",
+    "scena": [
+      {
+        "tko": "daichi",
+        "tekst": "Ured za pečate uskoro zatvara. Kratka staza uzima dah, a duga vrijeme."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A koja je prava?"
+      },
+      {
+        "tko": "daichi",
+        "tekst": "Ona na kojoj još dišete."
+      },
+      {
+        "tko": null,
+        "slika": "portret-jozo",
+        "naslov": "Sir Jozo",
+        "tekst": "(Sir Jozo udahne do dna. Šljem mu je odjednom tijesan.)"
+      }
+    ]
+  },
+  "likovi": {
+    "emi": {
+      "uputa": "Razgovaraj s Emi",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Koliko dugo čekaš tu sliku?"
+        },
+        {
+          "tko": "emi",
+          "tekst": "Od utorka. U srijedu je skoro uspjelo, ali prošla je patka."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A ako opet padne snijeg?"
+        },
+        {
+          "tko": "emi",
+          "tekst": "Onda imam sliku snijega. Ni to nije loše."
+        },
+        {
+          "tko": "emi",
+          "tekst": "Tvoj kulen sam već slikala. Izašao je mutan. On stvarno jest brz."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "emi",
+          "tekst": "Tiho. Patka se vraća."
+        }
+      ]
+    },
+    "hana": {
+      "uputa": "Razgovaraj s gospođom Hanom",
+      "prvi": [
+        {
+          "tko": "hana",
+          "tekst": "Čaj? Za uspon preporučujem veliku šalicu. Za silazak još veću."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Je li gore naporno?"
+        },
+        {
+          "tko": "hana",
+          "tekst": "Moja je baka išla svako jutro. S drvima. I s djedom."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Na leđima?!"
+        },
+        {
+          "tko": "hana",
+          "tekst": "Samo prvih četrdeset godina. Poslije su se mijenjali."
+        },
+        {
+          "tko": "hana",
+          "tekst": "Tvoj kulen bih izazvala na utrku, ali klizavo je. Da on pobijedi, morala bih kočiti."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "hana",
+          "tekst": "Popij do kraja. Planina ne žuri, a ona je stigla prije svih."
+        }
+      ]
+    },
+    "daichi": {
+      "uputa": "Razgovaraj s vodičem Daichijem",
+      "prvi": [
+        {
+          "tko": "daichi",
+          "tekst": "Dobar dan. Vozilima je uspon zabranjen."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Kakvim vozilima? Došao sam pješice."
+        },
+        {
+          "tko": "daichi",
+          "tekst": "U ruksaku vam je registrirano vozilo. Gledao sam finale."
+        },
+        {
+          "tko": "mate",
+          "tekst": "On je kobasica!"
+        },
+        {
+          "tko": "daichi",
+          "tekst": "Bez zimskih guma. To je još gore."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Ali pečat se dijeli gore, a pobjednik je on!"
+        },
+        {
+          "tko": "daichi",
+          "tekst": "Propis je jasan: gore smije hrana, teret ili vozilo sa zimskom opremom. Odlučite što je."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "daichi",
+          "tekst": "Jeste li odlučili? Hrana, teret ili vozilo?"
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Dokaži da je hrana",
+          "prizor": "Komisija od šest planinara\njednoglasno je tražila još.",
+          "poslije": [
+            {
+              "tko": "daichi",
+              "tekst": "Hrana. Bez ikakve sumnje. Upisao sam ga pod užinu."
+            },
+            {
+              "tko": "mate",
+              "tekst": "A komad koji fali?"
+            },
+            {
+              "tko": "daichi",
+              "tekst": "Dokazni materijal. Staza počinje iza mene, javite se kad krećete."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Nosi ga kao teret",
+          "prizor": "Tko nosi drva, nosač je.\nKulen je negdje među drvima.",
+          "poslije": [
+            {
+              "tko": "mate",
+              "tekst": "Leđa su mi se ukočila u nizbrdicu."
+            },
+            {
+              "tko": "daichi",
+              "tekst": "Uredan teret. Jedno je drvo crveno i vezano špagom, ali ja se u drva ne razumijem."
+            },
+            {
+              "tko": "daichi",
+              "tekst": "Staza počinje iza mene. Javite se kad krećete."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Kupi mu lance",
+          "prizor": "Najmanji lanci u ponudi.\nKulen zvecka i izgleda odlučno.",
+          "poslije": [
+            {
+              "tko": "daichi",
+              "tekst": "Zimska oprema je uredna. Sretan put, vozaču."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Tko je vozač?"
+            },
+            {
+              "tko": "daichi",
+              "tekst": "To pitate vi mene? Javite se kad krećete."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "daichi",
+              "tekst": "Razmislite. Planina je tu već neko vrijeme."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "daichi",
+          "tekst": "Papiri su u redu, vjetra nema. Krećemo?"
+        }
+      ],
+      "obavijest": "Kulen smije na planinu.\nJavi se Daichiju kad želiš na stazu."
+    }
+  }
+}

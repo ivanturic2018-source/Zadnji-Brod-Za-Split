@@ -1,0 +1,270 @@
+{
+  "uvod": [
+    {
+      "tko": "mate",
+      "tekst": "Hong Kong! Stigli smo! Gdje je brod?"
+    },
+    {
+      "tko": "mok",
+      "tekst": "S druge strane zaljeva. Ali prvo carina. Što prijavljujete?"
+    },
+    {
+      "tko": "mate",
+      "tekst": "Kulen."
+    },
+    {
+      "tko": "mok",
+      "tekst": "Hrana ide na šalter 7."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Ima pečat s Fujija. Službeno je vozilo."
+    },
+    {
+      "tko": "mok",
+      "tekst": "Vozila idu na šalter 3. A što s vozilom koje se jede?"
+    },
+    {
+      "tko": null,
+      "slika": "portret-jozo",
+      "naslov": "Sir Jozo",
+      "tekst": "(Sir Jozo krilom pokaže na zid između šaltera. Ondje je nacrtan obris i upitnik.)"
+    }
+  ],
+  "tocke": {
+    "hrana": {
+      "uputa": "Kupi toplu torticu od jaja",
+      "prizor": "Tortica je bila vruća, prhka i kratka vijeka.\nJozo je pristojno gledao u stranu.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Veži brod za mornara Kita",
+      "prizor": "Brod je vezan tako čvrsto\nda se mol malo nagnuo za njim.",
+      "poslije": [
+        {
+          "tko": "kit",
+          "tekst": "Ovo ni tajfun ne bi odvezao! A bogami ni ja. Evo ti devedeset dolara. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji na kraju tračnica",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-hong-kong",
+          "naslov": "Suvenir: limeni tramvaj",
+          "tekst": "Na kat i na navijanje. Kasni dvije minute, kao i pravi, samo što ovaj stane kad ga zamoliš."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? S druge strane zaljeva čeka brod za Split.",
+    "kreni": "Preuzmi trajekt",
+    "scena": [
+      {
+        "tko": "mok",
+        "tekst": "Tri su pristana. Na prva dva izlaze putnici, a treći je vaš."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A ako udarim u nekoga?"
+      },
+      {
+        "tko": "mok",
+        "tekst": "Za to imamo obrazac. I on je lijep."
+      },
+      {
+        "tko": "mate",
+        "tekst": "Čudno. Mama danas nije zvala."
+      },
+      {
+        "tko": null,
+        "slika": "portret-jozo",
+        "naslov": "Sir Jozo",
+        "tekst": "(Sir Jozo se zakašlje. Dugo i sadržajno.)"
+      }
+    ]
+  },
+  "likovi": {
+    "lok": {
+      "uputa": "Razgovaraj s tramvajcem Lokom",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Zašto je tramvaj tako uzak?"
+        },
+        {
+          "tko": "lok",
+          "tekst": "Nije uzak, nego vitak. A kat je dobio kad putnici nisu htjeli biti vitki."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Vozi li do broda?"
+        },
+        {
+          "tko": "lok",
+          "tekst": "Vozi do kraja pruge. A pruga ide ukrug."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Kulen bi najradije na gornji kat."
+        },
+        {
+          "tko": "lok",
+          "tekst": "Prvaci sjede gore, naprijed, u sredini. Gledao sam finale odande, na tri ekrana odjednom."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "lok",
+          "tekst": "Ding-ding znači: makni se. Ding-ding-ding znači: već sam stao, ali volim taj zvuk."
+        }
+      ]
+    },
+    "kit": {
+      "uputa": "Razgovaraj s mornarom Kitom",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Je li tajfun prošao?"
+        },
+        {
+          "tko": "kit",
+          "tekst": "Samo nas je pozdravio. Zato brod za Split i čeka do devet navečer."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Kakav je kapetan?"
+        },
+        {
+          "tko": "kit",
+          "tekst": "Veseo. Od jutra maše svima. I galebovima. Jednom kontejneru dvaput."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Zvuči poznato, a ne znam odakle."
+        },
+        {
+          "tko": "kit",
+          "tekst": "Tako kažu svi koji ga sretnu četvrti put."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "kit",
+          "tekst": "Konop ide ukrug i bez stajanja. Kao i kapetanove priče."
+        }
+      ]
+    },
+    "mok": {
+      "uputa": "Razgovaraj s carinicom Mok",
+      "prvi": [
+        {
+          "tko": "mok",
+          "tekst": "Šalter 3 kaže da je hrana. Šalter 7 kaže da je vozilo."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A tko radi na njima?"
+        },
+        {
+          "tko": "mok",
+          "tekst": "Ja. Na oba. Ali nismo u dobrim odnosima."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Meni brod ne može čekati da se pomirite!"
+        },
+        {
+          "tko": "mok",
+          "tekst": "Treba mi dokaz da vozi i dokaz da se jede. Najbolje istodobno."
+        },
+        {
+          "tko": "mok",
+          "tekst": "Čaj? Naš je s mlijekom i jak kao pravilnik. Od njega se ne spava do idućeg obrasca."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "mok",
+          "tekst": "Danas sam se jedanaest puta preselila sa šaltera na šalter. Imate li dokaz?"
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Ponudi krišku u vožnji",
+          "prizor": "Kulen je provozao krug oko carine.\nNa svakom šalteru bio je malo kraći.",
+          "poslije": [
+            {
+              "tko": "mok",
+              "tekst": "Vozi i jede se. Istodobno. To još nitko nije zabilježio."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Znači, slobodan je?"
+            },
+            {
+              "tko": "mok",
+              "tekst": "Oba šaltera su se pomirila oko zadnje kriške. Javite mi se kad krećete na trajekt."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Ispuni oba obrasca",
+          "prizor": "Dva obrasca, svaki po četrdeset stranica.\nNa pitanje o gumama piše: meke su.",
+          "poslije": [
+            {
+              "tko": "mok",
+              "tekst": "Pod rok trajanja ste upisali: do Splita."
+            },
+            {
+              "tko": "mate",
+              "tekst": "To je istina."
+            },
+            {
+              "tko": "mok",
+              "tekst": "Najiskreniji obrazac u mojoj karijeri. Oba pečata. Javite mi se kad krećete na trajekt."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Plati obje pristojbe",
+          "prizor": "Pristojba za vozilo, pristojba za hranu\ni popust, jer je jedno u drugome.",
+          "poslije": [
+            {
+              "tko": "mok",
+              "tekst": "Potvrda za kulen, potvrda za kotače i potvrda za potvrde."
+            },
+            {
+              "tko": "mate",
+              "tekst": "On nema kotače."
+            },
+            {
+              "tko": "mok",
+              "tekst": "Sad ih na papiru ima. Čestitam. Javite mi se kad krećete na trajekt."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "mok",
+              "tekst": "Samo razmislite. Šalter 10 otvaramo za dvije godine, ako se dogovorimo."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "mok",
+          "tekst": "Papiri su čisti. Preko zaljeva vozi mali trajekt, ali kapetan je otišao po tortice. Možete li pristati sami?"
+        }
+      ],
+      "obavijest": "Kulen je prošao carinu.\nJavi se carinici Mok kad si spreman za trajekt."
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "uvod": [
+    {
+      "tko": "mate",
+      "tekst": "Stani! Kulen! Stani!"
+    },
+    {
+      "tko": "sato",
+      "tekst": "Pobjednik kvalifikacija: Kulen, Hrvatska. Vrijeme nizbrdo: osam sekundi."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Nije on trčao! Ispao mi je iz ruksaka!"
+    },
+    {
+      "tko": "sato",
+      "tekst": "I pretekao salamu s mlaznim motorom. Čestitam. Od devet sati službeno je prijevozno sredstvo."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Je li to dobro?"
+    },
+    {
+      "tko": "sato",
+      "tekst": "Prijevozna sredstva ne smiju u putničku kabinu aviona. Jedini brod za Hrvatsku koji ga prima kreće iz Hong Konga, 10. siječnja u 19 sati."
+    },
+    {
+      "tko": "mate",
+      "tekst": "A gdje je on sada?"
+    },
+    {
+      "tko": "sato",
+      "tekst": "Uključio se u promet."
+    },
+    {
+      "tko": null,
+      "slika": "portret-jozo",
+      "naslov": "Sir Jozo",
+      "tekst": "(Sir Jozo podigne pogled prema velikom ekranu. Na ekranu je kulen.)"
+    }
+  ],
+  "mama": {
+    "citav": [
+      {
+        "tko": "mate",
+        "tekst": "U Tokiju, mama. Jesam, sendvič. Kulen je... na televiziji."
+      },
+      {
+        "tko": null,
+        "zvuk": "razglas",
+        "tekst": "(Iza mamina glasa netko glasno hrče, a ljubazan glas moli da se vežu pojasevi.)"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, tko to hrče?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Susjed. Zidovi su tanki."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A tko govori o pojasevima?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Novi usisavač. Upozori te prije nego krene. Ajde, zakopčaj se!"
+      }
+    ],
+    "nacet": [
+      {
+        "tko": "mate",
+        "tekst": "U Tokiju, mama. Jesam. Kulen je... skoro čitav."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Što znači skoro? Čitav je ili nije. Nema skoro."
+      },
+      {
+        "tko": null,
+        "zvuk": "razglas",
+        "tekst": "(Iza mamina glasa netko glasno hrče, a ljubazan glas moli da se vežu pojasevi.)"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, tko to govori o pojasevima?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Novi usisavač. I ne mijenjaj temu."
+      }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi rižin trokut",
+      "prizor": "Rižin trokut otvara se u tri poteza.\nMati je trebalo sedam i jedan prolaznik.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Napuni automat za baku Fumiko",
+      "prizor": "Automat je pun i lijepo se zahvalio.\nMate mu je odzdravio.",
+      "poslije": [
+        {
+          "tko": "fumiko",
+          "tekst": "Kako uredno! Evo ti tisuću jena. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji iza ulaza u metro",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-tokio",
+          "naslov": "Suvenir: mačka koja maše",
+          "tekst": "Maše lijevom šapom i ne prestaje. Mate joj je iz pristojnosti odmahnuo četiri puta."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? S druge strane čeka te metro.",
+    "kreni": "Kreni po kulen",
+    "scena": [
+      {
+        "tko": "haruka",
+        "tekst": "Kad se upali zeleno, krene pola grada. Odjednom, i u svim smjerovima."
+      },
+      {
+        "tko": "mate",
+        "tekst": "Kod nas na zeleno krenu dvojica, i to da vide zašto stoji."
+      },
+      {
+        "tko": "haruka",
+        "tekst": "Ne gledaj ljude. Gledaj rupe između ljudi. Kamere idu!"
+      }
+    ]
+  },
+  "likovi": {
+    "sato": {
+      "uputa": "Razgovaraj s gospodinom Satom",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Može li se to s vozilom ispraviti? On je kobasica."
+        },
+        {
+          "tko": "sato",
+          "tekst": "Može. Zahtjev predaje vozač, osobno, uz vozačku dozvolu."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Kulen nema vozačku."
+        },
+        {
+          "tko": "sato",
+          "tekst": "Onda je jutros vozio bez dozvole. Na vašem mjestu to ne bih spominjao."
+        },
+        {
+          "tko": "sato",
+          "tekst": "Večeras je finale, u podzemnoj garaži. Lijepo bi bilo da se pobjednik pojavi."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Lijepo bi bilo da ga prvo nađem. Teta Kata ga je držala šest mjeseci na čavlu i nije mrdnuo!"
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "sato",
+          "tekst": "Hrenovka u odijelu uložila je žalbu. Kaže da ju je kulen pretekao s nepristojnom lakoćom."
+        }
+      ]
+    },
+    "fumiko": {
+      "uputa": "Razgovaraj s bakom Fumiko",
+      "prvi": [
+        {
+          "tko": "fumiko",
+          "tekst": "Čaj? Topli je lijevo, hladni desno. Za izgubljene kobasice preporučujem topli."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Kako znate da sam izgubio kobasicu?"
+        },
+        {
+          "tko": "fumiko",
+          "tekst": "Dušo, na sedam si ekrana. Na trećem ti je odvezana cipela."
+        },
+        {
+          "tko": "fumiko",
+          "tekst": "Prošao je ovuda. Izazvala sam ga na utrku do ugla. Vodila sam do pola."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Ali on nema noge."
+        },
+        {
+          "tko": "fumiko",
+          "tekst": "Zato i jesam vodila. Traži Haruku, ona ima kamere. Ali prvo popij čaj."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "fumiko",
+          "tekst": "Još čaja? Što je veći problem, to je veća limenka."
+        }
+      ]
+    },
+    "haruka": {
+      "uputa": "Razgovaraj s Harukom",
+      "prvi": [
+        {
+          "tko": "haruka",
+          "tekst": "Ne miči se, uživo smo! Ti si vlasnik?"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Vlasnica je teta Kata. Ja sam više ruksak."
+        },
+        {
+          "tko": "haruka",
+          "tekst": "Haruka, jutarnji program. Tvoj kulen ima bolju gledanost od vremenske prognoze."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Onda znate gdje je?"
+        },
+        {
+          "tko": "haruka",
+          "tekst": "Znamo gdje je bio. Kod cvjećare, u dizalu, na vjenčanju. Uvijek kasnimo pola minute."
+        },
+        {
+          "tko": "haruka",
+          "tekst": "Ekipa mi je gladna, kamere teške, a veliki ekran se plaća. Riješi jedno od toga i naći ćemo ga."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "haruka",
+          "tekst": "Jesi odlučio? Upravo je prošao kroz tečaj joge. Vođa kaže da je bio najmirniji."
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Obećaj ekipi kulen",
+          "prizor": "Pola Tokija traži kulen.\nDruga polovica traži kruh.",
+          "poslije": [
+            {
+              "tko": "haruka",
+              "tekst": "Našli smo ga! Snimatelj je svoju krišku uzeo odmah, za svaki slučaj."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Koliku krišku?"
+            },
+            {
+              "tko": "haruka",
+              "tekst": "Stručnu. Kulen te čeka preko puta, na drugoj strani prijelaza. Javi mi kad si spreman."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Nosi kamere na krov",
+          "prizor": "Jedanaest kamera i devet katova.\nZa dizalo su mu rekli poslije.",
+          "poslije": [
+            {
+              "tko": "mate",
+              "tekst": "Zašto je u ovoj torbi kamen?"
+            },
+            {
+              "tko": "haruka",
+              "tekst": "Da kamera ne pobjegne. Tvom kulenu bi isto dobro došao."
+            },
+            {
+              "tko": "haruka",
+              "tekst": "S krova se vidi sve: stoji preko puta, na drugoj strani prijelaza. Javi mi kad si spreman."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Plati oglas na ekranu",
+          "prizor": "\"Izgubljen kulen. Crven, vezan špagom.\nOdaziva se na miris kruha.\"",
+          "poslije": [
+            {
+              "tko": "haruka",
+              "tekst": "Javilo se četiristo ljudi. Tristo devedeset devet ih je samo htjelo pozdraviti."
+            },
+            {
+              "tko": "mate",
+              "tekst": "A onaj jedan?"
+            },
+            {
+              "tko": "haruka",
+              "tekst": "Stoji kraj njega. Preko puta, na drugoj strani prijelaza. Javi mi kad si spreman."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "haruka",
+              "tekst": "Razmišljaj okrenut ulijevo. To ti je bolja strana."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "haruka",
+          "tekst": "Kulen je preko puta, a ti si ovdje. Između vas je samo najprometniji prijelaz koji znam. Idemo?"
+        }
+      ],
+      "obavijest": "Kulen je na drugoj strani prijelaza.\nJavi se Haruki kad želiš po njega."
+    }
+  }
+}

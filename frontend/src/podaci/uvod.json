@@ -1,0 +1,167 @@
+{
+  "preskoci": "Esc: preskoči",
+  "preskociDodir": "Preskoči",
+  "polazak": "09:00",
+  "kadrovi": [
+    {
+      "sat": "12:10",
+      "tekst": "Mate je nećak tete Kate, a njezin kulen prvak je svijeta. U sandučiću je osvanula karta za Tokio: Putnik, Kulen, g.",
+      "svjetlo": "dan",
+      "dijelovi": [
+        {
+          "slika": "uvod-kuhinja",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "slika": "lik-kata",
+          "x": 196,
+          "dno": 118,
+          "animacija": "kata-stoji",
+          "lijevo": true
+        },
+        {
+          "slika": "mate",
+          "x": 100,
+          "dno": 118,
+          "animacija": "mate-stoji"
+        },
+        {
+          "slika": "jozo",
+          "x": 70,
+          "dno": 119
+        },
+        {
+          "slika": "uvod-karta",
+          "x": 12,
+          "y": 8,
+          "naKraju": true
+        }
+      ]
+    },
+    {
+      "sat": "23:40",
+      "tekst": "Kulen sjedi do prozora. Mate je u sredini, uz gospodina koji hrče. Sir Jozo čita sigurnosne upute.",
+      "svjetlo": "dan",
+      "dijelovi": [
+        {
+          "slika": "uvod-avion",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "slika": "mate",
+          "x": 141,
+          "dno": 90,
+          "animacija": "mate-stoji"
+        },
+        {
+          "slika": "lik-hrkac",
+          "x": 188,
+          "dno": 91,
+          "kadar": 1
+        },
+        {
+          "slika": "uvod-sjedala",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "slika": "jozo",
+          "x": 250,
+          "dno": 76,
+          "lijevo": true
+        }
+      ],
+      "zvuk": "avion"
+    },
+    {
+      "sat": "07:30",
+      "tekst": "Pozvan je na Svjetsko prvenstvo za najbržu kobasicu. Najsporija stvar na svijetu: visio je pola godine na istom čavlu.",
+      "svjetlo": "dan",
+      "dijelovi": [
+        {
+          "slika": "uvod-dvorana",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "slika": "mate",
+          "x": 262,
+          "dno": 120,
+          "animacija": "mate-stoji",
+          "lijevo": true,
+          "nosiKulen": true
+        },
+        {
+          "slika": "jozo",
+          "x": 282,
+          "dno": 121,
+          "lijevo": true
+        }
+      ]
+    },
+    {
+      "sat": "08:50",
+      "tekst": "\"Pobjednik se smatra vozilom\", čita službenik. Mate se nasmije. To mu je zadnji put taj dan.",
+      "svjetlo": "dan",
+      "dijelovi": [
+        {
+          "slika": "uvod-staza",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "slika": "lik-sato",
+          "x": 92,
+          "dno": 62,
+          "animacija": "sato-stoji",
+          "lijevo": true
+        },
+        {
+          "slika": "mate",
+          "x": 56,
+          "dno": 58,
+          "animacija": "mate-slavi"
+        },
+        {
+          "slika": "jozo",
+          "x": 30,
+          "dno": 56
+        },
+        {
+          "slika": "kulen-kotrlja",
+          "x": 78,
+          "y": 52,
+          "animacija": "kulen-kotrlja",
+          "naKraju": true,
+          "ideDo": 330,
+          "ideDoY": 122,
+          "trajanje": 2600
+        }
+      ]
+    }
+  ],
+  "cilj": {
+    "sat": "08:59",
+    "naslov": "Tvoj cilj",
+    "stavke": [
+      {
+        "ikona": "sat",
+        "tekst": "Vozila ne smiju u avion. Brod\niz Hong Konga: {dan} u {sat}."
+      },
+      {
+        "ikona": "kulen",
+        "tekst": "Sačuvaj kulen. Svi se žele\nutrkivati s njim, pa i probati."
+      },
+      {
+        "ikona": "novac",
+        "tekst": "Imaš {novac} ¥ po maminom tečaju.\nAko ponestane, zaradi usput."
+      },
+      {
+        "ikona": "energija",
+        "tekst": "Čuvaj energiju. Bez nje\nMate zaspi i gubi sate."
+      }
+    ]
+  }
+}

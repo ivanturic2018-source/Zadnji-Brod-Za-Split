@@ -1,0 +1,326 @@
+{
+  "uvod": [
+    {
+      "tko": "taro",
+      "tekst": "Rikša do Nare? Spremna je i podmazana. I ne ide nikamo."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Zašto?"
+    },
+    {
+      "tko": "taro",
+      "tekst": "Gost sam na ceremoniji čaja. Izašao sam samo protegnuti koljena."
+    },
+    {
+      "tko": "mate",
+      "tekst": "A kad završava?"
+    },
+    {
+      "tko": "taro",
+      "tekst": "Počela je jučer. Fale nam još dva gosta, a bez njih se ne smije ni nastaviti ni prestati."
+    },
+    {
+      "tko": null,
+      "slika": "portret-jozo",
+      "naslov": "Sir Jozo",
+      "tekst": "(Sir Jozo krilom pokaže na sebe, pa na Matu.)"
+    }
+  ],
+  "mama": {
+    "citav": [
+      {
+        "tko": "mate",
+        "tekst": "U Kyotu, mama. Jesam, kolač od riže. Još ga jedem. Kulen je čitav."
+      },
+      {
+        "tko": null,
+        "zvuk": "vjetar",
+        "tekst": "(Iza mamina glasa puše vjetar, a netko šapće: \"Ne diši, voda je mirna!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, tko to šapće?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "(šapće) Televizija. Emisija o patkama."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A zašto ti šapćeš?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "(šapće) Da ne smetam patki. Zovem te opet za pet minuta!"
+      }
+    ],
+    "nacet": [
+      {
+        "tko": "mate",
+        "tekst": "U Kyotu, mama. Jesam. Kulen je... sabran."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Sabran ili oduzet?"
+      },
+      {
+        "tko": null,
+        "zvuk": "vjetar",
+        "tekst": "(Iza mamina glasa puše vjetar, a netko šapće: \"Ne diši, voda je mirna!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, tko to šapće?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "(šapće) Televizija. Emisija o patkama. Zovem te opet za pet minuta!"
+      }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Kupi kolač od riže",
+      "prizor": "Kolač je mekan, ljepljiv i uporan.\nMate je deset minuta samo kimao.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Pometi vrt za Kenjija",
+      "prizor": "Vrt je čist. Jedan list čeka\niza ugla da svi odu.",
+      "poslije": [
+        {
+          "tko": "kenji",
+          "tekst": "Osjetio sam potpun mir. Trajao je šest sekundi. Evo ti tisuću jena. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji iza zadnjih vrata",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-kyoto",
+          "naslov": "Suvenir: papirnati kišobran",
+          "tekst": "Crven je i lagan kao pero. Od kiše štiti točno onoliko koliko joj papir vjeruje."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Nakon čaja čeka te rikša.",
+    "kreni": "Sjedni na čaj",
+    "scena": [
+      {
+        "tko": "sayuri",
+        "tekst": "Pratite moje pokrete, u istom ritmu. Ni prije ni poslije."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A ako pogriješim?"
+      },
+      {
+        "tko": "sayuri",
+        "tekst": "Onda ćemo imati još vremena zajedno."
+      },
+      {
+        "tko": null,
+        "zvuk": "mobitel",
+        "tekst": "(U ruksaku zazvoni drugi mobitel. Teta Kata ga je spakirala, za svaki slučaj.)"
+      }
+    ]
+  },
+  "likovi": {
+    "taro": {
+      "uputa": "Razgovaraj s Tarom",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Je li teško vući rikšu?"
+        },
+        {
+          "tko": "taro",
+          "tekst": "Prvih dvadeset godina. Onda se cesta navikne na tebe."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Bi li mogao povesti i kulen? Upisan je kao vozilo."
+        },
+        {
+          "tko": "taro",
+          "tekst": "Vozilo u vozilu je vuča. Vuču radim samo nizbrdo."
+        },
+        {
+          "tko": "taro",
+          "tekst": "Bio bih se utrkivao s njim, ali vidio sam ga na televiziji. Ima bolja koljena."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "taro",
+          "tekst": "Čuješ to pucketanje? To su moja koljena. Sayuri misli da je kamin."
+        }
+      ]
+    },
+    "kenji": {
+      "uputa": "Razgovaraj s vrtlarom Kenjijem",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Lijep pijesak. Tko se ovdje igra?"
+        },
+        {
+          "tko": "kenji",
+          "tekst": "Nitko. To je more."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A gdje je voda?"
+        },
+        {
+          "tko": "kenji",
+          "tekst": "Nema je. Zato se još nitko nije utopio."
+        },
+        {
+          "tko": "kenji",
+          "tekst": "Svako jutro ga počešljam, a svako jutro padne jedan list."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Pa siječanj je. Odakle list?"
+        },
+        {
+          "tko": "kenji",
+          "tekst": "To se i ja pitam. On je vrlo uporan."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "kenji",
+          "tekst": "Dok smo razgovarali, pala su još dva. Drugi je pao iz znatiželje."
+        }
+      ]
+    },
+    "sayuri": {
+      "uputa": "Razgovaraj s majstoricom Sayuri",
+      "prvi": [
+        {
+          "tko": "sayuri",
+          "tekst": "Dobro došli. Cipele lijevo, brige desno."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A mobitel?"
+        },
+        {
+          "tko": "sayuri",
+          "tekst": "Kakav mobitel?"
+        },
+        {
+          "tko": null,
+          "zvuk": "mobitel",
+          "tekst": "(Zazvoni mobitel. Zove mama. Prošlo je točno pet minuta.)"
+        },
+        {
+          "tko": "sayuri",
+          "tekst": "Prošlom gostu je zazvonio dvaput. Zato smo na početku već treći put."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Ako ga isključim, mama će doći ovamo osobno."
+        },
+        {
+          "tko": "sayuri",
+          "tekst": "Što je veći problem, to je ceremonija dulja. Vaš je, vidim, srednje velik."
+        },
+        {
+          "tko": "sayuri",
+          "tekst": "Smislite kamo s mobitelom, pa ću natočiti."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "sayuri",
+          "tekst": "Jeste li odlučili? Taro je opet otišao protegnuti koljena."
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Umotaj ga u kulen",
+          "prizor": "Četiri kriške odozgo, četiri odozdo.\nI dalje zvoni, ali ukusno.",
+          "poslije": [
+            {
+              "tko": "sayuri",
+              "tekst": "Ne čuje se ništa. Samo malo miriše."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Mama bi bila ponosna. I gladna."
+            },
+            {
+              "tko": "sayuri",
+              "tekst": "Možemo početi. Recite samo kada."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Odnesi ga na brdo",
+          "prizor": "Uzbrdo kroz tisuću crvenih vrata.\nPa natrag, kroz istih tisuću.",
+          "poslije": [
+            {
+              "tko": "mate",
+              "tekst": "Ostavio sam ga jednoj kamenoj lisici. Ona će se javljati."
+            },
+            {
+              "tko": "sayuri",
+              "tekst": "Lisice su jako diskretne. Dječak će ga donijeti kad završimo."
+            },
+            {
+              "tko": "sayuri",
+              "tekst": "Možemo početi. Recite samo kada."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Kupi kutiju tišine",
+          "prizor": "Ručni rad. Ista obitelj već\nsedam koljena proizvodi tišinu.",
+          "poslije": [
+            {
+              "tko": "mate",
+              "tekst": "Kako da znam radi li?"
+            },
+            {
+              "tko": "sayuri",
+              "tekst": "Je li vas mama nazvala u zadnjih deset minuta?"
+            },
+            {
+              "tko": "mate",
+              "tekst": "Vau."
+            },
+            {
+              "tko": "sayuri",
+              "tekst": "Možemo početi. Recite samo kada."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "sayuri",
+              "tekst": "Samo polako. Voda još razmišlja bi li zakuhala."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "sayuri",
+          "tekst": "Tišina je potpuna, a gosti su na broju. Počinjemo?"
+        }
+      ],
+      "obavijest": "Tišina je osigurana.\nJavi se majstorici Sayuri za čaj."
+    }
+  }
+}

@@ -1,0 +1,322 @@
+{
+  "uvod": [
+    {
+      "tko": "fen",
+      "tekst": "Gost! Pravi, živi gost!"
+    },
+    {
+      "tko": "mate",
+      "tekst": "Dobar dan. Je li ovo ulaz na Kineski zid?"
+    },
+    {
+      "tko": "fen",
+      "tekst": "Nije. Ulaz je na kuli 1. Ovo je kula 11, kriva kula."
+    },
+    {
+      "tko": "mate",
+      "tekst": "A izlaz?"
+    },
+    {
+      "tko": "fen",
+      "tekst": "Također na kuli 1. Ovamo se dolazi samo greškom. Drugi si ove godine."
+    },
+    {
+      "tko": null,
+      "slika": "portret-jozo",
+      "naslov": "Sir Jozo",
+      "tekst": "(Sir Jozo izvadi bilješku iz trokolice. Piše: ne na krivu stranu. Podcrtano je dvaput.)"
+    }
+  ],
+  "mama": {
+    "citav": [
+      {
+        "tko": "mate",
+        "tekst": "Na Kineskom zidu, mama. Jesam, jaje u čaju. Kulen je čitav."
+      },
+      {
+        "tko": null,
+        "zvuk": "bicikl",
+        "tekst": "(Iza mamina glasa zazvoni bicikl, a netko viče: \"To se ne računa, vozila si ravno!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, tko to viče?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Susjeda. Igramo na karte."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A zvono?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "To je kad netko ima briškulu. Ajde, moram, ostao mi je ključ od cijele ulice!"
+      }
+    ],
+    "nacet": [
+      {
+        "tko": "mate",
+        "tekst": "Na Kineskom zidu, mama. Jesam, jaje u čaju. Kulen je malo kraći od Zida."
+      },
+      {
+        "tko": "mama",
+        "tekst": "A koliko kraći nego jučer?!"
+      },
+      {
+        "tko": null,
+        "zvuk": "bicikl",
+        "tekst": "(Iza mamina glasa zazvoni bicikl, a netko viče: \"To se ne računa, vozila si ravno!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, tko to viče?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Susjeda. Igramo na karte."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A zvono?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "To je kad netko ima briškulu. Ajde, moram, ostao mi je ključ od cijele ulice!"
+      }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Kupi jaje kuhano u čaju",
+      "prizor": "Ovdje čaj piju i jaja.\nMate je pojeo dva, da bude pristojan.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Broji opeke za majstora Shija",
+      "prizor": "Opeke su izbrojane.\nMate će ih noćas brojati opet, i to besplatno.",
+      "poslije": [
+        {
+          "tko": "shi",
+          "tekst": "Točno! Znači da sam ja trideset godina brojao krivo. Evo ti osamdeset juana. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji iza kule",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-zid",
+          "naslov": "Suvenir: značka s krive kule",
+          "tekst": "Piše: Bio sam na krivoj kuli. Izrađeno ih je deset tisuća, a podijeljene su dvije."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Trči se do samog kraja Zida.",
+    "kreni": "Potrči",
+    "scena": [
+      {
+        "tko": "fen",
+        "tekst": "Pazi na pomela. Prodavačima stalno pucaju vreće."
+      },
+      {
+        "tko": "mate",
+        "tekst": "Što je pomelo?"
+      },
+      {
+        "tko": "fen",
+        "tekst": "Kao naranča, samo što se od nje sagneš. Ti radije skoči."
+      },
+      {
+        "tko": null,
+        "slika": "portret-jozo",
+        "naslov": "Sir Jozo",
+        "tekst": "(Sir Jozo spusti vizir. Voće poštuje samo na tanjuru.)"
+      }
+    ]
+  },
+  "likovi": {
+    "shi": {
+      "uputa": "Razgovaraj s majstorom Shijem",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Vi gradite Kineski zid?"
+        },
+        {
+          "tko": "shi",
+          "tekst": "Popravljam ga. Krenuo sam s drugog kraja prije trideset godina."
+        },
+        {
+          "tko": "mate",
+          "tekst": "I koliko je još ostalo?"
+        },
+        {
+          "tko": "shi",
+          "tekst": "Kad stignem do kraja, početak opet treba popraviti."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Kao cesta ispred moje zgrade."
+        },
+        {
+          "tko": "shi",
+          "tekst": "Samo što se ova vidi i s druge planine."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "shi",
+          "tekst": "Jedna opeka nedostaje. Uvijek jedna nedostaje. To me drži na poslu."
+        }
+      ]
+    },
+    "mei": {
+      "uputa": "Razgovaraj s maratonkom Mei",
+      "prvi": [
+        {
+          "tko": "mei",
+          "tekst": "Je li to onaj brzi kulen? Ja i on, do kule 1, odmah!"
+        },
+        {
+          "tko": "mate",
+          "tekst": "On je vozilo. Smije samo gdje ima cestu."
+        },
+        {
+          "tko": "mei",
+          "tekst": "Izgovor. Ja ovuda trčim četiri puta prije ručka."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A poslije ručka?"
+        },
+        {
+          "tko": "mei",
+          "tekst": "Poslije ručka uzbrdo."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "mei",
+          "tekst": "Savjet od srca: rupu ne mjeri, nego preskoči. I skoči prije ruba, ne poslije."
+        }
+      ]
+    },
+    "fen": {
+      "uputa": "Razgovaraj s čuvaricom Fen",
+      "prvi": [
+        {
+          "tko": "fen",
+          "tekst": "Vrata kule 10 zaključana su od 1998. Zbog propuha."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Ali ja moram na brod u Hong Kong!"
+        },
+        {
+          "tko": "fen",
+          "tekst": "Izlaz je na drugom kraju. A zalutali gost ima svoju proceduru."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Kakvu proceduru?"
+        },
+        {
+          "tko": "fen",
+          "tekst": "Knjiga gostiju, razgled, čaj, čaj o razgledu, pa čaj za rastanak. Sve skupa dva dana."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A kraće?"
+        },
+        {
+          "tko": "fen",
+          "tekst": "Kraće ide samo uz jako dobar razlog. Voda je već pristavljena."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "fen",
+          "tekst": "Prvi čaj je gotov. Drugi se već hladi. Imaš li razlog?"
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Ponudi kulen uz čaj",
+          "prizor": "Procedura je trajala deset minuta.\nKriška kulena nije trajala ni jednu.",
+          "poslije": [
+            {
+              "tko": "fen",
+              "tekst": "Upisala sam: razgled obavljen, gost izvrstan."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Hvala! Trudio sam se."
+            },
+            {
+              "tko": "fen",
+              "tekst": "Mislila sam na kulen. Javi mi kad kreneš, vrata su otključana."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Podmaži vrata i pometi",
+          "prizor": "Mate je podmazao šarke, lokot\ni, slučajno, prvih dvadeset stuba.",
+          "poslije": [
+            {
+              "tko": "fen",
+              "tekst": "Otvaraju se! Nisam ni znala da idu prema van."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Stube su možda malo skliske."
+            },
+            {
+              "tko": "fen",
+              "tekst": "Bit ćeš brži. Javi mi kad kreneš."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Plati propusnicu",
+          "prizor": "Blagajna nije radila od 1998.\nZa Matu su je svečano otvorili.",
+          "poslije": [
+            {
+              "tko": "fen",
+              "tekst": "Izvoli, propusnica broj 2."
+            },
+            {
+              "tko": "mate",
+              "tekst": "A tko ima broj 1?"
+            },
+            {
+              "tko": "fen",
+              "tekst": "Ja. Nekad moram kući. Javi mi kad kreneš."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "fen",
+              "tekst": "Samo razmišljaj. Čaja imam za još petoro takvih."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "fen",
+          "tekst": "Do izlaza su stube gore, stube dolje i nekoliko rupa. Vrata na kuli 1 uskoro se zatvaraju. Spreman?"
+        }
+      ],
+      "obavijest": "Vrata kule 10 su otključana.\nJavi se čuvarici Fen kad si spreman za trk."
+    }
+  }
+}

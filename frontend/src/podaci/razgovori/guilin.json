@@ -1,0 +1,347 @@
+{
+  "uvod": [
+    {
+      "tko": null,
+      "zvuk": "mobitel",
+      "tekst": "(Stigla je poruka s broda: Zbog tajfuna polazak kasni dva sata. Krećemo 10. siječnja u 21 sat.)"
+    },
+    {
+      "tko": "mate",
+      "tekst": "Još dva sata! Prvo jedan u Šangaju, a sad i dva. Ja samo osvajam!"
+    },
+    {
+      "tko": "chen",
+      "tekst": "Ti si onaj s vozilom? Došao si u pravi čas. Puklo mi je kormilo."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Ja trebam na kolodvor. Rekli su da je s druge strane."
+    },
+    {
+      "tko": "chen",
+      "tekst": "S druge strane rijeke, niz brzake. Most je lijep, ali je nacrtan."
+    },
+    {
+      "tko": "chen",
+      "tekst": "Mogu te prevesti. Ali za splav trebam nešto dugo, čvrsto i obrađeno na dimu."
+    },
+    {
+      "tko": null,
+      "slika": "portret-jozo",
+      "naslov": "Sir Jozo",
+      "tekst": "(Sir Jozo i kormoran gledaju se već minutu. Nitko nije trepnuo.)"
+    }
+  ],
+  "camac": [
+    {
+      "tko": "mate",
+      "tekst": "Eno ga opet! Isti čamac, ista kapa, isto maše!"
+    },
+    {
+      "tko": "mate",
+      "tekst": "I viče nešto... \"Sve po voznom redu\"? Čudan pozdrav za rijeku."
+    },
+    {
+      "tko": null,
+      "slika": "portret-jozo",
+      "naslov": "Sir Jozo",
+      "tekst": "(Sir Jozo otvori kljun, prvi put na cijelom putu. Pa ga polako zatvori.)"
+    }
+  ],
+  "mama": {
+    "citav": [
+      {
+        "tko": "mate",
+        "tekst": "U Guilinu, mama. Jesam, ribu na štapiću. Kulen je čitav, ide na vodu."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Neka ne ide odmah nakon jela!"
+      },
+      {
+        "tko": null,
+        "zvuk": "zvakanje",
+        "tekst": "(Iza mamina glasa nešto veliko zadovoljno žvače, a ženski glas šapće: \"Samo je pustite, gospođo. Ona tako grli.\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, tko to žvače?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Ja. Blitvu."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A tko te grli?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Kaput. Uzak mi je. Ajde, moram, ne mogu je... ga skinuti!"
+      }
+    ],
+    "nacet": [
+      {
+        "tko": "mate",
+        "tekst": "U Guilinu, mama. Jesam, ribu na štapiću. Kulen je kraći, ali ide na vodu."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Neka ne ide odmah nakon jela!"
+      },
+      {
+        "tko": null,
+        "zvuk": "zvakanje",
+        "tekst": "(Iza mamina glasa nešto veliko zadovoljno žvače, a ženski glas šapće: \"Samo je pustite, gospođo. Ona tako grli.\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, tko to žvače?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Ja. Blitvu."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A tko te grli?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Kaput. Uzak mi je. Ajde, moram, ne mogu je... ga skinuti!"
+      }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Kupi ribu na štapiću",
+      "prizor": "Riba je bila izvrsna.\nKormoran tvrdi da je bila njegova.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Raspetljaj mreže ribaru Chenu",
+      "prizor": "Mreže vise ravno i suše se na suncu.\nMate je ispetljan, uz manju pomoć.",
+      "poslije": [
+        {
+          "tko": "chen",
+          "tekst": "Uredno! Sutra će se spetljati iznova, ali danas je lijepo. Evo ti osamdeset juana. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji na kraju obale",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-guilin",
+          "naslov": "Suvenir: svitak s planinama",
+          "tekst": "Luo je naslikao rijeku točno onakvu kakva je bila to jutro. U kutu, sasvim malen, netko iz čamca veselo maše."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Niz rijeku je kolodvor, a vlak ide u Hong Kong.",
+    "kreni": "Ukrcaj se na splav",
+    "scena": [
+      {
+        "tko": "chen",
+        "tekst": "Lijevo je lijevo, desno je desno, a splav malo kasni za oboje."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A kočnica?"
+      },
+      {
+        "tko": "chen",
+        "tekst": "Stijene."
+      },
+      {
+        "tko": null,
+        "slika": "portret-jozo",
+        "naslov": "Sir Jozo",
+        "tekst": "(Sir Jozo sjedne u sredinu splavi. Kormoran sjedne pokraj njega. Šute.)"
+      }
+    ]
+  },
+  "likovi": {
+    "yan": {
+      "uputa": "Razgovaraj sa splavarkom Yan",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Kako se upravlja splavi?"
+        },
+        {
+          "tko": "yan",
+          "tekst": "Misliš kamo želiš, pa skreneš pola sekunde prije toga."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A ako zakasnim?"
+        },
+        {
+          "tko": "yan",
+          "tekst": "Onda upoznaš stijenu. Sve imaju imena, po turistima."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Koliko ih ima?"
+        },
+        {
+          "tko": "yan",
+          "tekst": "Jedna je još slobodna."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "yan",
+          "tekst": "Bivoli imaju prednost. Ne zato što tako piše, nego zato što su bivoli."
+        }
+      ]
+    },
+    "luo": {
+      "uputa": "Razgovaraj sa slikarom Luom",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Predivno! Koliko dugo slikate jednu planinu?"
+        },
+        {
+          "tko": "luo",
+          "tekst": "Dok magla ne dođe i pojede je. Onda slikam maglu."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A što je teže?"
+        },
+        {
+          "tko": "luo",
+          "tekst": "Magla. Stalno se miče i nikad nije zadovoljna."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A tko je ovaj mali u čamcu?"
+        },
+        {
+          "tko": "luo",
+          "tekst": "Ne znam. Prođe i maše, pa sam ga pustio na sliku. Kaže da je inače na većem."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "luo",
+          "tekst": "Ove planine su na novčanici. Zato ih svi gledaju kao da im nešto duguju."
+        }
+      ]
+    },
+    "chen": {
+      "uputa": "Razgovaraj s ribarom Chenom",
+      "prvi": [
+        {
+          "tko": "chen",
+          "tekst": "Staro kormilo je trajalo četrdeset godina. Onda je naišao turist s idejom."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Kakvom idejom?"
+        },
+        {
+          "tko": "chen",
+          "tekst": "Da vozi on."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Ali kulen je hrana!"
+        },
+        {
+          "tko": "chen",
+          "tekst": "Po papirima je vozilo. A splav bez kormila nije vozilo. Zajedno smo potpuni."
+        },
+        {
+          "tko": "chen",
+          "tekst": "Čaj? Kuhamo ga na splavi. Zato i kruži cijela rijeka, dok ne zakuha."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "chen",
+          "tekst": "I? Voda ne čeka. Dobro, čeka, ali to radi u pokretu."
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Podreži kulen po mjeri",
+          "prizor": "Ribar je izmjerio dvaput, a rezao jednom.\nOdrezano nije pronađeno. Kormoran podriguje.",
+          "poslije": [
+            {
+              "tko": "chen",
+              "tekst": "Sad sjeda kao uliven!"
+            },
+            {
+              "tko": "mate",
+              "tekst": "A gdje je ostatak?"
+            },
+            {
+              "tko": "chen",
+              "tekst": "Pitaj onoga s kljunom. Ne tvog. Javi mi kad si spreman za vodu."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Izrezbari mu držač",
+          "prizor": "Držač je od bambusa, ruke su od žuljeva.\nKulen se uklopio bez ijednog reza.",
+          "poslije": [
+            {
+              "tko": "chen",
+              "tekst": "Lijepo! Ovako je i moj djed vozio, samo sa sušenom ribom."
+            },
+            {
+              "tko": "mate",
+              "tekst": "I kako je prošao?"
+            },
+            {
+              "tko": "chen",
+              "tekst": "Polako. Riba ga je htjela vratiti kući. Javi mi kad si spreman za vodu."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Kupi mu ronilačko odijelo",
+          "prizor": "Najmanji broj bio je za djecu od dvije godine.\nPod pazuhom ga malo steže.",
+          "poslije": [
+            {
+              "tko": "chen",
+              "tekst": "Elegantno. A ja u ovoj košulji..."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Mogu ga vratiti?"
+            },
+            {
+              "tko": "chen",
+              "tekst": "Mokroga ne. Javi mi kad si spreman za vodu."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "chen",
+              "tekst": "Samo razmisli. Rijeka je čekala i dulje, i to na tišem mjestu."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "chen",
+          "tekst": "Kulen je na svom mjestu i drži smjer. Do kolodvora ima nekoliko stijena i dva brzaka. Spreman?"
+        }
+      ],
+      "obavijest": "Kulen je sada kormilo.\nJavi se ribaru Chenu kad si spreman za splav."
+    }
+  }
+}

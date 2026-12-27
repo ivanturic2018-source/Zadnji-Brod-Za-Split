@@ -1,0 +1,123 @@
+/* Gumbi za mobitel stoje iznad platna, po mogućnosti u crnom rubu pokraj slike. */
+#gumbi,
+#okreni[hidden] {
+  display: none;
+}
+body.dodir #gumbi {
+  display: block;
+}
+
+#gumbi .skupina {
+  position: fixed;
+  z-index: 1;
+  display: flex;
+  gap: 8px;
+  touch-action: none;
+}
+#gumbi .smjer {
+  left: max(10px, env(safe-area-inset-left));
+  bottom: max(10px, env(safe-area-inset-bottom));
+}
+#gumbi .radnje {
+  right: max(10px, env(safe-area-inset-right));
+  bottom: max(10px, env(safe-area-inset-bottom));
+}
+#gumbi.stupac .smjer {
+  flex-direction: column;
+}
+/* Klasičan križ. Mjesto smjera koji igri ne treba ostaje prazno, da ostali stoje uvijek isto. */
+#gumbi.kriz .smjer {
+  display: grid;
+  gap: 0;
+  grid-template-areas: '. gore .' 'lijevo . desno' '. dolje .';
+  grid-template-rows: repeat(3, var(--polje));
+  grid-template-columns: repeat(3, var(--polje));
+  --polje: 52px;
+}
+#gumbi.kriz .smjer button {
+  width: var(--polje);
+  height: var(--polje);
+}
+#gumbi.kriz [data-gumb='lijevo'] {
+  grid-area: lijevo;
+}
+#gumbi.kriz [data-gumb='desno'] {
+  grid-area: desno;
+}
+#gumbi.kriz [data-gumb='gore'] {
+  grid-area: gore;
+}
+#gumbi.kriz [data-gumb='dolje'] {
+  grid-area: dolje;
+}
+/* Kad pokraj slike nema ruba, gumbi stoje na njoj. */
+@media (max-aspect-ratio: 2/1) {
+  #gumbi.stupac button {
+    opacity: 0.55;
+  }
+}
+/* Ispod trake sa stanjem, da ne sakrije koliko je kulena ostalo. */
+#gumbi .vrh {
+  right: max(10px, env(safe-area-inset-right));
+  top: max(var(--ispod-trake, 10px), env(safe-area-inset-top));
+}
+
+#gumbi button {
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  opacity: 0.88;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+/* Križ zauzme i kut slike, pa se ispod njega mora vidjeti igra. */
+#gumbi.kriz .smjer button {
+  opacity: 0.7;
+}
+#gumbi button[hidden] {
+  display: none;
+}
+#gumbi .vrh button {
+  width: 40px;
+  height: 40px;
+}
+#gumbi canvas {
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Na tabletu ima mjesta za veće gumbe; uvećanje ostaje cijeli broj. */
+@media (min-height: 640px) {
+  #gumbi button {
+    width: 84px;
+    height: 84px;
+  }
+  #gumbi.kriz .smjer {
+    --polje: 76px;
+  }
+  #gumbi .vrh button {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+#okreni {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  background: #2a1a38;
+}
+#okreni canvas {
+  width: 328px;
+  max-width: 94vw;
+}

@@ -1,0 +1,352 @@
+{
+  "uvod": [
+    {
+      "tko": "robot",
+      "tekst": "Dobar dan. Izvolite predati kaput, brige i prtljagu."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Hvala, ruksak ću zadržati."
+    },
+    {
+      "tko": "robot",
+      "tekst": "Ruksak može ostati. Crveni kolega ide sa mnom."
+    },
+    {
+      "tko": null,
+      "tekst": "(Robot-konobar stavi kulen na pladanj i nježno ga pokrije salvetom.)"
+    },
+    {
+      "tko": "mate",
+      "tekst": "Hej! To je moj kulen!"
+    },
+    {
+      "tko": "robot",
+      "tekst": "Skenirao sam ga: tih, pouzdan i nikad se ne žali. To je moj sin."
+    },
+    {
+      "tko": "robot",
+      "tekst": "Vrijeme je da mu pokažem svijet."
+    }
+  ],
+  "camac": [
+    {
+      "tko": "mate",
+      "tekst": "Eno opet nekoga tko maše! Treći put već."
+    },
+    {
+      "tko": "mate",
+      "tekst": "I uvijek iz istog čamca. Mora da je jako popularan model."
+    },
+    {
+      "tko": null,
+      "slika": "portret-jozo",
+      "naslov": "Sir Jozo",
+      "tekst": "(Sir Jozo krilom pokaže na čamac, pa na Matu. Pa odustane.)"
+    }
+  ],
+  "mama": {
+    "citav": [
+      {
+        "tko": "mate",
+        "tekst": "U Šangaju, mama. Jesam, okruglice. Kulen je čitav, ali ga je jedan robot usvojio."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Kako usvojio?! Pa on ima tetu!"
+      },
+      {
+        "tko": null,
+        "zvuk": "cvrcanje",
+        "tekst": "(Iza mamina glasa nešto cvrči, a netko viče: \"Mora biti zlatna!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, što to cvrči?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Jaja. Na oko."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A što mora biti zlatno?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Žumanjak. Ajde, zagorjet će mi!"
+      }
+    ],
+    "nacet": [
+      {
+        "tko": "mate",
+        "tekst": "U Šangaju, mama. Jesam. Kulen je... kod novog oca."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Kakvog oca?! On ima tetu!"
+      },
+      {
+        "tko": null,
+        "zvuk": "cvrcanje",
+        "tekst": "(Iza mamina glasa nešto cvrči, a netko viče: \"Mora biti zlatna!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, što to cvrči?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Jaja. Na oko."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Ajde, zagorjet će mi! I vrati tog kulena!"
+      }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Kupi okruglice na pari",
+      "prizor": "U svakoj okruglici skriva se juha.\nMate to sada zna. Zna i njegova majica.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Lijepi etikete za gospodina Boa",
+      "prizor": "Svaka kutija ima svoju etiketu.\nJedna etiketa ima i Matu.",
+      "poslije": [
+        {
+          "tko": "bo",
+          "tekst": "Izvrsno! Sad se točno zna što je prazno. Evo ti osamdeset juana. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji iza ulaza u neboder",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-sangaj",
+          "naslov": "Suvenir: limeni robot",
+          "tekst": "Kad ga naviješ, donese ti nevidljivu kavu i strpljivo čeka napojnicu."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? S vrha se ide ravno na brzi vlak.",
+    "kreni": "Uđi u neboder",
+    "scena": [
+      {
+        "tko": "wei",
+        "tekst": "U ovom neboderu svako dizalo ima svoje mišljenje. Gledaj strelice."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A stube?"
+      },
+      {
+        "tko": "wei",
+        "tekst": "Ima ih dvije tisuće. Nitko nije siguran, jer nitko nije stigao do kraja."
+      },
+      {
+        "tko": null,
+        "slika": "portret-jozo",
+        "naslov": "Sir Jozo",
+        "tekst": "(Sir Jozo pritisne sve gumbe odjednom. Nešto će već stići.)"
+      }
+    ]
+  },
+  "likovi": {
+    "lan": {
+      "uputa": "Razgovaraj s gospođom Lan",
+      "prvi": [
+        {
+          "tko": "lan",
+          "tekst": "Korak lijevo, korak desno! Ti s kokotom, pridruži se!"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Ne znam plesati."
+        },
+        {
+          "tko": "lan",
+          "tekst": "Ne zna nitko. Zato je glazba ovako glasna."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Znate li da sam noćas osvojio cijeli sat?"
+        },
+        {
+          "tko": "lan",
+          "tekst": "Čestitam! Ja ga osvojim svaki put kad se vraćam iz Osake."
+        },
+        {
+          "tko": "lan",
+          "tekst": "Tvoj kulen je prošao ovuda na pladnju. Odlično drži ritam, bolje od pola skupine."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "lan",
+          "tekst": "I jedan, i dva! Kokot ti pleše bolje od tebe."
+        }
+      ]
+    },
+    "bo": {
+      "uputa": "Razgovaraj s gospodinom Boom",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Dobar dan. Što prodajete?"
+        },
+        {
+          "tko": "bo",
+          "tekst": "Kutije."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A što je u kutijama?"
+        },
+        {
+          "tko": "bo",
+          "tekst": "Manje kutije."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A u najmanjoj?"
+        },
+        {
+          "tko": "bo",
+          "tekst": "To me nitko nikad nije pitao. Moram sjesti. Čaj?"
+        },
+        {
+          "tko": "bo",
+          "tekst": "Vidio sam tvog robota. Nosio je sina i smiješio se, koliko se lim može smiješiti."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "bo",
+          "tekst": "Otvorio sam najmanju kutiju. Unutra je bila etiketa: \"Kutija\"."
+        }
+      ]
+    },
+    "wei": {
+      "uputa": "Razgovaraj s inženjerkom Wei",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Vaš robot mi je ukrao kulen!"
+        },
+        {
+          "tko": "wei",
+          "tekst": "Nije ga ukrao. Usvojio ga je. Obrazac je ispunio sam, u tri primjerka."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Pa ne može se usvojiti kobasica!"
+        },
+        {
+          "tko": "wei",
+          "tekst": "Osobe imaju svoj postupak. Ali za vozila ne piše ništa."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Opet to vozilo..."
+        },
+        {
+          "tko": "wei",
+          "tekst": "Čaj? Inače ga toči on, savršeno. Ali otkad je otac, nema ga na poslu."
+        },
+        {
+          "tko": "wei",
+          "tekst": "Napravila sam ga da sluša goste, kolege i dobre ponude. Smisli nešto od toga."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "wei",
+          "tekst": "Upravo mu pjeva uspavanku. Same nule i jedinice."
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Naruči krišku kulena",
+          "prizor": "Gost je uvijek u pravu.\nRobot je prvi put zaplakao, uljem.",
+          "poslije": [
+            {
+              "tko": "wei",
+              "tekst": "Ispunio je narudžbu, ali teško mu je palo."
+            },
+            {
+              "tko": "mate",
+              "tekst": "I meni."
+            },
+            {
+              "tko": "wei",
+              "tekst": "Vratit će ga, samo da mu prije pokaže pogled s vrha. Javi mi kad kreneš za njim."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Odradi mu smjenu",
+          "prizor": "Osamdeset stolova i jedan Mate.\nGosti pitaju je li to stariji model.",
+          "poslije": [
+            {
+              "tko": "mate",
+              "tekst": "Kako on to izdrži cijeli dan?"
+            },
+            {
+              "tko": "wei",
+              "tekst": "Ne jede, ne spava i ne žali se."
+            },
+            {
+              "tko": "mate",
+              "tekst": "To zadnje mi je najteže."
+            },
+            {
+              "tko": "wei",
+              "tekst": "Zahvalan ti je. Vratit će ga, čim mu pokaže pogled s vrha. Javi mi kad kreneš za njim."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Kupi mu usisavač",
+          "prizor": "Mali usisavač je tih, pouzdan i vrti se.\nBila je to ljubav na prvi pogled.",
+          "poslije": [
+            {
+              "tko": "wei",
+              "tekst": "Sad ima dvoje djece. Ovo se otelo kontroli."
+            },
+            {
+              "tko": "mate",
+              "tekst": "A kulen?"
+            },
+            {
+              "tko": "wei",
+              "tekst": "Vratit će ga, samo da obojici pokaže pogled s vrha. Javi mi kad kreneš za njim."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "wei",
+              "tekst": "Ne žuri. Upravo ga uči slagati salvete."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "wei",
+          "tekst": "Robot se penje prema vrhu. Dizala ima dosta, ali nijedno ne ide do kraja. Krećeš?"
+        }
+      ],
+      "obavijest": "Robot nosi kulen na vrh nebodera.\nJavi se inženjerki Wei kad kreneš za njim."
+    }
+  }
+}

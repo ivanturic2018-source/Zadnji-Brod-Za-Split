@@ -1,0 +1,76 @@
+{
+  "naslov": "Matina odjeća",
+  "natrag": "Natrag",
+  "stanje": {
+    "naSebi": "na sebi",
+    "obuci": "E: obuci",
+    "obuciDodir": "dodirni i obuci",
+    "zakljucano": "zaključano"
+  },
+  "kljuc": "Otključaj završetkom \"{zavrsetak}\".\n{trag}",
+  "kljucIgre": {
+    "bus": "Za one koji su Matu već jednom doveli na svadbu,\nu igri \"Zadnji bus za Split\".",
+    "let": "Za one koji su Matu već jednom doveli na Badnjak,\nu igri \"Zadnji let za Split\"."
+  },
+  "nova": {
+    "naslov": "Nova odjeća: {naziv}",
+    "tekst": "Ostaje ti zauvijek. Presvući se možeš\nu glavnom izborniku.",
+    "obuci": "Obuci odmah",
+    "kasnije": "Kasnije"
+  },
+  "stavke": [
+    {
+      "id": "obicna",
+      "naziv": "Putna jakna",
+      "opis": "Ima jedanaest džepova. Mate zna\nšto je u tri."
+    },
+    {
+      "id": "kimono",
+      "zavrsetak": "legenda",
+      "naziv": "Kimono jakna",
+      "opis": "Rukavi su dovoljno široki\nza rezervni kulen."
+    },
+    {
+      "id": "kombinezon",
+      "zavrsetak": "brzina",
+      "naziv": "Trkaći kombinezon",
+      "opis": "Smanjuje otpor zraka.\nOtpor mame ostaje isti."
+    },
+    {
+      "id": "dzemper",
+      "zavrsetak": "sin",
+      "naziv": "Mamin džemper",
+      "opis": "Pleten na trinaest postaja,\nuvijek jednu iza."
+    },
+    {
+      "id": "panda",
+      "zavrsetak": "medalja",
+      "naziv": "Majica s pandom",
+      "opis": "Panda na slici spava.\nI ona uživo je spavala."
+    },
+    {
+      "id": "kapetan",
+      "zavrsetak": "mol",
+      "naziv": "Kapetanska kapa",
+      "opis": "Stipe ima drugu. Uz kapu ne ide\nbrod, to je odmah rekao."
+    },
+    {
+      "id": "pregaca",
+      "zavrsetak": "kuhar",
+      "naziv": "Kuharska pregača",
+      "opis": "Mrlje su s tri mora.\nČetvrta je od kave."
+    },
+    {
+      "id": "ljetna",
+      "igra": "bus",
+      "naziv": "Ljetna košulja",
+      "opis": "Prva od svih. Još miriše\nna zadnje sjedalo busa."
+    },
+    {
+      "id": "zimska",
+      "igra": "let",
+      "naziv": "Zimska jakna",
+      "opis": "Preživjela je kraljicu, sir\ni jednu živicu."
+    }
+  ]
+}

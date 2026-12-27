@@ -1,0 +1,334 @@
+{
+  "uvod": [
+    {
+      "tko": "sato",
+      "tekst": "Dobro došli u finale. Dvanaesti kat ispod zemlje."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Rekli ste da je finale večeras."
+    },
+    {
+      "tko": "sato",
+      "tekst": "I jest. Ovdje je uvijek večer. Sunce nema parkirnu kartu."
+    },
+    {
+      "tko": "mate",
+      "tekst": "A tko vozi? Kulen nema ni vozačku ni noge."
+    },
+    {
+      "tko": "sato",
+      "tekst": "U zapisniku je kulen vozač. Vi ste upisani kao dodatna oprema."
+    },
+    {
+      "tko": null,
+      "slika": "portret-jozo",
+      "naslov": "Sir Jozo",
+      "tekst": "(Sir Jozo je upisan kao suvozač. Jedini je došao sa šljemom.)"
+    }
+  ],
+  "mama": {
+    "citav": [
+      {
+        "tko": "mate",
+        "tekst": "U garaži, mama. Jesam, iz prtljažnika. Kulen je čitav i ide na utrku."
+      },
+      {
+        "tko": null,
+        "zvuk": "semafor",
+        "tekst": "(Iza mamina glasa pijuče semafor, a netko se jako pristojno zahvaljuje na kupnji.)"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, što to pijuče?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Kanarinac. Od susjeda."
+      },
+      {
+        "tko": "mate",
+        "tekst": "I zahvaljuje se?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Odgojen je. A ti ispravi leđa, vidi se na ekranu."
+      },
+      {
+        "tko": "mate",
+        "tekst": "Na kojem ekranu?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Na majčinskom. Ne vozi brzo!"
+      }
+    ],
+    "nacet": [
+      {
+        "tko": "mate",
+        "tekst": "U garaži, mama. Jesam. Kulen je... malo smršavio za utrku."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Kulen ne mršavi, Mate. Kulen netko reže."
+      },
+      {
+        "tko": null,
+        "zvuk": "semafor",
+        "tekst": "(Iza mamina glasa pijuče semafor, a netko se jako pristojno zahvaljuje na kupnji.)"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, što to pijuče?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Kanarinac. Od susjeda. A ti ispravi leđa, vidi se na ekranu."
+      },
+      {
+        "tko": "mate",
+        "tekst": "Na kojem ekranu?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Na majčinskom. I ne vozi brzo!"
+      }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Kupi curry iz prtljažnika",
+      "prizor": "Curry se kuha u prtljažniku kombija.\nLjutina: treća brzina.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Obriši gume za Reiku",
+      "prizor": "Gume se sjaje kao nove.\nMate se više ne sjaji.",
+      "poslije": [
+        {
+          "tko": "reika",
+          "tekst": "U ovoj se mogu i počešljati! Evo ti tisuću jena. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji iza startnih vrata",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-drift",
+          "naslov": "Suvenir: kaciga za kulen",
+          "tekst": "Najmanja veličina, s remenom ispod brade. Kulen nema bradu, ali ima remen."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Nakon utrke čeka te brzi vlak.",
+    "kreni": "Sjedni za volan",
+    "scena": [
+      {
+        "tko": "reika",
+        "tekst": "U zavoju povuci ručnu i pusti da te zanese. Sudac boduje klizanje, a ne razum."
+      },
+      {
+        "tko": "mate",
+        "tekst": "Instruktor mi je to zabranio. Pismeno."
+      },
+      {
+        "tko": null,
+        "slika": "portret-jozo",
+        "naslov": "Sir Jozo",
+        "tekst": "(Sir Jozo sjedne na suvozačko mjesto i podigne strelicu za prvi zavoj.)"
+      },
+      {
+        "tko": "reika",
+        "tekst": "Suvozač ti zna stazu, kulen vozi, a ti samo drži volan!"
+      }
+    ]
+  },
+  "likovi": {
+    "sato": {
+      "uputa": "Razgovaraj s gospodinom Satom",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Zašto je asfalt mokar? Ovdje ne može pasti kiša."
+        },
+        {
+          "tko": "sato",
+          "tekst": "Peremo ga prije svake utrke. Suh se ne sjaji na slikama."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A tko je sve u finalu?"
+        },
+        {
+          "tko": "sato",
+          "tekst": "Hrenovka u odijelu je već vozila, ali kratko. Salama s mlaznim motorom još putuje. Uglavnom prema gore."
+        },
+        {
+          "tko": "sato",
+          "tekst": "Vodi kranjska. Vaš kulen vozi zadnji, jer je upisan pod slovom V. Kao vozilo."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "sato",
+          "tekst": "Javila se salama. Dobro je, samo ne zna na kojem je katu."
+        }
+      ]
+    },
+    "trener": {
+      "uputa": "Razgovaraj s trenerom kranjske",
+      "prvi": [
+        {
+          "tko": "trener",
+          "tekst": "Tiše, molim. Kranjska se hladi."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Od utrke?"
+        },
+        {
+          "tko": "trener",
+          "tekst": "Od rođenja. Iznad osam stupnjeva gubi formu."
+        },
+        {
+          "tko": "mate",
+          "tekst": "I ona stvarno vodi?"
+        },
+        {
+          "tko": "trener",
+          "tekst": "Šest godina vježbamo samo zavoje. Savijena je po prirodi, pravac joj ne leži."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Moj je ravan."
+        },
+        {
+          "tko": "trener",
+          "tekst": "Vidio sam. Moja sućut. Čaj? Hladan je, zbog nje."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "trener",
+          "tekst": "Nakon utrke se mijenjaju dresovi. Ona ima samo ovitak, pa dobro razmisli."
+        }
+      ]
+    },
+    "reika": {
+      "uputa": "Razgovaraj s Reikom",
+      "prvi": [
+        {
+          "tko": "reika",
+          "tekst": "Stani! Kočnice rade i volan radi, ali gume su ćelave kao kugla za kuglanje."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Meni izgledaju uredno."
+        },
+        {
+          "tko": "reika",
+          "tekst": "U tome i jest problem. Staza je mokra, otklizao bi do parkinga za bicikle."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Zar nije cilj da kližem?"
+        },
+        {
+          "tko": "reika",
+          "tekst": "Cilj je da kližeš namjerno."
+        },
+        {
+          "tko": "reika",
+          "tekst": "Čaj? U kanti za ulje je. Ne u toj. U onoj čistoj."
+        },
+        {
+          "tko": "reika",
+          "tekst": "Rezervne gume imam, ali su ispuhane, a ekipa gladna ne radi. Smisli nešto."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "reika",
+          "tekst": "Jesi smislio? Autić te čeka. Bez guma ionako ne može drugo."
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Počasti ekipu kulenom",
+          "prizor": "Četiri gume za devet sekundi.\nI devet kriški.",
+          "poslije": [
+            {
+              "tko": "reika",
+              "tekst": "Ovako brzo nisu radili ni kad je gorjelo!"
+            },
+            {
+              "tko": "mate",
+              "tekst": "Zašto mi kulen sad miriše na gumu?"
+            },
+            {
+              "tko": "reika",
+              "tekst": "A gume na kulen. Publika će biti oduševljena. Autić je spreman, javi mi kad si i ti."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Napumpaj rezervne gume",
+          "prizor": "Četiri gume, jedan nećak i pumpa za bicikl.\nKompresor je bio na pauzi.",
+          "poslije": [
+            {
+              "tko": "mate",
+              "tekst": "Vrti mi se cijela garaža."
+            },
+            {
+              "tko": "reika",
+              "tekst": "Odlično, već se navikavaš na stazu."
+            },
+            {
+              "tko": "reika",
+              "tekst": "Autić je spreman. Javi mi kad ti se prestane vrtjeti."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Kupi gume iz druge ruke",
+          "prizor": "\"Jedna vlasnica, baka. Vozila samo nedjeljom.\nDo planine Fuji i natrag, prije ručka.\"",
+          "poslije": [
+            {
+              "tko": "mate",
+              "tekst": "Koja baka?"
+            },
+            {
+              "tko": "reika",
+              "tekst": "Fumiko. Pozdravlja te i kaže da ti je cipela i dalje odvezana."
+            },
+            {
+              "tko": "reika",
+              "tekst": "Autić je spreman. Javi mi kad si i ti."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "reika",
+              "tekst": "Polako. Autić ionako ne ide nikamo. To je cijeli problem."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "reika",
+          "tekst": "Gume drže, kočnice drže, kulen je vezan. Jesi li i ti spreman?"
+        }
+      ],
+      "obavijest": "Autić je spreman za utrku.\nJavi se Reiki kad želiš na stazu."
+    }
+  }
+}

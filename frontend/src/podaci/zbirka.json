@@ -1,0 +1,22 @@
+{
+  "naslov": "Suveniri i završeci",
+  "puna": "Vitrina je puna. Mama traži veću.",
+  "suveniri": "Suveniri: {broj} od {ukupno}",
+  "zavrseci": "Završeci: {broj} od {ukupno}",
+  "natrag": {
+    "natpis": "Natrag",
+    "naslov": "Natrag u izbornik",
+    "tekst": "Sve što je u vitrini ostaje i nakon nove igre. Mama samo obriše prašinu."
+  },
+  "praznaPolica": {
+    "naslov": "Prazna polica: {mjesto}",
+    "tekst": "Milje je već na svom mjestu. Kad stigneš onamo, potraži što svjetluca po rubovima."
+  },
+  "skriveno": {
+    "naslov": "??? Skriveno mjesto",
+    "tekst": "Ovu policu mama nije naručila. Stolar kaže da je u nacrtu bila od početka, i da nacrt nije njegov."
+  },
+  "prazanOkvir": {
+    "naslov": "Prazan okvir"
+  }
+}

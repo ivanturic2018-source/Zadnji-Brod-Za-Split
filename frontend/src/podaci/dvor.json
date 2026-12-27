@@ -1,0 +1,169 @@
+{
+  "ratnik": {
+    "uputa": "Nakloni se ratniku",
+    "bezPecata": [
+      { "tko": null, "tekst": "(Ratnik gleda kroz tebe, prema istoku. Kao da čeka nekoga s pravim papirima.)" }
+    ],
+    "nakloni": [
+      [
+        { "tko": "mate", "tekst": "Dobar dan, gospodine ratniče." },
+        { "tko": null, "tekst": "(Ništa. Samo je prašina u zraku na tren zastala.)" }
+      ],
+      [
+        { "tko": "mate", "tekst": "U Nari su me jeleni učili da ide dublje." },
+        { "tko": null, "tekst": "(Ratnik trepne. Stari pečat u Matinu džepu postane topao.)" }
+      ],
+      [
+        { "tko": null, "zvuk": "gong", "tekst": "(Ratnik se nakloni natrag. Glina pritom ne pukne.)" },
+        { "tko": "mate", "tekst": "Ovo mi nitko neće vjerovati." },
+        { "tko": null, "tekst": "(Daleko, na gradskim zidinama, zatreperi jedan lampion. Pa se ugasi, kao da čeka.)" }
+      ]
+    ],
+    "poslije": [
+      { "tko": null, "tekst": "(Ratnik opet stoji mirno. Ali krajičkom oka gleda prema gradskim zidinama.)" }
+    ]
+  },
+  "lampion": {
+    "dolazi": [
+      { "tko": "mate", "tekst": "Vlak čeka. Ovuda, pa kroz vrata, pa ravno." },
+      { "tko": null, "tekst": "(Lampioni na zidinama gase se jedan po jedan. Ostane samo zadnji, i taj ne visi ni o čemu.)" },
+      { "tko": "mate", "tekst": "Jozo, vidiš li i ti ovo?" },
+      { "tko": null, "slika": "portret-jozo", "naslov": "Sir Jozo", "tekst": "(Sir Jozo već hoda za svjetlom. Popravlja perje kao netko koga ondje očekuju.)" }
+    ],
+    "pitanje": "Lampion lebdi prema starim vratima.",
+    "skreni": "Skreni za svjetlom",
+    "odbij": "Imam vlak",
+    "odbijen": [
+      { "tko": null, "tekst": "(Lampion malo pričeka, slegne resama i ugasi se.)" },
+      { "tko": null, "slika": "portret-jozo", "naslov": "Sir Jozo", "tekst": "(Sir Jozo te gleda. Taj je pogled dug dvije tisuće i dvjesto godina.)" }
+    ],
+    "put": "Lampion je prošao kroz vrata, a Mate za njim.\nS druge strane nije bilo ni struje ni parkinga.\nSamo je miris gline bio isti.",
+    "povratak": "Mate je izašao na ista vrata.\nU Xi'anu je prošlo točno nula minuta.",
+    "su": [
+      { "tko": "su", "tekst": "Tu si! Nećeš vjerovati! Devet godina slažem onog ratnika, a danas sam na njemu našla..." },
+      { "tko": "su", "ako": "tajna/cijel", "tekst": "...upute! Urezane u petu: noge, trup, glava. Sve paše, do zadnjeg komada!" },
+      { "tko": "su", "ako": "tajna/krivo", "tekst": "...dvije lijeve ruke! Tko je to slagao?!" },
+      { "tko": "mate", "ako": "tajna/cijel", "tekst": "Uredan neki majstor." },
+      { "tko": "mate", "ako": "tajna/krivo", "tekst": "Možda mu se žurilo na brod." },
+      { "tko": "su", "tekst": "A do njega kokot od gline, na jednoj nozi. Struka je ostala bez riječi." },
+      { "tko": null, "slika": "portret-jozo", "naslov": "Sir Jozo", "tekst": "(Sir Jozo je također bez riječi. Ali na tren digne nogu.)" }
+    ]
+  },
+  "sat": "210. pr. Kr.",
+  "uputa": "Ovdje vrijeme stoji mirno, kao i vojska.\nRazgovori ne koštaju ništa.",
+  "dolazak": [
+    { "tko": "mate", "tekst": "Ove su zidine maloprije bile stare." },
+    { "tko": null, "tekst": "(Sad nisu. Boja je još mokra. Na mobitelu piše: 210. prije Krista. Signala nema, ali punjač navodno stiže.)" },
+    { "tko": "mate", "tekst": "A gdje je Sir Jozo?" },
+    { "tko": null, "tekst": "(U daljini netko ushićeno viče: \"Ne miči se! Savršeno! Još malo kljun!\")" }
+  ],
+  "hua": {
+    "uputa": "Razgovaraj s majstoricom Huom",
+    "prvi": [
+      { "tko": "mate", "tekst": "Dobar dan. Sve ove ratnike radite vi?" },
+      { "tko": "hua", "tekst": "Osam tisuća komada. I car želi da nijedan ne bude isti." },
+      { "tko": "mate", "tekst": "Znam čuvara koji tvrdi da su svi isti." },
+      { "tko": "hua", "tekst": "Tko to kaže?! Opiši ga, pa ću napraviti i njega." },
+      { "tko": "mate", "tekst": "A ove police?" },
+      { "tko": "hua", "tekst": "Uši. Dvjesto pari. Na ušima se vidi majstor." },
+      { "tko": "hua", "tekst": "Slaže se odozdo: noge, trup, glava. Jedan je šegrt krenuo od glave. Još ga smirujemo." }
+    ],
+    "poslije": [
+      { "tko": "hua", "tekst": "Reci tom čuvaru neka pogleda obrve. Svake su drukčije. Tri tjedna radim obrve!" }
+    ]
+  },
+  "jozo": {
+    "uputa": "Pogledaj Sir Jozu",
+    "prvi": [
+      { "tko": null, "slika": "portret-jozo-general", "naslov": "Sir Jozo", "tekst": "(Sir Jozo stoji na postolju s generalskom kapom. Kipar ga već treći put pokušava uhvatiti u glini.)" },
+      { "tko": "mate", "tekst": "Jozo, ti samo stojiš." },
+      { "tko": null, "tekst": "(Kipar pogleda Matu s prijekorom. Pa Jozu, s divljenjem. Pa krene ispočetka.)" }
+    ],
+    "poslije": [
+      { "tko": null, "slika": "portret-jozo-general", "naslov": "Sir Jozo", "tekst": "(Kip je gotov do krijeste. Krijesta je, kaže kipar, životno djelo.)" }
+    ]
+  },
+  "wen": {
+    "uputa": "Razgovaraj s pisarom Wenom",
+    "prvi": [
+      { "tko": "wen", "tekst": "Ime, povod dolaska i pošiljka." },
+      { "tko": "mate", "tekst": "Mate. Skrenuo sam za lampionom. Kulen." },
+      { "tko": "wen", "tekst": "\"Skrenuo za lampionom.\" To upisujem pod vremenske prilike." },
+      { "tko": "mate", "tekst": "Zašto pišete po štapićima?" },
+      { "tko": "wen", "tekst": "To je bambus. Jedan štapić, jedan redak. Carev jelovnik ima trideset kila." },
+      { "tko": "mate", "tekst": "A na papir?" },
+      { "tko": "wen", "tekst": "Što je papir?" },
+      { "tko": "mate", "tekst": "Ništa. Samo izdržite." }
+    ],
+    "poslije": [
+      { "tko": "wen", "tekst": "Svoju si posjetu dobio na dva štapića. To je više nego prošla žetva." }
+    ]
+  },
+  "car": {
+    "uputa": "Pristupi caru",
+    "prvi": [
+      { "tko": "car", "tekst": "Stani! Što ti to zvecka u džepu?" },
+      { "tko": "mate", "tekst": "Čep za kadu. Našao sam ga na planini u Japanu." },
+      { "tko": "car", "tekst": "To je moj pečat! Poslao sam brod na istok po lijek za vječnost, s tri tisuće ljudi. Nitko se nije vratio!" },
+      { "tko": "mate", "tekst": "Možda im je to bio zadnji brod." },
+      { "tko": "car", "tekst": "Javili su samo da je lijepo i da ostaju. A što ti to miriše iz ruksaka?" },
+      { "tko": "mate", "tekst": "Kulen. Taj nije na prodaju." },
+      { "tko": null, "tekst": "(Car pomiriše. Zatvori oči. Cijeli dvor prestane disati, za svaki slučaj.)" },
+      { "tko": "car", "tekst": "Ovakvo nešto mora trajati vječno. Naručujem kulen od terakote!" },
+      { "tko": "mate", "tekst": "Od gline? Pa tko će to jesti?" },
+      { "tko": "car", "tekst": "Nitko. Zato i traje." },
+      { "tko": "car", "tekst": "Peć je slobodna čim se složi zadnja četa. Pomozi Hui, pa ćemo ga ispeći." }
+    ],
+    "podsjetnik": [
+      { "tko": "car", "tekst": "Čekam lijek za vječnost, čekam brod, a sad čekam i kulen. Car sam, a stalno nešto čekam." }
+    ],
+    "zaglavlje": "Zadnja četa još leži u dijelovima.",
+    "slozi": "Pomozi složiti četu",
+    "razgledaj": "Samo razgledam",
+    "odbio": [
+      { "tko": "car", "tekst": "Razgledaj. Ulaz se neće naplaćivati još dvije tisuće godina." }
+    ],
+    "krenimo": [
+      { "tko": "hua", "tekst": "Na svitku piše kakav ratnik treba. Šegrti spuštaju dijelove sa skele, a ti hvataj samo ono što piše!" },
+      { "tko": "mate", "tekst": "A ako uhvatim krivo?" },
+      { "tko": "hua", "tekst": "Onda će se netko s time mučiti za dvije tisuće godina." }
+    ]
+  },
+  "mama": {
+    "zaglavlje": "Mobitel zvoni 210. prije Krista. Zove mama.",
+    "poslije": [
+      { "tko": "mama", "tekst": "Di si? Jesi jeo? Jel kulen čitav?" },
+      { "tko": "mate", "tekst": "Kod cara, mama. Želi kulen od gline." },
+      { "tko": "mama", "tekst": "Od gline?! Reci mu da stavi barem malo češnjaka." },
+      { "tko": "mate", "tekst": "Mama, kako si me ovdje uopće dobila?" },
+      { "tko": "mama", "tekst": "Kako? Nazvala sam." }
+    ]
+  },
+  "poslije": {
+    "cijel": [
+      { "tko": "hua", "tekst": "Cijela četa stoji, i svatko ima svoju glavu! Ovo se ne događa često." },
+      { "tko": "car", "tekst": "Kao da dišu." },
+      { "tko": null, "tekst": "(Jedan od njih trepne. Pisar Wen odluči da to ne upiše.)" }
+    ],
+    "krivo": [
+      { "tko": "hua", "tekst": "Dobro je, dobro. Samo što ovaj zadnji ima dvije lijeve ruke." },
+      { "tko": "mate", "tekst": "Možda je ljevak." },
+      { "tko": "hua", "tekst": "Ide u zadnji red. Tamo ga nitko neće pogledati dvije tisuće godina." }
+    ],
+    "kulen": [
+      { "tko": null, "zvuk": "opeka", "tekst": "(Peć se otvori. Iz dima izađu dva kulena: tvrda, sjajna i stara točno jednu minutu.)" },
+      { "tko": "car", "tekst": "Vječan je! Osam tisuća ratnika i jedan kulen. Pisaru, upiši ga pod brojem 8001!" },
+      { "tko": "mate", "tekst": "Čekajte. 8001?!" },
+      { "tko": "car", "tekst": "Drugi je tvoj. I pečat zadrži. Tko ga je donio s one planine, taj ga je zaslužio." },
+      { "tko": null, "zvuk": "uspjeh", "slika": "suvenir-dvor", "naslov": "Suvenir: kulen od terakote", "tekst": "Težak je, ne miriše i nitko ga ne može pojesti. Mama će reći da je napokon jedan stigao čitav." }
+    ],
+    "opet": [
+      { "tko": "car", "tekst": "Vječnost je riješena. Sad me muči samo što je za večeru." }
+    ],
+    "opetHua": [
+      { "tko": "hua", "tekst": "Ostalo mi je pet lijevih ruku. Ako znaš koga, neka se javi." }
+    ],
+    "uputa": "Vrati se za lampionom",
+    "obavijest": "Lampion te čeka kod vrata,\nna početku dvora."
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "uvod": [
+    {
+      "tko": "mate",
+      "tekst": "Samo sam ga na sekundu spustio na klupu! Gdje mi je kulen?"
+    },
+    {
+      "tko": "ping",
+      "tekst": "Psssst!"
+    },
+    {
+      "tko": "mate",
+      "tekst": "(šapatom) Gdje mi je kulen?"
+    },
+    {
+      "tko": "ping",
+      "tekst": "(šapatom) Zagrlila ga je panda Knedla. I zaspala."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Pa probudite je!"
+    },
+    {
+      "tko": "ping",
+      "tekst": "Pandu koja spava ne budi nitko. To je u ovom gradu jedino pravilo."
+    },
+    {
+      "tko": null,
+      "slika": "portret-jozo",
+      "naslov": "Sir Jozo",
+      "tekst": "(Sir Jozo prijeđe na vrhove prstiju. Čuje se jednako.)"
+    }
+  ],
+  "mama": {
+    "citav": [
+      {
+        "tko": "mate",
+        "tekst": "(šapatom) U Chengduu, mama. Jesam, vrući lonac. Kulen je čitav, samo ga netko grli."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Što šapćeš? Jesi u crkvi?"
+      },
+      {
+        "tko": null,
+        "tekst": "(Iza mamina glasa odjekuje velika dvorana, a netko strogo kaže: \"Gospođo, ratnicima se ne popravlja ovratnik!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, kakvi ratnici?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Šahovske figure. Igram sa susjedom."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A ovratnik?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Kralju. Stoji mu krivo već dvije tisuće... dva dana. Ajde, bok!"
+      }
+    ],
+    "nacet": [
+      {
+        "tko": "mate",
+        "tekst": "(šapatom) U Chengduu, mama. Jesam, vrući lonac. Kulena je malo manje, ali ga netko grli."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Što šapćeš? Jesi u crkvi?"
+      },
+      {
+        "tko": null,
+        "tekst": "(Iza mamina glasa odjekuje velika dvorana, a netko strogo kaže: \"Gospođo, ratnicima se ne popravlja ovratnik!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, kakvi ratnici?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Šahovske figure. Igram sa susjedom."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A ovratnik?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Kralju. Stoji mu krivo već dvije tisuće... dva dana. Ajde, bok!"
+      }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Naruči vrući lonac",
+      "prizor": "Kuharica je rekla da je ovo porcija za djecu.\nMate je plakao kao odrastao čovjek.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Nosi bambus za doručak pandi",
+      "prizor": "Bambus je stigao, i to uglavnom u istom smjeru.\nPojeden je prije nego što je Mate sjeo.",
+      "poslije": [
+        {
+          "tko": "ping",
+          "tekst": "Hvala! To im je doručak. Prvi od šest. Evo ti osamdeset juana. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji iza stajališta",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-chengdu",
+          "naslov": "Suvenir: šalica od bambusa",
+          "tekst": "Tao je puni s udaljenosti od tri metra. Šalica je uvijek puna, a rukav onoga tko je drži uvijek mokar."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Nakon toga te čeka autobus za Guilin.",
+    "kreni": "Izuj se i priđi",
+    "scena": [
+      {
+        "tko": "ping",
+        "tekst": "(šapatom) Vuci samo dok spava. Kad joj se trzne uho, pusti!"
+      },
+      {
+        "tko": "mate",
+        "tekst": "(šapatom) A ako me vidi?"
+      },
+      {
+        "tko": "ping",
+        "tekst": "(šapatom) Budi drvo. To joj je najdraža životinja."
+      },
+      {
+        "tko": null,
+        "slika": "portret-jozo",
+        "naslov": "Sir Jozo",
+        "tekst": "(Sir Jozo stane na jednu nogu. Već je drvo.)"
+      }
+    ]
+  },
+  "likovi": {
+    "tao": {
+      "uputa": "Razgovaraj s čajdžijom Taom",
+      "prvi": [
+        {
+          "tko": "tao",
+          "tekst": "Šalicu drži mirno. Ja stojim ovdje."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Ali vi ste na drugom kraju prostorije!"
+        },
+        {
+          "tko": "tao",
+          "tekst": "Zato je i dobar čaj. Putem se ohladi."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A ako promašite?"
+        },
+        {
+          "tko": "tao",
+          "tekst": "Onda si popio tuš. I on je zelen."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Najduži čaj u životu, a prošlo je pet sekundi."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "tao",
+          "tekst": "U Chengduu se nitko ne žuri. Probali smo jednom, 1987. Nije bilo ukusno."
+        }
+      ]
+    },
+    "rong": {
+      "uputa": "Razgovaraj s kuharicom Rong",
+      "prvi": [
+        {
+          "tko": "rong",
+          "tekst": "Imamo tri razine ljutine: za djecu, za odrasle i za svjedoke."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Čemu svjedoče?"
+        },
+        {
+          "tko": "rong",
+          "tekst": "Onima koji su uzeli onu za odrasle."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Moj kulen je isto ljut."
+        },
+        {
+          "tko": "rong",
+          "tekst": "Čula sam. Neka sjedne za stol, pa ćemo vidjeti tko će prvi zaplakati."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "rong",
+          "tekst": "Voda ne pomaže. Pomaže samo da gledaš u daljinu i misliš na snijeg."
+        }
+      ]
+    },
+    "ping": {
+      "uputa": "Razgovaraj s njegovateljicom Ping",
+      "prvi": [
+        {
+          "tko": "ping",
+          "tekst": "Knedla ga je prvo izazvala na utrku. Gledala sam cijelu."
+        },
+        {
+          "tko": "mate",
+          "tekst": "I tko je pobijedio?"
+        },
+        {
+          "tko": "ping",
+          "tekst": "Nitko se nije pomaknuo. Nakon sata je proglasila neriješeno i zagrlila ga."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Ali mi kasnimo na brod!"
+        },
+        {
+          "tko": "ping",
+          "tekst": "Smiješ ga izvući, ako u naručju ostane nešto drugo. Inače se probudi i bude tužna. A tužna panda jede dvostruko."
+        },
+        {
+          "tko": "ping",
+          "tekst": "Čaj? Donosi ga Tao. Trebat će mu pola sata, jer hoda tiho."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "ping",
+          "tekst": "(šapatom) Imaš li što bi grlila umjesto njega? Upravo se nasmiješila u snu."
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Ostavi joj krišku kulena",
+          "prizor": "Knedla je krišku ponjušila u snu.\nPa ju je u snu i pojela.",
+          "poslije": [
+            {
+              "tko": "ping",
+              "tekst": "(šapatom) Pandama je hrana samo bambus!"
+            },
+            {
+              "tko": "mate",
+              "tekst": "(šapatom) Rekla je da je ovo začin."
+            },
+            {
+              "tko": "ping",
+              "tekst": "(šapatom) Sad se barem smiješi. Javi mi kad kreneš po ostatak."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Složi kulen od bambusa",
+          "prizor": "Bambus, crveni konac i puno mašte.\nTeta Kata bi ga prepoznala tek izbliza.",
+          "poslije": [
+            {
+              "tko": "ping",
+              "tekst": "(šapatom) Isti! Samo što ovaj ne miriše."
+            },
+            {
+              "tko": "mate",
+              "tekst": "(šapatom) Protrljao sam ga paprikom."
+            },
+            {
+              "tko": "ping",
+              "tekst": "(šapatom) Zamijenit ćemo ih. Javi mi kad kreneš."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Kupi plišani kulen",
+          "prizor": "U suvenirnici su ga već prodavali.\nZove se: Najbrži prijatelj.",
+          "poslije": [
+            {
+              "tko": "mate",
+              "tekst": "(šapatom) Kako ga već imate?!"
+            },
+            {
+              "tko": "ping",
+              "tekst": "(šapatom) Cijeli grad je gledao finale. Ovo je treća naklada."
+            },
+            {
+              "tko": "ping",
+              "tekst": "(šapatom) Zamijenit ćemo ih. Javi mi kad kreneš."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "ping",
+              "tekst": "(šapatom) Razmišljaj tiše. Čuje se."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "ping",
+          "tekst": "(šapatom) Zamjena je spremna, a Knedla čvrsto spava. Možeš po kulen. Spreman?"
+        }
+      ],
+      "obavijest": "Zamjena za kulen je spremna.\nJavi se njegovateljici Ping. Tiho."
+    }
+  }
+}

@@ -1,0 +1,1675 @@
+{
+  "tokio": {
+    "naziv": "Tokio",
+    "sirina": 1240,
+    "tlo": 153,
+    "pocetakX": 78,
+    "miniigra": "prijelaz",
+    "slojevi": [
+      {
+        "slika": "tokio-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "tokio-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "tokio-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 40,
+        "y": 16,
+        "brzina": 2.2
+      },
+      {
+        "kadar": 1,
+        "x": 190,
+        "y": 26,
+        "brzina": 1.6
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "dvorana-prvenstva",
+        "x": 4,
+        "y": 147
+      },
+      {
+        "slika": "neon-visoki",
+        "x": 214,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "zgrada-ekran",
+        "x": 316,
+        "y": 147,
+        "animacija": "ekran-svijetli"
+      },
+      {
+        "slika": "ramen",
+        "x": 470,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "onigiri",
+        "x": 596,
+        "y": 150
+      },
+      {
+        "slika": "automati",
+        "x": 684,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "neon-siroki",
+        "x": 806,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "kamera",
+        "x": 968,
+        "y": 151
+      },
+      {
+        "slika": "zgrada-ekran",
+        "x": 1000,
+        "y": 147,
+        "animacija": "ekran-svijetli"
+      },
+      {
+        "slika": "metro-ulaz",
+        "x": 1144,
+        "y": 150,
+        "svjetla": true
+      },
+      {
+        "slika": "guzva",
+        "x": 1040,
+        "y": 151
+      },
+      {
+        "slika": "semafor",
+        "x": 1122,
+        "y": 151
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "sato",
+        "x": 132
+      },
+      {
+        "lik": "fumiko",
+        "x": 784
+      },
+      {
+        "lik": "haruka",
+        "x": 948
+      }
+    ],
+    "tocke": {
+      "hrana": 628,
+      "posao": 726,
+      "suvenir": 1226
+    },
+    "jozo": {
+      "x": 700,
+      "y": 104
+    },
+    "bezKulena": true,
+    "bijeg": 112,
+    "mamaZoveX": 430,
+    "uputa": "Hodaj strelicama ili tipkama A i D.\nShift je trčanje, E razgovor, Esc pauza.",
+    "uputaDodir": "Hodaj gumbima lijevo i desno.\nDvostruka strelica je trčanje, E razgovor.",
+    "svijetloTlo": true
+  },
+  "drift": {
+    "naziv": "Tokijski drift",
+    "sirina": 1200,
+    "tlo": 153,
+    "pocetakX": 78,
+    "miniigra": "drift",
+    "slojevi": [
+      {
+        "slika": "drift-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "drift-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "drift-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [],
+    "doba": "zalazak",
+    "predmeti": [
+      {
+        "slika": "dizalo",
+        "x": 24,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "sudacki-stol",
+        "x": 158,
+        "y": 150
+      },
+      {
+        "slika": "auto-plavi",
+        "x": 222,
+        "y": 149
+      },
+      {
+        "slika": "kombi-curry",
+        "x": 318,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "navijaci",
+        "x": 446,
+        "y": 150,
+        "animacija": "navijaci-masu"
+      },
+      {
+        "slika": "hladnjak-kranjska",
+        "x": 606,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "radionica",
+        "x": 744,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "hrpa-guma",
+        "x": 694,
+        "y": 151
+      },
+      {
+        "slika": "autic",
+        "x": 972,
+        "y": 153
+      },
+      {
+        "slika": "startna-vrata",
+        "x": 1052,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "garazna-lampa",
+        "x": 112,
+        "y": 180,
+        "svjetla": true
+      },
+      {
+        "slika": "garazna-lampa",
+        "x": 476,
+        "y": 180,
+        "svjetla": true
+      },
+      {
+        "slika": "garazna-lampa",
+        "x": 640,
+        "y": 180,
+        "svjetla": true
+      },
+      {
+        "slika": "garazna-lampa",
+        "x": 930,
+        "y": 180,
+        "svjetla": true
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "sato",
+        "x": 146
+      },
+      {
+        "lik": "trener",
+        "x": 594
+      },
+      {
+        "lik": "reika",
+        "x": 948
+      }
+    ],
+    "tocke": {
+      "hrana": 384,
+      "posao": 726,
+      "posaoSlika": "hrpa-guma",
+      "suvenir": 1184
+    },
+    "lokve": [
+      [
+        250,
+        54
+      ],
+      [
+        528,
+        48
+      ],
+      [
+        868,
+        60
+      ]
+    ],
+    "jozo": {
+      "x": 346,
+      "y": 81
+    },
+    "mamaZoveX": 450,
+    "uputa": "Potraži Reiku na kraju garaže.\nUsput se isplati razgovarati i raditi.",
+    "svijetloTlo": true
+  },
+  "fuji": {
+    "naziv": "Planina Fuji",
+    "sirina": 1160,
+    "tlo": 153,
+    "pocetakX": 70,
+    "miniigra": "uspon",
+    "slojevi": [
+      {
+        "slika": "fuji-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "fuji-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "fuji-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 1,
+        "x": 30,
+        "y": 20,
+        "brzina": 1.6
+      },
+      {
+        "kadar": 0,
+        "x": 210,
+        "y": 30,
+        "brzina": 1.1
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "vrata-jezero",
+        "x": 176,
+        "y": 142
+      },
+      {
+        "slika": "stalak-foto",
+        "x": 112,
+        "y": 151
+      },
+      {
+        "slika": "bor-snijeg",
+        "x": 2,
+        "y": 148
+      },
+      {
+        "slika": "bor-snijeg",
+        "x": 272,
+        "y": 149
+      },
+      {
+        "slika": "klupa-snijeg",
+        "x": 236,
+        "y": 150
+      },
+      {
+        "slika": "cajana",
+        "x": 330,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "hrpa-snijega",
+        "x": 560,
+        "y": 153
+      },
+      {
+        "slika": "snjegovic",
+        "x": 628,
+        "y": 151
+      },
+      {
+        "slika": "bor-snijeg",
+        "x": 680,
+        "y": 149
+      },
+      {
+        "slika": "kuca-planinara",
+        "x": 742,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "bor-snijeg",
+        "x": 880,
+        "y": 148
+      },
+      {
+        "slika": "staza-ulaz",
+        "x": 930,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "bor-snijeg",
+        "x": 1086,
+        "y": 149
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "emi",
+        "x": 140
+      },
+      {
+        "lik": "hana",
+        "x": 470
+      },
+      {
+        "lik": "daichi",
+        "x": 912
+      }
+    ],
+    "tocke": {
+      "hrana": 382,
+      "posao": 586,
+      "posaoSlika": "hrpa-snijega",
+      "suvenir": 1140
+    },
+    "camacX": 250,
+    "snijeg": true,
+    "jozo": {
+      "x": 642,
+      "y": 116
+    },
+    "mamaZoveX": 520,
+    "uputa": "Potraži vodiča na početku staze.\nHodaj tiho, Emi čeka savršen odraz.",
+    "svijetloTlo": true
+  },
+  "kyoto": {
+    "naziv": "Kyoto",
+    "sirina": 1200,
+    "tlo": 153,
+    "pocetakX": 66,
+    "miniigra": "caj",
+    "slojevi": [
+      {
+        "slika": "kyoto-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "kyoto-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "kyoto-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 90,
+        "y": 18,
+        "brzina": 1.4
+      },
+      {
+        "kadar": 1,
+        "x": 250,
+        "y": 28,
+        "brzina": 1.9
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "riksa",
+        "x": 150,
+        "y": 154
+      },
+      {
+        "slika": "kuca-kyoto",
+        "x": 226,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "lampioni",
+        "x": 356,
+        "y": 132,
+        "svjetla": true
+      },
+      {
+        "slika": "kuca-kolaci",
+        "x": 404,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "vrt-zid",
+        "x": 560,
+        "y": 149
+      },
+      {
+        "slika": "kameni-fenjer",
+        "x": 724,
+        "y": 151,
+        "svjetla": true
+      },
+      {
+        "slika": "cajna-kuca",
+        "x": 764,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "lampioni",
+        "x": 914,
+        "y": 132,
+        "svjetla": true
+      },
+      {
+        "slika": "crvena-vrata",
+        "x": 968,
+        "y": 152
+      },
+      {
+        "slika": "lisica",
+        "x": 952,
+        "y": 151
+      },
+      {
+        "slika": "crvena-vrata",
+        "x": 1022,
+        "y": 152
+      },
+      {
+        "slika": "crvena-vrata",
+        "x": 1076,
+        "y": 152
+      },
+      {
+        "slika": "crvena-vrata",
+        "x": 1130,
+        "y": 152
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "taro",
+        "x": 136
+      },
+      {
+        "lik": "kenji",
+        "x": 566
+      },
+      {
+        "lik": "sayuri",
+        "x": 800
+      }
+    ],
+    "tocke": {
+      "hrana": 470,
+      "posao": 640,
+      "suvenir": 1186
+    },
+    "jozo": {
+      "x": 286,
+      "y": 53
+    },
+    "mamaZoveX": 520,
+    "uputa": "Rikša neće krenuti bez Tara, a Taro bez čaja.\nPotraži čajnu kuću.",
+    "svijetloTlo": true
+  },
+  "nara": {
+    "naziv": "Nara",
+    "sirina": 1180,
+    "tlo": 153,
+    "pocetakX": 70,
+    "miniigra": "naklon",
+    "slojevi": [
+      {
+        "slika": "nara-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "nara-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "nara-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 1,
+        "x": 60,
+        "y": 22,
+        "brzina": 1.3
+      },
+      {
+        "kadar": 0,
+        "x": 220,
+        "y": 16,
+        "brzina": 1.8
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "stablo-nara",
+        "x": 6,
+        "y": 148
+      },
+      {
+        "slika": "jelen",
+        "x": 98,
+        "y": 154,
+        "animacija": "jelen-zvace"
+      },
+      {
+        "slika": "znak-jeleni",
+        "x": 176,
+        "y": 150
+      },
+      {
+        "slika": "kameni-fenjer",
+        "x": 214,
+        "y": 151,
+        "svjetla": true
+      },
+      {
+        "slika": "kameni-fenjer",
+        "x": 246,
+        "y": 151,
+        "svjetla": true
+      },
+      {
+        "slika": "stand-rezanci",
+        "x": 300,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "jelen",
+        "x": 404,
+        "y": 153,
+        "animacija": "jelen-gleda"
+      },
+      {
+        "slika": "hram-nara",
+        "x": 476,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "kameni-fenjer",
+        "x": 668,
+        "y": 151,
+        "svjetla": true
+      },
+      {
+        "slika": "stand-keksi",
+        "x": 716,
+        "y": 150
+      },
+      {
+        "slika": "jelen",
+        "x": 836,
+        "y": 153,
+        "animacija": "jelen-pase"
+      },
+      {
+        "slika": "stablo-nara",
+        "x": 888,
+        "y": 149
+      },
+      {
+        "slika": "ulaz-park",
+        "x": 984,
+        "y": 150
+      },
+      {
+        "slika": "jelen",
+        "x": 1072,
+        "y": 153,
+        "animacija": "jelen-gleda"
+      },
+      {
+        "slika": "stablo-nara",
+        "x": 1100,
+        "y": 149
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "midori",
+        "x": 962
+      },
+      {
+        "lik": "ryo",
+        "x": 154
+      },
+      {
+        "lik": "nana",
+        "x": 806
+      }
+    ],
+    "tocke": {
+      "hrana": 346,
+      "posao": 756,
+      "suvenir": 1166
+    },
+    "jozo": {
+      "x": 229,
+      "y": 121
+    },
+    "mamaZoveX": 600,
+    "uputa": "Jelen je pojeo kartu za brod.\nČuvarica Midori zna s njim razgovarati.",
+    "svijetloTlo": true
+  },
+  "osaka": {
+    "naziv": "Osaka",
+    "sirina": 1200,
+    "tlo": 153,
+    "pocetakX": 66,
+    "miniigra": "kuglice",
+    "slojevi": [
+      {
+        "slika": "osaka-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "osaka-sredina",
+        "brzina": 0.5,
+        "svjetla": true
+      },
+      {
+        "slika": "osaka-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 60,
+        "y": 20,
+        "brzina": 1.5
+      },
+      {
+        "kadar": 1,
+        "x": 230,
+        "y": 28,
+        "brzina": 2
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "most-osaka",
+        "x": -6,
+        "y": 149
+      },
+      {
+        "slika": "dostavni-bicikl",
+        "x": 164,
+        "y": 152
+      },
+      {
+        "slika": "kuca-hobotnica",
+        "x": 226,
+        "y": 147,
+        "animacija": "hobotnica-mase",
+        "svijetli": true
+      },
+      {
+        "slika": "kuca-skamp",
+        "x": 372,
+        "y": 147,
+        "svijetli": true
+      },
+      {
+        "slika": "terasa",
+        "x": 506,
+        "y": 151,
+        "svjetla": true
+      },
+      {
+        "slika": "kuca-zdjela",
+        "x": 622,
+        "y": 147,
+        "animacija": "stapici-mijesaju",
+        "svijetli": true
+      },
+      {
+        "slika": "stand-kuglice",
+        "x": 766,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "guzva",
+        "x": 914,
+        "y": 151
+      },
+      {
+        "slika": "guzva",
+        "x": 966,
+        "y": 150
+      },
+      {
+        "slika": "ulaz-trajekt",
+        "x": 1070,
+        "y": 149,
+        "svjetla": true
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "yuka",
+        "x": 146
+      },
+      {
+        "lik": "ren",
+        "x": 896
+      },
+      {
+        "lik": "ono",
+        "x": 1062
+      }
+    ],
+    "tocke": {
+      "hrana": 290,
+      "posao": 556,
+      "suvenir": 1184
+    },
+    "camacX": 470,
+    "jozo": {
+      "x": 828,
+      "y": 60
+    },
+    "mamaZoveX": 640,
+    "uputa": "Kulen je završio na jelovniku.\nKuhar Ren je za štandom s crvenim lampionom.",
+    "svijetloTlo": true
+  },
+  "sangaj": {
+    "naziv": "Šangaj",
+    "sirina": 1220,
+    "tlo": 153,
+    "pocetakX": 70,
+    "miniigra": "dizalo",
+    "slojevi": [
+      {
+        "slika": "sangaj-daleko",
+        "brzina": 0.2,
+        "svjetla": true
+      },
+      {
+        "slika": "sangaj-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "sangaj-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 40,
+        "y": 18,
+        "brzina": 1.7
+      },
+      {
+        "kadar": 1,
+        "x": 220,
+        "y": 26,
+        "brzina": 1.2
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "svjetiljka-obala",
+        "x": 28,
+        "y": 150,
+        "svjetla": true
+      },
+      {
+        "slika": "klupa-obala",
+        "x": 96,
+        "y": 151
+      },
+      {
+        "slika": "svjetiljka-obala",
+        "x": 218,
+        "y": 150,
+        "svjetla": true
+      },
+      {
+        "slika": "plesacice",
+        "x": 262,
+        "y": 152,
+        "animacija": "plesacice-plesu"
+      },
+      {
+        "slika": "zvucnik",
+        "x": 372,
+        "y": 152
+      },
+      {
+        "slika": "svjetiljka-obala",
+        "x": 412,
+        "y": 150,
+        "svjetla": true
+      },
+      {
+        "slika": "kamena-vrata",
+        "x": 446,
+        "y": 147
+      },
+      {
+        "slika": "stand-okruglice",
+        "x": 566,
+        "y": 149,
+        "svjetla": true
+      },
+      {
+        "slika": "rublje",
+        "x": 664,
+        "y": 96
+      },
+      {
+        "slika": "ducan-kutija",
+        "x": 690,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "hrpa-kutija",
+        "x": 826,
+        "y": 151
+      },
+      {
+        "slika": "kolica-wei",
+        "x": 906,
+        "y": 152
+      },
+      {
+        "slika": "neboder-ulaz",
+        "x": 996,
+        "y": 148,
+        "svijetli": true
+      },
+      {
+        "slika": "svjetiljka-obala",
+        "x": 1176,
+        "y": 150,
+        "svjetla": true
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "lan",
+        "x": 350
+      },
+      {
+        "lik": "bo",
+        "x": 806
+      },
+      {
+        "lik": "wei",
+        "x": 970
+      }
+    ],
+    "odlazi": {
+      "lik": "robot",
+      "x": 142
+    },
+    "tocke": {
+      "hrana": 612,
+      "posao": 850,
+      "posaoSlika": "hrpa-kutija",
+      "suvenir": 1204
+    },
+    "camacX": 180,
+    "bezKulena": true,
+    "jozo": {
+      "x": 760,
+      "y": 67
+    },
+    "mamaZoveX": 540,
+    "uputa": "Robot je usvojio kulen.\nNjegova inženjerka radi kod nebodera.",
+    "svijetloTlo": true
+  },
+  "peking": {
+    "naziv": "Peking",
+    "sirina": 1220,
+    "tlo": 153,
+    "pocetakX": 70,
+    "miniigra": "utrka",
+    "slojevi": [
+      {
+        "slika": "peking-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "peking-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "peking-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 1,
+        "x": 70,
+        "y": 20,
+        "brzina": 1.5
+      },
+      {
+        "kadar": 0,
+        "x": 240,
+        "y": 30,
+        "brzina": 1
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "svecana-vrata",
+        "x": 4,
+        "y": 148
+      },
+      {
+        "slika": "bakin-bicikl",
+        "x": 164,
+        "y": 153
+      },
+      {
+        "slika": "siva-kuca",
+        "x": 214,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "parkirani-bicikli",
+        "x": 352,
+        "y": 152
+      },
+      {
+        "slika": "crveni-zid",
+        "x": 438,
+        "y": 147
+      },
+      {
+        "slika": "stand-voce",
+        "x": 470,
+        "y": 152
+      },
+      {
+        "slika": "radionica-zmajeva",
+        "x": 614,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "zmaj-lasta",
+        "x": 560,
+        "y": 74,
+        "animacija": "zmaj-lebdi"
+      },
+      {
+        "slika": "zmaj-riba",
+        "x": 770,
+        "y": 62,
+        "animacija": "riba-lebdi"
+      },
+      {
+        "slika": "siva-kuca",
+        "x": 792,
+        "y": 147,
+        "svjetla": true
+      },
+      {
+        "slika": "trokolica-vozi",
+        "x": 922,
+        "y": 154
+      },
+      {
+        "slika": "kula-bubnjeva",
+        "x": 1062,
+        "y": 148,
+        "svjetla": true
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "zhao",
+        "x": 148
+      },
+      {
+        "lik": "hu",
+        "x": 736
+      },
+      {
+        "lik": "dong",
+        "x": 912
+      }
+    ],
+    "tocke": {
+      "hrana": 492,
+      "posao": 690,
+      "suvenir": 1204
+    },
+    "jozo": {
+      "x": 270,
+      "y": 73
+    },
+    "mamaZoveX": 560,
+    "uputa": "Baka Zhao ima ključ ulice.\nBez utrke nitko ne izlazi.",
+    "svijetloTlo": true
+  },
+  "zid": {
+    "naziv": "Kineski zid",
+    "sirina": 1200,
+    "tlo": 153,
+    "pocetakX": 78,
+    "miniigra": "stube",
+    "slojevi": [
+      {
+        "slika": "zid-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "zid-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "zid-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 30,
+        "y": 16,
+        "brzina": 2.2
+      },
+      {
+        "kadar": 1,
+        "x": 190,
+        "y": 30,
+        "brzina": 1.7
+      },
+      {
+        "kadar": 0,
+        "x": 300,
+        "y": 22,
+        "brzina": 2.6
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "kula-kriva",
+        "x": 4,
+        "y": 146,
+        "svjetla": true
+      },
+      {
+        "slika": "putokaz-zid",
+        "x": 168,
+        "y": 150
+      },
+      {
+        "slika": "zastava-zid",
+        "x": 250,
+        "y": 128,
+        "animacija": "zastava-vijori"
+      },
+      {
+        "slika": "stand-jaja",
+        "x": 296,
+        "y": 152
+      },
+      {
+        "slika": "dalekozor",
+        "x": 432,
+        "y": 151
+      },
+      {
+        "slika": "zastava-zid",
+        "x": 490,
+        "y": 128,
+        "animacija": "zastava-vijori"
+      },
+      {
+        "slika": "hrpa-opeka",
+        "x": 566,
+        "y": 151
+      },
+      {
+        "slika": "zastava-zid",
+        "x": 730,
+        "y": 128,
+        "animacija": "zastava-vijori"
+      },
+      {
+        "slika": "zastava-zid",
+        "x": 910,
+        "y": 128,
+        "animacija": "zastava-vijori"
+      },
+      {
+        "slika": "kula-zakljucana",
+        "x": 1020,
+        "y": 146,
+        "svjetla": true
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "shi",
+        "x": 552
+      },
+      {
+        "lik": "mei",
+        "x": 800
+      },
+      {
+        "lik": "fen",
+        "x": 996
+      }
+    ],
+    "tocke": {
+      "hrana": 342,
+      "posao": 616,
+      "posaoSlika": "hrpa-opeka",
+      "suvenir": 1184
+    },
+    "jozo": {
+      "x": 645,
+      "y": 111
+    },
+    "mamaZoveX": 460,
+    "uputa": "Mate je na krivoj kuli.\nČuvarica Fen ima ključ od iduće.",
+    "svijetloTlo": true
+  },
+  "xian": {
+    "naziv": "Xi'an",
+    "sirina": 1240,
+    "tlo": 153,
+    "pocetakX": 70,
+    "miniigra": "pravi",
+    "slojevi": [
+      {
+        "slika": "xian-daleko",
+        "brzina": 0.2,
+        "svjetla": true
+      },
+      {
+        "slika": "xian-sredina",
+        "brzina": 0.5,
+        "svjetla": true
+      },
+      {
+        "slika": "xian-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 1,
+        "x": 60,
+        "y": 22,
+        "brzina": 1.2
+      },
+      {
+        "kadar": 0,
+        "x": 230,
+        "y": 14,
+        "brzina": 1.6
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "vrata-xian",
+        "x": 4,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "niska-lampiona",
+        "x": 170,
+        "y": 150,
+        "svjetla": true
+      },
+      {
+        "slika": "stand-lepinje",
+        "x": 306,
+        "y": 150
+      },
+      {
+        "slika": "stand-tijesto",
+        "x": 424,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "niska-lampiona",
+        "x": 552,
+        "y": 150,
+        "svjetla": true
+      },
+      {
+        "slika": "stol-krhotine",
+        "x": 690,
+        "y": 152
+      },
+      {
+        "slika": "hala-jama",
+        "x": 806,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "pravi-ratnik",
+        "x": 1140,
+        "y": 152,
+        "animacija": "ratnik-trepne"
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "jin",
+        "x": 530
+      },
+      {
+        "lik": "su",
+        "x": 674
+      },
+      {
+        "lik": "guo",
+        "x": 956
+      }
+    ],
+    "tocke": {
+      "hrana": 352,
+      "posao": 482,
+      "suvenir": 1204
+    },
+    "bezKulena": true,
+    "jozo": {
+      "x": 860,
+      "y": 148
+    },
+    "mamaZoveX": 606,
+    "uputa": "Kulen je završio među ratnicima.\nČuvar Guo čuva jamu na kraju grada.",
+    "svijetloTlo": true
+  },
+  "chengdu": {
+    "naziv": "Chengdu",
+    "sirina": 1220,
+    "tlo": 153,
+    "pocetakX": 78,
+    "miniigra": "tiho",
+    "slojevi": [
+      {
+        "slika": "chengdu-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "chengdu-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "chengdu-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 50,
+        "y": 16,
+        "brzina": 1.1
+      },
+      {
+        "kadar": 1,
+        "x": 180,
+        "y": 26,
+        "brzina": 0.8
+      },
+      {
+        "kadar": 0,
+        "x": 270,
+        "y": 20,
+        "brzina": 1.3
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "ulaz-pande",
+        "x": 10,
+        "y": 150
+      },
+      {
+        "slika": "mala-panda",
+        "x": 150,
+        "y": 150,
+        "animacija": "mala-panda-visi"
+      },
+      {
+        "slika": "cajana-chengdu",
+        "x": 216,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "vruci-lonac",
+        "x": 428,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "hrpa-bambusa",
+        "x": 650,
+        "y": 152
+      },
+      {
+        "slika": "platforma-pande",
+        "x": 752,
+        "y": 150
+      },
+      {
+        "slika": "panda-spava",
+        "x": 806,
+        "y": 126,
+        "animacija": "panda-dise"
+      },
+      {
+        "slika": "mala-panda",
+        "x": 1000,
+        "y": 150,
+        "animacija": "mala-panda-visi"
+      },
+      {
+        "slika": "stajaliste",
+        "x": 1112,
+        "y": 152
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "tao",
+        "x": 384
+      },
+      {
+        "lik": "rong",
+        "x": 586
+      },
+      {
+        "lik": "ping",
+        "x": 946
+      }
+    ],
+    "tocke": {
+      "hrana": 480,
+      "posao": 684,
+      "posaoSlika": "hrpa-bambusa",
+      "suvenir": 1204
+    },
+    "bezKulena": true,
+    "jozo": {
+      "x": 300,
+      "y": 60
+    },
+    "mamaZoveX": 560,
+    "uputa": "Panda je zagrlila kulen i zaspala.\nNjegovateljica Ping čuva joj san.",
+    "svijetloTlo": true
+  },
+  "guilin": {
+    "naziv": "Guilin",
+    "sirina": 1220,
+    "tlo": 153,
+    "pocetakX": 78,
+    "miniigra": "splav",
+    "slojevi": [
+      {
+        "slika": "guilin-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "guilin-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "guilin-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 1,
+        "x": 40,
+        "y": 18,
+        "brzina": 3.2
+      },
+      {
+        "kadar": 0,
+        "x": 160,
+        "y": 28,
+        "brzina": 2.6
+      },
+      {
+        "kadar": 1,
+        "x": 290,
+        "y": 14,
+        "brzina": 3.6
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "stanica-guilin",
+        "x": 4,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "stafelaj",
+        "x": 214,
+        "y": 152
+      },
+      {
+        "slika": "rostilj-riba",
+        "x": 366,
+        "y": 152
+      },
+      {
+        "slika": "bivol",
+        "x": 506,
+        "y": 150,
+        "animacija": "bivol-zvace"
+      },
+      {
+        "slika": "mreze-obala",
+        "x": 640,
+        "y": 150
+      },
+      {
+        "slika": "splav",
+        "x": 912,
+        "y": 150,
+        "animacija": "kormoran-susi"
+      },
+      {
+        "slika": "bivol",
+        "x": 1090,
+        "y": 150,
+        "animacija": "bivol-zvace"
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "luo",
+        "x": 282
+      },
+      {
+        "lik": "yan",
+        "x": 790
+      },
+      {
+        "lik": "chen",
+        "x": 1016
+      }
+    ],
+    "tocke": {
+      "hrana": 396,
+      "posao": 694,
+      "suvenir": 1202
+    },
+    "camacX": 560,
+    "jozo": {
+      "x": 948,
+      "y": 138
+    },
+    "mamaZoveX": 460,
+    "uputa": "Kolodvor je niz rijeku.\nRibar Chen ima splav, ali nema kormilo.",
+    "svijetloTlo": true
+  },
+  "hong-kong": {
+    "naziv": "Hong Kong",
+    "sirina": 1240,
+    "tlo": 153,
+    "pocetakX": 78,
+    "miniigra": "trajekt",
+    "slojevi": [
+      {
+        "slika": "hong-kong-daleko",
+        "brzina": 0.2,
+        "svjetla": true
+      },
+      {
+        "slika": "hong-kong-sredina",
+        "brzina": 0.5,
+        "svjetla": true
+      },
+      {
+        "slika": "hong-kong-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 60,
+        "y": 14,
+        "brzina": 4.2
+      },
+      {
+        "kadar": 1,
+        "x": 170,
+        "y": 24,
+        "brzina": 3.4
+      },
+      {
+        "kadar": 0,
+        "x": 280,
+        "y": 18,
+        "brzina": 4.8
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "neon-kuca",
+        "x": 4,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "tramvaj-kat",
+        "x": 164,
+        "y": 151,
+        "svjetla": true
+      },
+      {
+        "slika": "stand-tortice",
+        "x": 326,
+        "y": 150
+      },
+      {
+        "slika": "carina",
+        "x": 470,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "bitva-konop",
+        "x": 748,
+        "y": 152
+      },
+      {
+        "slika": "pristan-trajekt",
+        "x": 884,
+        "y": 148,
+        "svjetla": true
+      },
+      {
+        "slika": "neon-kuca",
+        "x": 1062,
+        "y": 148,
+        "svjetla": true
+      }
+    ],
+    "likovi": [
+      {
+        "lik": "lok",
+        "x": 290
+      },
+      {
+        "lik": "kit",
+        "x": 832
+      },
+      {
+        "lik": "mok",
+        "x": 570
+      }
+    ],
+    "tocke": {
+      "hrana": 372,
+      "posao": 776,
+      "suvenir": 1222
+    },
+    "jozo": {
+      "x": 1022,
+      "y": 62
+    },
+    "uputa": "Carina ne zna gdje upisati kulen.\nCarinica Mok čeka između dva šaltera.",
+    "svijetloTlo": true
+  }
+}

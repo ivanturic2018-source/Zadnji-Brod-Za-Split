@@ -1,0 +1,14 @@
+{
+  "naslov": "Secret Level",
+  "koraci": [
+    { "gdje": "Planina Fuji", "tekst": "Uzmi suvenir: pečat\ns vrha staze." },
+    { "gdje": "Xi'an, vojska od terakote", "tekst": "Prije mini igre tri puta\nse nakloni pravom ratniku." },
+    { "gdje": "Xi'an, gradske zidine", "tekst": "Odigraj mini igru i skreni\nza svjetlom lampiona." }
+  ],
+  "savjet": {
+    "jos": "Stigneš i u spremljenoj igri.\nU izborniku odaberi \"Nastavi\".",
+    "nova": "Kreni s \"Nova igra\". Sve tri\nstvari moraju biti u istoj igri.",
+    "otkriven": "Dvor već poznaješ. Car te\nčeka i u novoj igri."
+  },
+  "natrag": "Natrag"
+}

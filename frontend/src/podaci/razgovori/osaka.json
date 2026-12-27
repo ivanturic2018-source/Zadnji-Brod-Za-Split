@@ -1,0 +1,338 @@
+{
+  "uvod": [
+    {
+      "tko": "yuka",
+      "tekst": "Stani! Ti si onaj s novim nadjevom!"
+    },
+    {
+      "tko": "mate",
+      "tekst": "S kakvim nadjevom?"
+    },
+    {
+      "tko": "yuka",
+      "tekst": "Crven, vezan špagom. Već je na jelovniku, odmah ispod hobotnice."
+    },
+    {
+      "tko": "mate",
+      "tekst": "To je kulen! On nije nadjev, on je vozilo!"
+    },
+    {
+      "tko": "yuka",
+      "tekst": "Ovdje se sve može omotati tijestom. Jučer su omotali šalicu."
+    },
+    {
+      "tko": "yuka",
+      "tekst": "Kuhar Ren prima narudžbe već cijeli dan. Red je do mosta."
+    },
+    {
+      "tko": null,
+      "slika": "portret-jozo",
+      "naslov": "Sir Jozo",
+      "tekst": "(Sir Jozo pročita jelovnik do kraja. Na trećem mjestu piše: perad.)"
+    }
+  ],
+  "camac": [
+    {
+      "tko": "mate",
+      "tekst": "Opet netko maše! Ovdje su ljudi stvarno pristojni."
+    },
+    {
+      "tko": "mate",
+      "tekst": "I onaj na jezeru imao je istu kapu. Valjda je takva moda."
+    },
+    {
+      "tko": null,
+      "slika": "portret-jozo",
+      "naslov": "Sir Jozo",
+      "tekst": "(Sir Jozo zatvori oči i polako odmahne glavom.)"
+    }
+  ],
+  "mama": {
+    "citav": [
+      {
+        "tko": "mate",
+        "tekst": "U Osaki, mama. Jesam, sve što ima štapić. Kulen je čitav, ali je na jelovniku."
+      },
+      {
+        "tko": null,
+        "zvuk": "zvakanje",
+        "tekst": "(Iza mamina glasa netko žvače papir, a ženski glas kaže: \"Prvo naklon, pa onda karta!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, tko to žvače?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Perilica. Opet je uzela čarapu."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A tko se klanja?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Ja. Tražim drugu. Ajde, moram trčati, gladni su!"
+      }
+    ],
+    "nacet": [
+      {
+        "tko": "mate",
+        "tekst": "U Osaki, mama. Jesam. Kulen je... tražen."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Tražen ili načet? Nemoj mi izmišljati riječi."
+      },
+      {
+        "tko": null,
+        "zvuk": "zvakanje",
+        "tekst": "(Iza mamina glasa netko žvače papir, a ženski glas kaže: \"Prvo naklon, pa onda karta!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, tko to žvače?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Perilica. Opet je uzela čarapu. Ajde, moram trčati, gladni su!"
+      }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Kupi kuglice na štapiću",
+      "prizor": "Kuglice su vruće kao sunce. Mate je\njednu pojeo, a druga je pojela njega.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Nosi narudžbe za Yuku",
+      "prizor": "Sve je stiglo toplo i pravim ljudima.\nJedan je stol ustao i zapljeskao.",
+      "poslije": [
+        {
+          "tko": "yuka",
+          "tekst": "Da imaš zvono, bio bi jedan od nas! Evo ti tisuću jena. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji iza ulaza na trajekt",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-osaka",
+          "naslov": "Suvenir: lampion hobotnica",
+          "tekst": "Ima osam krakova i jednu žarulju. Mate joj je odmah dao ime. Zove se Šime."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Nakon pečenja čeka te trajekt.",
+    "kreni": "Stani za ploču",
+    "scena": [
+      {
+        "tko": "ren",
+        "tekst": "Kuglica mora biti zlatna. Prerano je kaša, a prekasno je ugljen."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A kako ću znati kad je zlatna?"
+      },
+      {
+        "tko": "ren",
+        "tekst": "Ona to zna. Ti samo budi ondje."
+      },
+      {
+        "tko": null,
+        "slika": "portret-jozo",
+        "naslov": "Sir Jozo",
+        "tekst": "(Sir Jozo se od vruće ploče odmakne tri koraka. Pa još dva.)"
+      }
+    ]
+  },
+  "likovi": {
+    "yuka": {
+      "uputa": "Razgovaraj s Yukom",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Kako voziš bicikl kroz ovu gužvu?"
+        },
+        {
+          "tko": "yuka",
+          "tekst": "Zvono, osmijeh i malo krivnje."
+        },
+        {
+          "tko": "yuka",
+          "tekst": "Tvoj kulen sam izazvala na utrku do mosta. Tko izgubi, nosi narudžbe."
+        },
+        {
+          "tko": "mate",
+          "tekst": "I tko je pobijedio?"
+        },
+        {
+          "tko": "yuka",
+          "tekst": "On. Na nizbrdici ga ništa ne drži, ni špaga. Zato mi sad treba netko za narudžbe."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "yuka",
+          "tekst": "Tri zdjele u ruci su vještina. Pet zdjela je žurba."
+        }
+      ]
+    },
+    "ono": {
+      "uputa": "Razgovaraj s gospodinom Onom",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Je li ovo trajekt za Šangaj?"
+        },
+        {
+          "tko": "ono",
+          "tekst": "Jest. Kartu, molim."
+        },
+        {
+          "tko": null,
+          "tekst": "(Gospodin Ono dugo gleda kartu. Na njoj piše: HONG, pa malo trave, pa KONG.)"
+        },
+        {
+          "tko": "ono",
+          "tekst": "Jeste li sjedili na njoj?"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Pojeo ju je jelen."
+        },
+        {
+          "tko": "ono",
+          "tekst": "Broj 7? Zašto odmah niste rekli. Onda vrijedi."
+        },
+        {
+          "tko": "ono",
+          "tekst": "Vozila se ukrcavaju prva. Vidim da vam je vozilo u ruksaku."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "ono",
+          "tekst": "Krećemo čim kuhar Ren pošalje večeru. Kapetan ne isplovljava gladan."
+        }
+      ]
+    },
+    "ren": {
+      "uputa": "Razgovaraj s kuharom Renom",
+      "prvi": [
+        {
+          "tko": "ren",
+          "tekst": "Napokon, dobavljač! Stavi ga na dasku."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Nisam dobavljač! To je kulen moje tete."
+        },
+        {
+          "tko": "ren",
+          "tekst": "Kulen! Prekrasna riječ. Upravo sam je napisao na ploču."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Obrišite je! On se ne smije rezati."
+        },
+        {
+          "tko": "ren",
+          "tekst": "Ne mogu. Četrdeset ljudi čeka nadjev koji još nitko nije probao. To je ovdje važnije od vremenske prognoze."
+        },
+        {
+          "tko": "ren",
+          "tekst": "Čaj? Skuhao sam ga za cijeli red. Red je dug, pa je i čajnik."
+        },
+        {
+          "tko": "ren",
+          "tekst": "Riješi me reda i kulen je slobodan."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "ren",
+          "tekst": "Red je sad već do drugog mosta. Jesi li smislio?"
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Daj redu da proba",
+          "prizor": "Četrdeset ljudi, četrdeset mrvica.\nDvoje je zaplakalo.",
+          "poslije": [
+            {
+              "tko": "ren",
+              "tekst": "Vidio sam im lica. Ovo se ne smije prodavati. Ovo se nasljeđuje."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Teta Kata kaže isto."
+            },
+            {
+              "tko": "ren",
+              "tekst": "Kulen je slobodan, ali red je sad još gladniji. Javi mi kad si spreman za ploču."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Nasjeckaj drugi nadjev",
+          "prizor": "Brdo hobotnice i brdo luka.\nMate plače, ali samo zbog luka.",
+          "poslije": [
+            {
+              "tko": "ren",
+              "tekst": "Kakva preciznost! Kuhaš li i kod kuće?"
+            },
+            {
+              "tko": "mate",
+              "tekst": "Mama me pušta samo do stola."
+            },
+            {
+              "tko": "ren",
+              "tekst": "Nadjeva ima, kulen je slobodan. Sad to još netko mora ispeći. Javi mi kad si spreman."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Plati redu večeru",
+          "prizor": "Četrdeset porcija iz štanda preko puta.\nNjegov vlasnik plače od sreće.",
+          "poslije": [
+            {
+              "tko": "ren",
+              "tekst": "Poslao si moj red konkurenciji?!"
+            },
+            {
+              "tko": "mate",
+              "tekst": "Samo da spasim kulen."
+            },
+            {
+              "tko": "ren",
+              "tekst": "Preko puta je moj brat. Kaže da su i dalje gladni i da ti zahvaljuje na novoj terasi. Javi mi kad si spreman za ploču."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "ren",
+              "tekst": "Razmišljaj brže. Red se namnožio."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "ren",
+          "tekst": "Ploča je vruća, tijesto je spremno, a kulen je na sigurnom. Možemo?"
+        }
+      ],
+      "obavijest": "Kulen više nije na jelovniku.\nJavi se kuharu Renu kad si spreman za ploču."
+    }
+  }
+}

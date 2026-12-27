@@ -1,0 +1,326 @@
+{
+  "uvod": [
+    {
+      "tko": "mate",
+      "tekst": "Ruksak sam spustio samo da slikam ratnike! I nema ga!"
+    },
+    {
+      "tko": "guo",
+      "tekst": "Tiše, molim. Vojska spava."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Zeleni ruksak! U njemu je kulen!"
+    },
+    {
+      "tko": "guo",
+      "tekst": "Kulen... Dakle, tako se zove. Upravo smo ga upisali kao predmet 8001."
+    },
+    {
+      "tko": "mate",
+      "tekst": "To nije predmet, to je kobasica!"
+    },
+    {
+      "tko": "guo",
+      "tekst": "Stajao je u redu s ratnicima, miran i dostojanstven. Očito je dio nalazišta."
+    },
+    {
+      "tko": null,
+      "slika": "portret-jozo",
+      "naslov": "Sir Jozo",
+      "tekst": "(Sir Jozo za probu stane mirno. Čuvar ga upiše kao 8002.)"
+    }
+  ],
+  "mama": {
+    "citav": [
+      {
+        "tko": "mate",
+        "tekst": "U Xi'anu, mama. Jesam, lepinju s mesom. Kulen je u muzeju."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Lijepo, neka malo vidi kulture."
+      },
+      {
+        "tko": null,
+        "zvuk": "gong",
+        "tekst": "(Iza mamina glasa zagrmi gong, a netko viče: \"Treći gost ove godine! Stavite vodu za čaj!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, kakav je to gong?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Poklopac. Ispao mi je iz ruke."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A zašto tako puše?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Napa. Na najjače. Ajde, moram, izlaz je skroz na drugom kraju!"
+      }
+    ],
+    "nacet": [
+      {
+        "tko": "mate",
+        "tekst": "U Xi'anu, mama. Jesam, lepinju s mesom. Kulen je u muzeju. Veći dio."
+      },
+      {
+        "tko": "mama",
+        "tekst": "A gdje je manji?!"
+      },
+      {
+        "tko": null,
+        "zvuk": "gong",
+        "tekst": "(Iza mamina glasa zagrmi gong, a netko viče: \"Treći gost ove godine! Stavite vodu za čaj!\")"
+      },
+      {
+        "tko": "mate",
+        "tekst": "Mama, kakav je to gong?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Poklopac. Ispao mi je iz ruke."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A zašto tako puše?"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Napa. Na najjače. Ajde, moram, izlaz je skroz na drugom kraju!"
+      }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Kupi lepinju s mesom",
+      "prizor": "Topla lepinja, sjeckano meso i luk.\nMate je na trenutak bio kod kuće.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Razvlači rezance kod majstorice Jin",
+      "prizor": "Jedan komad tijesta, presavijen puno puta.\nMate više ne zna gdje mu je početak.",
+      "poslije": [
+        {
+          "tko": "jin",
+          "tekst": "Svi jednako debeli! Gotovo svi. Evo ti osamdeset juana. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji iza zadnjeg ratnika",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-xian",
+          "naslov": "Suvenir: mali ratnik od gline",
+          "tekst": "Star je dvije tisuće godina, a na leđima mu viri nešto dugačko. Arheolozi o tome ne vole razgovarati."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Nakon jama te čeka spavaći vlak.",
+    "kreni": "Upali lampu",
+    "scena": [
+      {
+        "tko": "guo",
+        "tekst": "Svi su isti, a samo jedan nosi tvoj ruksak: zelene naramenice i predmet 8001 iza ramena."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A ako pokažem krivoga?"
+      },
+      {
+        "tko": "guo",
+        "tekst": "Onda mu se zajedno ispričamo. To potraje."
+      },
+      {
+        "tko": null,
+        "slika": "portret-jozo",
+        "naslov": "Sir Jozo",
+        "tekst": "(Sir Jozo ponjuši zrak. Svuda glina, a negdje malo paprike.)"
+      }
+    ]
+  },
+  "likovi": {
+    "jin": {
+      "uputa": "Razgovaraj s majstoricom Jin",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Kako dobijete toliko rezanaca iz jednog komada?"
+        },
+        {
+          "tko": "jin",
+          "tekst": "Razvučem i presavijem. Jedan, dva, četiri, osam. Ostalo je računica."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A kad stanete?"
+        },
+        {
+          "tko": "jin",
+          "tekst": "Kad ih gost prestane brojati."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Moja mama tako radi s pitanjima."
+        },
+        {
+          "tko": "jin",
+          "tekst": "Pametna žena. Dođi za dasku, pokazat ću ti."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "jin",
+          "tekst": "Tijesto osjeti strah. Zato ga vuci kao da znaš što radiš."
+        }
+      ]
+    },
+    "su": {
+      "uputa": "Razgovaraj s arheologinjom Su",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Što to slažete?"
+        },
+        {
+          "tko": "su",
+          "tekst": "Ratnika. Imam tristo dijelova i nijednu sliku na kutiji."
+        },
+        {
+          "tko": "mate",
+          "tekst": "I koliko već traje?"
+        },
+        {
+          "tko": "su",
+          "tekst": "Devet godina. Prošli tjedan je dobio uho."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Čuvar kaže da su svi isti."
+        },
+        {
+          "tko": "su",
+          "tekst": "Gotovo svi. Jedan ponekad trepne, ali to ne pišem u izvještaje."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "su",
+          "tekst": "Ako ti koji trepne, lijepo mu se nakloni. Stara je to vojska, drži do pristojnosti."
+        }
+      ]
+    },
+    "guo": {
+      "uputa": "Razgovaraj s čuvarom Guom",
+      "prvi": [
+        {
+          "tko": "guo",
+          "tekst": "Predmet 8001: duguljast, čvrst, star barem dvije tisuće godina."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Šest mjeseci! Visio je na čavlu kod tete Kate!"
+        },
+        {
+          "tko": "guo",
+          "tekst": "Tradicionalna izrada, dakle. To samo potvrđuje moju teoriju."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Ali ja s njim moram na brod!"
+        },
+        {
+          "tko": "guo",
+          "tekst": "Za povrat treba dokaz da nije iz jame. Čaj? Dok se dokazi skupljaju, popijem čajnik. Prošli put sedam."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "guo",
+          "tekst": "Imaš li dokaz? Predmet 8001 u međuvremenu je dobio svoju razglednicu."
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Daj uzorak na analizu",
+          "prizor": "Uzorak je otišao u laboratorij.\nLaboratorij je triput tražio još.",
+          "poslije": [
+            {
+              "tko": "guo",
+              "tekst": "Nalaz: paprika, češnjak, sol. Terakote nema ni u tragovima."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Rekao sam! Gdje je?"
+            },
+            {
+              "tko": "guo",
+              "tekst": "Vraćen na svoje mjesto, među ratnike. Morat ćeš ga prepoznati sam. Javi mi kad kreneš."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Očisti ratnike četkicom",
+          "prizor": "Mate je očistio četrdeset ratnika.\nZa trojicu bi se zakleo da su kihnuli.",
+          "poslije": [
+            {
+              "tko": "guo",
+              "tekst": "Tko tako čisti tuđe uši, taj ne laže. Predmet je tvoj."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Hvala! Gdje je?"
+            },
+            {
+              "tko": "guo",
+              "tekst": "Netko ga je vratio među ratnike. Javi mi kad kreneš u potragu."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Kupi kulenu ulaznicu",
+          "prizor": "Tko ima ulaznicu, taj je posjetitelj.\nA posjetitelji na kraju dana idu kući.",
+          "poslije": [
+            {
+              "tko": "guo",
+              "tekst": "Jedna odrasla ulaznica, za kobasicu. Sve po propisu."
+            },
+            {
+              "tko": "mate",
+              "tekst": "I gdje je sad?"
+            },
+            {
+              "tko": "guo",
+              "tekst": "U razgledu, među ratnicima. Javi mi kad kreneš po njega."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "guo",
+              "tekst": "Ne žuri. Oni stoje dvije tisuće i dvjesto godina i nitko se nije požalio."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "guo",
+          "tekst": "U jamama štedimo struju, pa ti dajem lampu. Kad ga nađeš, selimo u iduću jamu. Ima ih pet. Spreman?"
+        }
+      ],
+      "obavijest": "Kulen je službeno opet tvoj.\nJavi se čuvaru Guu kad si spreman za jame."
+    }
+  }
+}

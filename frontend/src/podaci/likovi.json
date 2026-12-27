@@ -1,0 +1,684 @@
+{
+  "mate": {
+    "ime": "Mate",
+    "izgled": {
+      "koza": "#f6bf8f",
+      "kosa": "#5e3423",
+      "frizura": "kratka",
+      "gore": "#fffaf0",
+      "dolje": "#3f6cb8",
+      "pozadina": "#3f9a72"
+    }
+  },
+  "mama": {
+    "ime": "Mama Nediljka",
+    "izgled": {
+      "koza": "#efb184",
+      "kosa": "#4a2b33",
+      "frizura": "pundja",
+      "gore": "#8a5bb0",
+      "dolje": "#4a3d9e",
+      "naocale": true,
+      "star": true,
+      "pozadina": "#f5b3b0"
+    }
+  },
+  "kata": {
+    "ime": "Teta Kata",
+    "izgled": {
+      "koza": "#f3b98a",
+      "kosa": "#9a8fa6",
+      "frizura": "pundja",
+      "gore": "#c2447a",
+      "dolje": "#c2447a",
+      "suknja": true,
+      "pregaca": "#fff1d0",
+      "star": true,
+      "pozadina": "#8fc7dc"
+    }
+  },
+  "stipe": {
+    "ime": "Kapetan Stipe",
+    "izgled": {
+      "koza": "#f0b080",
+      "kosa": "#e8e2ee",
+      "frizura": "kratka",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#27407a",
+      "gore": "#33456e",
+      "dolje": "#27407a",
+      "tregeri": "#ffc247",
+      "star": true,
+      "pozadina": "#2ba7b8"
+    }
+  },
+  "sato": {
+    "ime": "Gospodin Sato",
+    "izgled": {
+      "koza": "#efc096",
+      "kosa": "#2f2a3e",
+      "frizura": "kratka",
+      "gore": "#3d4a78",
+      "dolje": "#2c3355",
+      "naocale": true,
+      "pozadina": "#d9c3e8"
+    }
+  },
+  "fumiko": {
+    "ime": "Baka Fumiko",
+    "izgled": {
+      "koza": "#efc096",
+      "kosa": "#cfc6d6",
+      "frizura": "pundja",
+      "gore": "#3f9a8a",
+      "dolje": "#2f6f78",
+      "suknja": true,
+      "pregaca": "#fff1d0",
+      "star": true,
+      "pozadina": "#f5b3b0"
+    }
+  },
+  "haruka": {
+    "ime": "Haruka",
+    "izgled": {
+      "koza": "#f3c79c",
+      "kosa": "#2a2036",
+      "frizura": "duga",
+      "gore": "#ff6f91",
+      "dolje": "#33335c",
+      "pozadina": "#8fd4e8"
+    }
+  },
+  "hrkac": {
+    "ime": "Gospodin koji hrče",
+    "izgled": {
+      "koza": "#eeb489",
+      "kosa": "#8d83a3",
+      "frizura": "celav",
+      "gore": "#8a7a5a",
+      "dolje": "#4a4660",
+      "brkovi": true,
+      "star": true,
+      "pozadina": "#6b7a9e"
+    }
+  },
+  "reika": {
+    "ime": "Reika",
+    "izgled": {
+      "koza": "#efc096",
+      "kosa": "#8f3f52",
+      "frizura": "pundja",
+      "gore": "#fff1d0",
+      "dolje": "#e8742c",
+      "tregeri": "#e8742c",
+      "pozadina": "#7fc4b0"
+    }
+  },
+  "trener": {
+    "ime": "Trener Vinko",
+    "izgled": {
+      "koza": "#eeb489",
+      "kosa": "#a8a0ac",
+      "frizura": "kratka",
+      "pokrivalo": "vunena",
+      "bojaPokrivala": "#2f8f5a",
+      "gore": "#2f8f5a",
+      "dolje": "#2c3355",
+      "brkovi": true,
+      "star": true,
+      "pozadina": "#a9c98a"
+    }
+  },
+  "aoki": {
+    "ime": "Kondukterka Aoki",
+    "izgled": {
+      "koza": "#f3c79c",
+      "kosa": "#2a2036",
+      "frizura": "duga",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#2f7f86",
+      "gore": "#2f7f86",
+      "dolje": "#27405a",
+      "pozadina": "#f2d7a8"
+    }
+  },
+  "emi": {
+    "ime": "Fotografkinja Emi",
+    "izgled": {
+      "koza": "#f3c79c",
+      "kosa": "#2a2036",
+      "frizura": "duga",
+      "pokrivalo": "vunena",
+      "bojaPokrivala": "#e0567a",
+      "gore": "#f2b632",
+      "dolje": "#3f4f7a",
+      "pozadina": "#a9c9e8"
+    }
+  },
+  "hana": {
+    "ime": "Gospođa Hana",
+    "izgled": {
+      "koza": "#efc096",
+      "kosa": "#d8d0dc",
+      "frizura": "pundja",
+      "gore": "#7a4a8a",
+      "dolje": "#5a3570",
+      "suknja": true,
+      "pregaca": "#fff1d0",
+      "star": true,
+      "pozadina": "#e8c9a0"
+    }
+  },
+  "daichi": {
+    "ime": "Vodič Daichi",
+    "izgled": {
+      "koza": "#e0a878",
+      "kosa": "#3a3040",
+      "frizura": "kratka",
+      "brada": true,
+      "pokrivalo": "vunena",
+      "bojaPokrivala": "#3f7a5a",
+      "gore": "#d8432f",
+      "dolje": "#4a4660",
+      "pozadina": "#c9dcea"
+    }
+  },
+  "goro": {
+    "ime": "Vozač Goro",
+    "izgled": {
+      "koza": "#eeb489",
+      "kosa": "#6a6474",
+      "frizura": "kratka",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#27405a",
+      "gore": "#dfe8ea",
+      "dolje": "#27405a",
+      "brkovi": true,
+      "naocale": true,
+      "star": true,
+      "pozadina": "#8fb4a0"
+    }
+  },
+  "sayuri": {
+    "ime": "Majstorica Sayuri",
+    "izgled": {
+      "koza": "#f3cda6",
+      "kosa": "#2a2036",
+      "frizura": "pundja",
+      "gore": "#4a7a6a",
+      "dolje": "#35604f",
+      "suknja": true,
+      "star": true,
+      "pozadina": "#e2cfa8"
+    }
+  },
+  "taro": {
+    "ime": "Taro",
+    "izgled": {
+      "koza": "#dfa474",
+      "kosa": "#2a2036",
+      "frizura": "kratka",
+      "gore": "#2f4d8c",
+      "dolje": "#2f4d8c",
+      "kratke": true,
+      "pokrivalo": "beretka",
+      "bojaPokrivala": "#fff1d0",
+      "pozadina": "#f0a890"
+    }
+  },
+  "kenji": {
+    "ime": "Vrtlar Kenji",
+    "izgled": {
+      "koza": "#e6b083",
+      "kosa": "#b0a8b8",
+      "frizura": "celav",
+      "gore": "#8a7a5a",
+      "dolje": "#5f5340",
+      "brada": true,
+      "star": true,
+      "pozadina": "#b7c98a"
+    }
+  },
+  "midori": {
+    "ime": "Čuvarica Midori",
+    "izgled": {
+      "koza": "#efc096",
+      "kosa": "#4a2f2a",
+      "frizura": "duga",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#4f8f4a",
+      "gore": "#6fa84f",
+      "dolje": "#5a4a3a",
+      "pozadina": "#cfe0a0"
+    }
+  },
+  "ryo": {
+    "ime": "Redovnik Ryo",
+    "izgled": {
+      "koza": "#e6b083",
+      "kosa": "#8d8494",
+      "frizura": "celav",
+      "gore": "#e08a2b",
+      "dolje": "#b8641f",
+      "suknja": true,
+      "star": true,
+      "pozadina": "#c9b0d8"
+    }
+  },
+  "nana": {
+    "ime": "Nana",
+    "izgled": {
+      "koza": "#f3c79c",
+      "kosa": "#5e3423",
+      "frizura": "pundja",
+      "gore": "#fff1d0",
+      "dolje": "#c25a7a",
+      "pregaca": "#e8b43c",
+      "pozadina": "#f2c9a0"
+    }
+  },
+  "yuka": {
+    "ime": "Dostavljačica Yuka",
+    "izgled": {
+      "koza": "#f3c79c",
+      "kosa": "#2a2036",
+      "frizura": "duga",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#ff8a3c",
+      "gore": "#ff8a3c",
+      "dolje": "#3a3f5c",
+      "pozadina": "#a9dcc4"
+    }
+  },
+  "ren": {
+    "ime": "Kuhar Ren",
+    "izgled": {
+      "koza": "#e8b088",
+      "kosa": "#2f2430",
+      "frizura": "kratka",
+      "pokrivalo": "beretka",
+      "bojaPokrivala": "#d8432f",
+      "gore": "#fffaf0",
+      "dolje": "#3a3f5c",
+      "pregaca": "#d8432f",
+      "brada": true,
+      "pozadina": "#f2c46a"
+    }
+  },
+  "ono": {
+    "ime": "Gospodin Ono",
+    "izgled": {
+      "koza": "#eebf94",
+      "kosa": "#8d8494",
+      "frizura": "kratka",
+      "gore": "#2f7f86",
+      "dolje": "#27405a",
+      "naocale": true,
+      "brkovi": true,
+      "star": true,
+      "pozadina": "#9fb4d8"
+    }
+  },
+  "ling": {
+    "ime": "Časnica Ling",
+    "izgled": {
+      "koza": "#f3cda6",
+      "kosa": "#2a2036",
+      "frizura": "pundja",
+      "gore": "#fffaf0",
+      "dolje": "#27407a",
+      "tregeri": "#e8b43c",
+      "pozadina": "#8fc7dc"
+    }
+  },
+  "robot": {
+    "ime": "Robot-konobar B-6",
+    "izgled": {
+      "koza": "#dfe8ea",
+      "kosa": "#5fc4e8",
+      "frizura": "duga",
+      "gore": "#dfe8ea",
+      "dolje": "#8f97a8",
+      "pozadina": "#a9d8e8"
+    }
+  },
+  "wei": {
+    "ime": "Inženjerka Wei",
+    "izgled": {
+      "koza": "#f3cda6",
+      "kosa": "#2a2036",
+      "frizura": "kratka",
+      "gore": "#f2c04a",
+      "dolje": "#3a4a6a",
+      "tregeri": "#3a4a6a",
+      "naocale": true,
+      "pozadina": "#b7d4c4"
+    }
+  },
+  "lan": {
+    "ime": "Gospođa Lan",
+    "izgled": {
+      "koza": "#efc096",
+      "kosa": "#5a3a4a",
+      "frizura": "pundja",
+      "gore": "#e0567a",
+      "dolje": "#7a3a6a",
+      "star": true,
+      "pozadina": "#f2c9d8"
+    }
+  },
+  "bo": {
+    "ime": "Gospodin Bo",
+    "izgled": {
+      "koza": "#eebf94",
+      "kosa": "#8d8494",
+      "frizura": "celav",
+      "gore": "#5a7a9a",
+      "dolje": "#3f4a5c",
+      "pregaca": "#d9b07a",
+      "brkovi": true,
+      "star": true,
+      "pozadina": "#e0c49a"
+    }
+  },
+  "zhao": {
+    "ime": "Baka Zhao",
+    "izgled": {
+      "koza": "#eebf94",
+      "kosa": "#d8d4de",
+      "frizura": "pundja",
+      "gore": "#c4303a",
+      "dolje": "#33335c",
+      "star": true,
+      "naocale": true,
+      "pozadina": "#f2b8a0"
+    }
+  },
+  "hu": {
+    "ime": "Majstor Hu",
+    "izgled": {
+      "koza": "#e6b083",
+      "kosa": "#c4bccb",
+      "frizura": "celav",
+      "gore": "#3f7a8a",
+      "dolje": "#2f4a5c",
+      "brada": true,
+      "star": true,
+      "pozadina": "#a9cfe8"
+    }
+  },
+  "dong": {
+    "ime": "Vozač Dong",
+    "izgled": {
+      "koza": "#e0a878",
+      "kosa": "#2a2036",
+      "frizura": "kratka",
+      "pokrivalo": "letacka",
+      "gore": "#7a5a3a",
+      "dolje": "#3f4a3a",
+      "pozadina": "#d9c48a"
+    }
+  },
+  "fen": {
+    "ime": "Čuvarica Fen",
+    "izgled": {
+      "koza": "#eebf94",
+      "kosa": "#3a2a3a",
+      "frizura": "duga",
+      "gore": "#3f7a5a",
+      "dolje": "#33434a",
+      "pokrivalo": "vunena",
+      "bojaPokrivala": "#c4392f",
+      "pozadina": "#c4d6dc"
+    }
+  },
+  "shi": {
+    "ime": "Majstor Shi",
+    "izgled": {
+      "koza": "#dba274",
+      "kosa": "#8d8494",
+      "frizura": "celav",
+      "gore": "#c98a4a",
+      "dolje": "#4a4a5c",
+      "tregeri": "#4a4a5c",
+      "brkovi": true,
+      "star": true,
+      "pozadina": "#d9c4a4"
+    }
+  },
+  "mei": {
+    "ime": "Maratonka Mei",
+    "izgled": {
+      "koza": "#e6b083",
+      "kosa": "#2a2036",
+      "frizura": "pundja",
+      "gore": "#e8407a",
+      "dolje": "#2f3a6a",
+      "kratke": true,
+      "pozadina": "#f2d08a"
+    }
+  },
+  "guo": {
+    "ime": "Čuvar Guo",
+    "izgled": {
+      "koza": "#e9b98c",
+      "kosa": "#4a4050",
+      "frizura": "kratka",
+      "gore": "#33507a",
+      "dolje": "#27324a",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#33507a",
+      "brkovi": true,
+      "naocale": true,
+      "pozadina": "#dcbf98"
+    }
+  },
+  "su": {
+    "ime": "Arheologinja Su",
+    "izgled": {
+      "koza": "#f0c69c",
+      "kosa": "#4a2f2a",
+      "frizura": "duga",
+      "gore": "#d9cfa8",
+      "dolje": "#7a6a4a",
+      "naocale": true,
+      "pozadina": "#c9a88a"
+    }
+  },
+  "jin": {
+    "ime": "Majstorica Jin",
+    "izgled": {
+      "koza": "#eebf94",
+      "kosa": "#2a2036",
+      "frizura": "pundja",
+      "gore": "#b8352f",
+      "dolje": "#4a3a4a",
+      "pregaca": "#fffaf0",
+      "pozadina": "#f2c08a"
+    }
+  },
+  "ping": {
+    "ime": "Njegovateljica Ping",
+    "izgled": {
+      "koza": "#f0c69c",
+      "kosa": "#2a2036",
+      "frizura": "duga",
+      "gore": "#4f9a5a",
+      "dolje": "#3a4a3a",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#7fc46a",
+      "pozadina": "#cfe8b8"
+    }
+  },
+  "tao": {
+    "ime": "Čajdžija Tao",
+    "izgled": {
+      "koza": "#e3b083",
+      "kosa": "#c9c4cc",
+      "frizura": "celav",
+      "gore": "#5a6a9a",
+      "dolje": "#33405c",
+      "brkovi": true,
+      "star": true,
+      "pozadina": "#e8d4a4"
+    }
+  },
+  "rong": {
+    "ime": "Kuharica Rong",
+    "izgled": {
+      "koza": "#eebf94",
+      "kosa": "#4a2a2a",
+      "frizura": "pundja",
+      "gore": "#d8322c",
+      "dolje": "#4a3440",
+      "pregaca": "#ffe2a8",
+      "pozadina": "#f2b49a"
+    }
+  },
+  "gao": {
+    "ime": "Vozač Gao",
+    "izgled": {
+      "koza": "#d9a27a",
+      "kosa": "#3a3040",
+      "frizura": "kratka",
+      "gore": "#3f7ac4",
+      "dolje": "#2f3a55",
+      "naocale": true,
+      "brkovi": true,
+      "pozadina": "#b4d4c4"
+    }
+  },
+  "chen": {
+    "ime": "Ribar Chen",
+    "izgled": {
+      "koza": "#cf9668",
+      "kosa": "#8d8494",
+      "frizura": "celav",
+      "gore": "#a8a07a",
+      "dolje": "#5a5a4a",
+      "brada": true,
+      "star": true,
+      "pozadina": "#a9d4d0"
+    }
+  },
+  "yan": {
+    "ime": "Splavarka Yan",
+    "izgled": {
+      "koza": "#e0a878",
+      "kosa": "#2a2036",
+      "frizura": "duga",
+      "gore": "#e8963c",
+      "dolje": "#3f6a7a",
+      "kratke": true,
+      "pozadina": "#bfe0c4"
+    }
+  },
+  "luo": {
+    "ime": "Slikar Luo",
+    "izgled": {
+      "koza": "#eec49a",
+      "kosa": "#5a4a5a",
+      "frizura": "duga",
+      "gore": "#6a5a8a",
+      "dolje": "#3a3a4a",
+      "pokrivalo": "beretka",
+      "bojaPokrivala": "#3f5a7a",
+      "naocale": true,
+      "pozadina": "#e4dcc4"
+    }
+  },
+  "an": {
+    "ime": "Kondukterka An",
+    "izgled": {
+      "koza": "#f3cda6",
+      "kosa": "#33283a",
+      "frizura": "pundja",
+      "gore": "#2f6a4f",
+      "dolje": "#27404a",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#2f6a4f",
+      "pozadina": "#c4dcd0"
+    }
+  },
+  "mok": {
+    "ime": "Carinica Mok",
+    "izgled": {
+      "koza": "#f0c69c",
+      "kosa": "#2a2036",
+      "frizura": "pundja",
+      "gore": "#33507a",
+      "dolje": "#27324a",
+      "naocale": true,
+      "pozadina": "#c4d4e4"
+    }
+  },
+  "lok": {
+    "ime": "Tramvajac Lok",
+    "izgled": {
+      "koza": "#dba67c",
+      "kosa": "#4a4050",
+      "frizura": "kratka",
+      "gore": "#2f8a5f",
+      "dolje": "#33404a",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#1f5f48",
+      "brkovi": true,
+      "pozadina": "#b8dcc4"
+    }
+  },
+  "kit": {
+    "ime": "Mornar Kit",
+    "izgled": {
+      "koza": "#e0a878",
+      "kosa": "#33283a",
+      "frizura": "kratka",
+      "gore": "#fffaf0",
+      "dolje": "#27407a",
+      "pokrivalo": "vunena",
+      "bojaPokrivala": "#27407a",
+      "brada": true,
+      "pozadina": "#8fc4dc"
+    }
+  },
+  "car": {
+    "ime": "Car",
+    "izgled": {
+      "koza": "#ecbf92",
+      "kosa": "#2a2430",
+      "frizura": "pundja",
+      "gore": "#d8432f",
+      "dolje": "#e8b43c",
+      "suknja": true,
+      "pokrivalo": "carska",
+      "brada": true,
+      "pozadina": "#e8b43c"
+    }
+  },
+  "hua": {
+    "ime": "Majstorica Hua",
+    "izgled": {
+      "koza": "#e4b088",
+      "kosa": "#3a2c38",
+      "frizura": "pundja",
+      "gore": "#4f9a88",
+      "dolje": "#3f7a6c",
+      "suknja": true,
+      "pregaca": "#cda27c",
+      "pozadina": "#e6c4a0"
+    }
+  },
+  "wen": {
+    "ime": "Pisar Wen",
+    "izgled": {
+      "koza": "#efc79c",
+      "kosa": "#4a4050",
+      "frizura": "pundja",
+      "gore": "#5f6fa8",
+      "dolje": "#465488",
+      "suknja": true,
+      "brkovi": true,
+      "star": true,
+      "pozadina": "#c9d4b0"
+    }
+  }
+}
