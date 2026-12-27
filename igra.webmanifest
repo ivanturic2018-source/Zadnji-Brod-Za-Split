@@ -1,0 +1,17 @@
+{
+  "name": "Zadnji brod za Split",
+  "short_name": "Zadnji brod",
+  "description": "Mate, najbrža kobasica na svijetu i zadnji brod za Split iz Hong Konga.",
+  "lang": "hr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#2a1a38",
+  "theme_color": "#2a1a38",
+  "icons": [
+    { "src": "ikone/ikona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikone/ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikone/ikona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
