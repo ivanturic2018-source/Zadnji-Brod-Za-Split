@@ -14,6 +14,8 @@ import { iduceMjesto, nazivMjesta, trajanjeVoznje, voznjaIz, type PocetakVoznje 
 import { glazbaMjesta } from '../sustavi/zvuk';
 
 const TRAJANJE_PUTA = 2200;
+/** Ploča s opisom vožnje, zajedno s konopima. */
+export const PLOCA = { x: 12, y: 14, sirina: 128, visina: 67 };
 
 /** Karta istočne Azije između dva mjesta; kulen pokazuje dokle je Mate stigao. */
 export class Karta extends Phaser.Scene {
@@ -35,7 +37,7 @@ export class Karta extends Phaser.Scene {
 
     const voznja = voznjaIz(iz);
     const od = podaci.ruta.findIndex((m) => m.mjesto === iz);
-    void new RutaNaKarti(this, od, [od, od + 1]).idi(od + 1, TRAJANJE_PUTA, 600);
+    void new RutaNaKarti(this, od, [od, od + 1], PLOCA).idi(od + 1, TRAJANJE_PUTA, 600);
 
     this.add.image(12, 14, 'ploca-karte').setOrigin(0);
     napisi(this, 20, 21, `${nazivMjesta(iz)} - ${nazivMjesta(iduceMjesto(iz))}`, OSNOVNE.zlatna);

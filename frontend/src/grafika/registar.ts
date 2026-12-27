@@ -164,7 +164,7 @@ const SLIKE: Record<string, Slika> = {
   'hrpa-snijega': { sirina: 54, visina: 30, crtaj: fuji.nacrtajHrpu },
   snjegovic: { sirina: 29, visina: 37, crtaj: fuji.nacrtajSnjegovica },
   'suvenir-fuji': { sirina: 32, visina: 32, crtaj: fuji.nacrtajPecat },
-  'mali-camac': { sirina: 42, visina: 30, kadrova: 2, crtaj: (p, kadar) => fuji.nacrtajCamac(p, kadar, likovi.stipe.izgled as Izgled) },
+  'mali-camac': { sirina: 42, visina: 30, kadrova: 2, crtaj: fuji.nacrtajCamac },
   'znak-staze': { sirina: 24, visina: 14, kadrova: 4, crtaj: fuji.nacrtajZnakStaze },
   'dvoriste-snijeg': { sirina: 320, visina: 165, crtaj: fuji.nacrtajDvoriste },
   lopata: { sirina: 25, visina: 25, crtaj: fuji.nacrtajLopatu },
@@ -552,19 +552,14 @@ export function ucitajZamjene(scena: Phaser.Scene): void {
   }
 }
 
-/**
- * Crta kodom sve slike za koje nije učitan PNG. Nakon svake vrati koliki je dio gotov, da se između njih
- * stigne pokazati napredak: na mobitelu crtanje potraje.
- */
-export function* nacrtajOstale(scena: Phaser.Scene): Generator<number> {
-  const sve = Object.entries(SLIKE);
-  for (const [i, [ime, slika]] of sve.entries()) {
+/** Crta kodom sve slike za koje nije učitan PNG. */
+export function nacrtajOstale(scena: Phaser.Scene): void {
+  for (const [ime, slika] of Object.entries(SLIKE)) {
     if (scena.textures.exists(ime)) continue;
     const kadrova = slika.kadrova ?? 1;
     const tekstura = scena.textures.createCanvas(ime, slika.sirina * kadrova, slika.visina)!;
     for (let i = 0; slika.kadrova && i < kadrova; i++) tekstura.add(i, 0, i * slika.sirina, 0, slika.sirina, slika.visina);
     nacrtajKadrove(tekstura, slika);
-    yield (i + 1) / sve.length;
   }
 }
 

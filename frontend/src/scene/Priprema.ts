@@ -1,28 +1,12 @@
 import Phaser from 'phaser';
-import { napisi, napraviFont } from '../grafika/font';
+import { napraviFont } from '../grafika/font';
 import { KADAR_SLAVI, KADAR_SPAVA } from '../grafika/likovi';
-import { OSNOVNE } from '../grafika/palete';
 import { nacrtajOstale, ucitajZamjene } from '../grafika/registar';
-import tekstovi from '../podaci/sucelje.json';
-import { SIRINA } from '../sustavi/ekran';
 import { precac } from '../sustavi/precac';
 import { likovi } from '../sustavi/razgovori';
 
-/**
- * Koliko milisekundi po kadru ide na crtanje slika; ostatak je za prikaz napretka. U pozadinskoj kartici
- * kadar dođe tek jednom u sekundi, pa se tada crta onoliko koliko se čekalo.
- */
-const CRTAJ = { najmanje: 28, najvise: 1000 };
-/** Kulen koji raste dok se slike crtaju. */
-const KULEN = { x: SIRINA / 2 - 60, y: 88, sirina: 120, visina: 15 };
-const boja = (hex: string) => Phaser.Display.Color.HexStringToColor(hex).color;
-
 /** Priprema slike, font i animacije pa otvara glavni izbornik. */
 export class Priprema extends Phaser.Scene {
-  private zadnjiKadar = 0;
-  private crtanje?: Generator<number>;
-  private kulen!: Phaser.GameObjects.Graphics;
-
   constructor() {
     super('Priprema');
   }
@@ -33,44 +17,7 @@ export class Priprema extends Phaser.Scene {
 
   create(): void {
     napraviFont(this);
-    this.crtanje = nacrtajOstale(this);
-    this.kulen = this.add.graphics();
-    napisi(this, SIRINA / 2, KULEN.y - 24, tekstovi.ucitavanje, OSNOVNE.krema).setOrigin(0.5, 0);
-    this.pokazi(0);
-    this.zadnjiKadar = performance.now();
-  }
-
-  override update(): void {
-    if (!this.crtanje) return;
-    const sada = performance.now();
-    const kraj = sada + Phaser.Math.Clamp(sada - this.zadnjiKadar, CRTAJ.najmanje, CRTAJ.najvise);
-    let dio = 0;
-    do {
-      const { done, value } = this.crtanje.next();
-      if (done) {
-        this.crtanje = undefined;
-        this.zavrsi();
-        return;
-      }
-      dio = value;
-    } while (performance.now() < kraj);
-    this.zadnjiKadar = performance.now();
-    this.pokazi(dio);
-  }
-
-  private pokazi(dio: number): void {
-    const { x, y, sirina, visina } = KULEN;
-    const w = Math.round(sirina * dio);
-    const g = this.kulen.clear();
-    g.fillStyle(boja('#1a1024')).fillRect(x - 2, y, sirina + 4, visina).fillRect(x, y - 2, sirina, visina + 4);
-    if (w < 6) return;
-    g.fillStyle(boja('#a82a2f')).fillRect(x, y + 1, w, visina - 2).fillRect(x + 2, y, w - 4, visina);
-    g.fillStyle(boja('#dc5642')).fillRect(x + 2, y + 1, w - 4, 3);
-    g.fillStyle(boja('#f3dba8'));
-    for (let k = 14; k < w - 2; k += 18) g.fillRect(x + k, y, 1, visina);
-  }
-
-  private zavrsi(): void {
+    nacrtajOstale(this);
     this.napraviAnimacije();
     if (!import.meta.env.DEV || !precac(this)) this.scene.start('Izbornik');
   }

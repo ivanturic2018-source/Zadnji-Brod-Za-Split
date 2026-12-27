@@ -96,7 +96,7 @@ export class Spica extends Phaser.Scene {
   /* ---------- Karta puta ---------- */
 
   private async pokaziKartu(): Promise<void> {
-    const ruta = new RutaNaKarti(this, 0, [0, karta.ruta.length - 1]);
+    const ruta = new RutaNaKarti(this, 0, [0, karta.ruta.length - 1], { x: 6, y: 0, sirina: 138, visina: 86 });
     this.add.image(6, 0, 'ploca-spice').setOrigin(0).setDepth(3);
     const naslov = napisi(this, 14, 16, '', OSNOVNE.zlatna).setDepth(3);
     const opis = napisi(this, 14, 31, '', OSNOVNE.krema).setMaxWidth(124).setLineSpacing(0).setDepth(3);

@@ -12,7 +12,7 @@
     },
     {
       "mjesto": "drift",
-      "naziv": "Tokijski drift",
+      "naziv": "Drift arena",
       "kraj": "japan",
       "valuta": "¥",
       "korak": 3,
@@ -118,7 +118,7 @@
       "korak": 8,
       "lon": 110.3,
       "lat": 25.4,
-      "natpis": "gore"
+      "natpis": "desno"
     },
     {
       "mjesto": "hong-kong",

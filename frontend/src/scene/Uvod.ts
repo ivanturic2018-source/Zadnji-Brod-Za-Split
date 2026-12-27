@@ -208,7 +208,7 @@ export class Uvod extends Phaser.Scene {
     for (const dio of this.children.getAll('name', 'ploca')) dio.destroy();
 
     const zadnji = karta.ruta.length - 1;
-    void new RutaNaKarti(this, 0, [0, zadnji]).idi(zadnji, TRAJANJE_RUTE, 700);
+    void new RutaNaKarti(this, 0, [0, zadnji], { x: 0, y: 0, sirina: SIRINA_CILJA + 1, visina: VISINA }).idi(zadnji, TRAJANJE_RUTE, 700);
     this.add.rectangle(0, 0, SIRINA_CILJA, VISINA, boja(OSNOVNE.ploca)).setOrigin(0).setDepth(5);
     this.add.rectangle(SIRINA_CILJA, 0, 1, VISINA, boja(OSNOVNE.obrub)).setOrigin(0).setDepth(5);
     napisi(this, SAT.x, 5, naslov, OSNOVNE.zlatna).setDepth(10);

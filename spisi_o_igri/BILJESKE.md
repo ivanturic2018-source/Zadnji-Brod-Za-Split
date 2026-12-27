@@ -170,6 +170,13 @@ Provjere na kraju: 345 testova za igru i 105 za backend, provjera tipova bez gre
 - [x] Kod na grani `main`, gotova igra na grani `gh-pages`: https://ivanturic2018-source.github.io/Zadnji-Brod-Za-Split/
 - Lokalna igra (`npm.cmd run dev`) i dalje koristi ljestvicu na računalu, prema `frontend/.env`.
 
+### Nakon objave: prve primjedbe
+- [x] Pri pokretanju više nema zaslona "Kulen se ukrcava...", kao ni u prve dvije igre
+- [x] Kapetan u malom čamcu je samo tamni obris koji maše, da se do kraja ne zna tko je
+- [x] Tokijski drift zove se Drift arena
+- [x] Imena na karti sama nađu slobodno mjesto (`sucelje/natpisiKarte`); test provjerava da se ni na jednoj od 12 karata ne preklapaju
+- [x] U "Usponu" Mate na lijevoj stazi uvijek gleda desno, a na desnoj lijevo
+
 ### Kako je određen rok
 | Put | Minuta od početka |
 |---|---|
@@ -207,7 +214,6 @@ U Driftu tko vozi bez ručne uvijek dobije "Loše", iako do cilja stigne.
 ## Odluke
 - Prikazuje se prvih deset, a listanjem se dođe do prvih sto.
 - Glasnoća melodija je broj `jacina` u `melodije.json` i `melodije-zadataka.json`. Tko promijeni note ili glazbalo, neka je ponovno izmjeri.
-- Slike se crtaju u dijelovima od oko 28 ms po kadru. Kartica u pozadini dobije jedan kadar u sekundi, pa se ondje crta onoliko koliko se čekalo.
 - Za policu nema novih gumba: strelice samo pokazuju da ima još.
 - Car nema ime i nije lik iz povijesti: htio bi da sve što voli traje vječno, pa naručuje kulen od gline. "Predmet 8001" čuvara Gua zapravo je taj kulen, a pečat s Fujija car je izgubio kad je poslao brod na istok.
 - Na dvoru vrijeme stoji i ništa se ne troši. Dobije se samo energija (20, 12 ili 6); mini igra, mamin poziv i suvenir odande ne ulaze u bodove ni u brojače, kao ni u drugoj igri.
@@ -254,13 +260,13 @@ U Driftu tko vozi bez ručne uvijek dobije "Loše", iako do cilja stigne.
 - U Kyotu Mate riješi jedan mobitel, a u ceremoniji zazvoni drugi, koji je teta Kata spakirala za svaki slučaj. Tako mini igra vrijedi uz sva tri načina.
 - Jelen pojede kartu za brod, vrati pola (HONG), a drugu polovicu (KONG) odnese krdo; zato se trči kroz park.
 - U Nari se skače preko lanadi koja spava, a pred odraslim jelenom klanja. Razmak među njima raste s brzinom, inače dva skoka zaredom ne bi bila moguća.
-- Prvenstvo ima kvalifikacije i finale: u uvodu kulen ispadne iz ruksaka i pobijedi u kvalifikacijama, pa postane vozilo i dobije cilj. Finale je utrka u Tokijskom driftu, i ondje dobiva drugu medalju.
+- Prvenstvo ima kvalifikacije i finale: u uvodu kulen ispadne iz ruksaka i pobijedi u kvalifikacijama, pa postane vozilo i dobije cilj. Finale je utrka u Drift areni, i ondje dobiva drugu medalju.
 - U Tokiju kulena nema u ruksaku, jer trči po gradu; vidi se na velikim ekranima. Način A je krišku pojeo onaj tko ga je našao.
 - Gospodin koji hrče pojavi se u avionu i u metrou, a čuje se i u maminu pozivu: ona je jedan level iza.
 - Neki gradovi u Japanu na karti su razmaknuti više nego u stvarnosti, inače bi se točke preklopile. Karta nema državnih granica.
 - "Prijelaz": između struja ljudi nema mjesta za predah, osim na otoku u sredini. Bez otoka ga ni robot nije mogao proći.
 - U garaži svjetlo ne ovisi o satu (`doba` u `mjesta.json`), jer se onamo može stići i ujutro, a finale je "večeras". Zato Sato kaže da je ispod zemlje uvijek večer.
-- U Driftu suparnici ne voze zajedno s kulenom: vozi se jedan po jedan, a njihovi su bodovi pragovi za ocjenu. Kulen dobije drugu medalju i kad vozi loše, jer su ostali ispali.
+- U Drift areni suparnici ne voze zajedno s kulenom: vozi se jedan po jedan, a njihovi su bodovi pragovi za ocjenu. Kulen dobije drugu medalju i kad vozi loše, jer su ostali ispali.
 - Bodovi se ne mogu nakupiti vrtnjom u krug, struganjem uz ogradu ni stalno povučenom ručnom: na pravcu ona samo koči.
 - Pečat s Fujija potreban je da kulen bude upisan i smije na brod; to kaže kondukterka u vlaku.
 - Natpisi 入口 (ulaz), カレー (curry), タイヤ (guma), もち (kolač od riže), うどん (rezanci), しか (jelen), たこ (hobotnica), えび (škamp), のりば (ukrcaj), 包子 (okruglice na pari), 北京 (Peking), 车 (vozilo), 山 (planina), 止まれ (stani, kako piše na cesti), 出口 (izlaz), 茶 (čaj), 本 (knjiga), ラーメン (ramen), カメラ (kamera), 西安 (Xi'an) i 面 (rezanci) samo su ukras.

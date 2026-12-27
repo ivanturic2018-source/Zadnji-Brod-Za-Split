@@ -3,6 +3,7 @@ import { napisi } from '../grafika/font';
 import { naKarti } from '../grafika/karta';
 import { OSNOVNE } from '../grafika/palete';
 import podaci from '../podaci/karta.json';
+import { rasporediNatpise, type Okvir } from './natpisiKarte';
 
 const boja = (hex: string) => Phaser.Display.Color.HexStringToColor(hex).color;
 
@@ -14,11 +15,13 @@ export class RutaNaKarti {
   /** Koliko je dionica prijeđeno; decimalni dio je put između dva grada. */
   private readonly put: { dokle: number };
 
-  /** @param naPutu Redni brojevi gradova koji se posebno istaknu i imenuju. */
+  /** @param naPutu Redni brojevi gradova koji se posebno istaknu i imenuju.
+   * @param ploca Gdje na ekranu stoji ploča, da imena ne odu pod nju. */
   constructor(
     private readonly scena: Phaser.Scene,
     od: number,
     naPutu: number[],
+    ploca?: Okvir,
   ) {
     scena.add.image(0, 0, 'karta').setOrigin(0);
     this.crta = scena.add.graphics();
@@ -26,11 +29,8 @@ export class RutaNaKarti {
     this.put = { dokle: od };
     this.osvjezi();
     // Cilj puta uvijek ima ime; ostali gradovi su točke.
-    this.gradovi.forEach((grad, i) => {
-      const istaknut = naPutu.includes(i);
-      this.oznaciGrad(grad, istaknut);
-      if (istaknut || i === this.gradovi.length - 1) this.napisiGrad(grad, istaknut);
-    });
+    this.gradovi.forEach((grad, i) => this.oznaciGrad(grad, naPutu.includes(i)));
+    this.napisiGradove([...new Set([...naPutu, this.gradovi.length - 1])], naPutu, ploca);
   }
 
   /** Kulen putuje do zadanog grada. */
@@ -80,24 +80,17 @@ export class RutaNaKarti {
     this.scena.add.rectangle(x, y, 2, 2, boja(istaknut ? OSNOVNE.zlatna : '#ffffff')).setOrigin(0);
   }
 
-  /** Ime na tamnoj pločici, da se čita i na kopnu i na moru. */
-  private napisiGrad(
-    { x, y, naziv, natpis }: { x: number; y: number; naziv: string; natpis: string },
-    istaknut: boolean,
-  ): void {
-    const tekst = napisi(this.scena, 0, 0, naziv, istaknut ? OSNOVNE.zlatna : OSNOVNE.krema).setDepth(2);
-    const sredina = Phaser.Math.Clamp(x - tekst.width / 2, 4, this.scena.scale.width - tekst.width - 4);
-    const mjesta: Record<string, [number, number]> = {
-      gore: [sredina, y - 24],
-      dolje: [sredina, y + 6],
-      lijevo: [x - tekst.width - 7, y - 5],
-      desno: [x + 9, y - 5],
-    };
-    const [tx, ty] = mjesta[natpis]!;
-    tekst.setPosition(Math.round(tx), ty);
-    this.scena.add
-      .rectangle(tekst.x - 3, ty, tekst.width + 5, 13, boja(OSNOVNE.plocaTamna))
-      .setOrigin(0)
-      .setDepth(1);
+  /** Imena na tamnim pločicama, da se čitaju i na kopnu i na moru. */
+  private napisiGradove(koji: number[], naPutu: number[], ploca?: Okvir): void {
+    const tekstovi = koji.map((i) => napisi(this.scena, 0, 0, this.gradovi[i]!.naziv, naPutu.includes(i) ? OSNOVNE.zlatna : OSNOVNE.krema).setDepth(2));
+    const okviri = rasporediNatpise(
+      koji.map((i, k) => ({ ...this.gradovi[i]!, tekst: tekstovi[k]!.width, kulen: naPutu.includes(i) })),
+      this.gradovi.filter((_, i) => !koji.includes(i)),
+      ploca,
+    );
+    okviri.forEach(({ x, y, sirina, visina }, k) => {
+      tekstovi[k]!.setPosition(x + 3, y);
+      this.scena.add.rectangle(x, y, sirina, visina, boja(OSNOVNE.plocaTamna)).setOrigin(0).setDepth(1);
+    });
   }
 }

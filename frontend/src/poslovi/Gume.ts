@@ -11,7 +11,7 @@ const POTEZ_PRSTA = 14;
 /** Gdje je blato, od sredine gume; troši se redom, da se uvijek vidi koliko ga ima. */
 const BLATO = [[-22, -20], [18, 16], [-4, -28], [-26, 10], [24, -14], [2, 24], [-14, 22], [8, -6]] as const;
 
-/** Tokijski drift: gume se brišu naizmjence lijevo i desno, a čista ode dalje. */
+/** Drift arena: gume se brišu naizmjence lijevo i desno, a čista ode dalje. */
 export class Gume extends Posao<'drift'> {
   private guma!: Phaser.GameObjects.Sprite;
   private krpa!: Phaser.GameObjects.Image;

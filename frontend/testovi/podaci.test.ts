@@ -31,7 +31,7 @@ describe('mjesta', () => {
   it('trinaest ih je, redom iz dokumenta', () => {
     expect(karta.ruta.map((m) => m.mjesto)).toEqual([...MJESTA]);
     expect(karta.ruta.map((m) => m.naziv)).toEqual([
-      'Tokio', 'Tokijski drift', 'Planina Fuji', 'Kyoto', 'Nara', 'Osaka', 'Šangaj', 'Peking', 'Kineski zid', "Xi'an", 'Chengdu', 'Guilin', 'Hong Kong',
+      'Tokio', 'Drift arena', 'Planina Fuji', 'Kyoto', 'Nara', 'Osaka', 'Šangaj', 'Peking', 'Kineski zid', "Xi'an", 'Chengdu', 'Guilin', 'Hong Kong',
     ]);
   });
 
@@ -82,7 +82,7 @@ describe('tekstovi stanu u okvire', () => {
 
   it('pitanja i pomoć za tajni level', () => {
     const { zamjena, ostecena } = izbornik;
-    const ploca = [popuni(zamjena.naslov, { mjesto: 'Tokijski drift' }), zamjena.tekst, ostecena.naslov, ostecena.tekst];
+    const ploca = [popuni(zamjena.naslov, { mjesto: 'Drift arena' }), zamjena.tekst, ostecena.naslov, ostecena.tekst];
     for (const tekst of ploca) expect(preduga(tekst, 272)).toEqual([]);
     for (const { gdje, tekst } of tajna.koraci) for (const t of [gdje, tekst]) expect(preduga(t, 148)).toEqual([]);
     for (const savjet of Object.values(tajna.savjet)) expect(preduga(savjet, 164)).toEqual([]);

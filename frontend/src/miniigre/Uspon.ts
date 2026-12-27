@@ -108,8 +108,8 @@ export class Uspon extends MiniIgra<'uspon'> {
     const { postaja, dio, strana, vrsta, odmara, naVrhu, vrijeme, dah } = this.pravila;
     const { postaja: ukupno, natpisi, vrijeme: prag, umoran } = this.podaci;
     const { x, y } = naVrhu ? naStazi(ukupno - 1, ukupno, 'lijevo', 'blago', 1) : naStazi(postaja, ukupno, strana, vrsta, dio);
-    const lijevo = x < this.mate.x - 0.05;
-    if (Math.abs(x - this.mate.x) > 0.05) this.mate.setFlipX(lijevo);
+    // Staza vijuga, pa bi se po pomaku okretao svaki čas. Zato uvijek gleda prema sredini planine.
+    this.mate.setFlipX(strana === 'desno');
     this.mate.setPosition(Math.round(x), Math.round(y) + 3);
     if (odmara) this.mate.stop().setFrame(KADAR_SJEDI);
     else if (!naVrhu) this.mate.play(this.traje ? 'mate-hoda' : 'mate-stoji', true);
