@@ -1,4 +1,5 @@
 import Phaser from 'phaser';
+import { dodajHrkanje, ustaSpavaca } from '../grafika/hrkanje';
 import { napisi } from '../grafika/font';
 import { OSNOVNE } from '../grafika/palete';
 import { presvuciMatu } from '../grafika/registar';
@@ -116,10 +117,11 @@ export class Zavrsetak extends Phaser.Scene {
   }
 
   private sloziMjesto(mjesto: ImeMjesta, kisa = false, prstima = false): void {
-    const { tlo, spavac, sirina } = podaciMjesta(mjesto);
+    const { tlo, spavac = 0, sirina } = podaciMjesta(mjesto);
     const prizor = new PrizorMjesta(this, mjesto, MINUTA_POVRATA);
     this.cameras.main.setScroll(Phaser.Math.Clamp(spavac - SIRINA / 2 - KORAKA_DALJE / 2, 0, sirina - SIRINA), 0);
-    prizor.dodaj(this.add.sprite(spavac, tlo - 2, `spavac-${mjesto}`).setOrigin(0.5, 1).setDepth(tlo - 2));
+    const gospodin = prizor.dodaj(this.add.sprite(spavac, tlo - 2, `spavac-${mjesto}`).setOrigin(0.5, 1).setDepth(tlo - 2));
+    dodajHrkanje(this, ...ustaSpavaca(gospodin), tlo - 1);
     const mate = prizor.dodaj(this.add.sprite(spavac - KORAKA_DALJE, tlo, 'mate').setOrigin(0.5, 1).setDepth(tlo)).play(prstima ? { key: 'mate-hoda', frameRate: 3 } : 'mate-stoji');
     if (prstima && !manjePokreta()) this.tweens.add({ targets: mate, x: mate.x + 24, duration: SLIKA_POVRATA + 900 });
     if (kisa) this.kisa = new Kisa(this, tlo + 5);

@@ -29,8 +29,8 @@ export interface Izgled {
   star?: boolean;
   /** Boja šala. */
   sal?: string;
-  /** Novine preko lica: tko ih nosi, spava. */
-  novine?: boolean;
+  /** Oči su mu uvijek sklopljene, a usta otvorena. */
+  spava?: boolean;
   /** Nije čovjek, i ne govori: crta se u zhangjiajie.ts. */
   majmun?: boolean;
 }
@@ -91,11 +91,13 @@ export function nacrtajOsobu(p: Platno, l: Izgled, kadar: number): void {
     p.r(5, 2, 7, 2, l.kosa).r(5, 4, 2, 3, l.kosa).r(7, 2, 3, 1, sjena(l.kosa, -0.2));
   }
   // Lice
-  if (kadar === 1) p.r(9, 6, 1, 1, O).r(11, 6, 1, 1, O);
+  if (l.spava) p.r(8, 6, 2, 1, O).r(11, 6, 2, 1, O);
+  else if (kadar === 1) p.r(9, 6, 1, 1, O).r(11, 6, 1, 1, O);
   else p.r(9, 5, 1, 2, O).r(11, 5, 1, 2, O);
   if (l.naocale) p.r(8, 5, 1, 2, '#e9fbff').r(10, 5, 1, 2, '#e9fbff').r(12, 5, 1, 2, '#e9fbff').r(8, 4, 5, 1, O);
   if (l.brada) p.r(5, 7, 8, 3, l.kosa).r(7, 10, 5, 2, l.kosa).r(9, 8, 3, 1, '#7a2338');
   if (l.brkovi) p.r(8, 7, 5, 2, l.kosa).r(10, 8, 1, 1, l.koza);
+  if (l.spava) p.r(9, 8, 3, kadar === 1 ? 2 : 1, '#7a2338');
   if (l.pokrivalo === 'marama') {
     const marama = l.bojaPokrivala ?? MARAMA.crvena;
     p.r(4, 1, 9, 3, O).r(3, 2, 4, 8, O).r(5, 1, 7, 2, marama).r(4, 2, 3, 7, marama);
@@ -122,7 +124,6 @@ export function nacrtajOsobu(p: Platno, l: Izgled, kadar: number): void {
   }
   if (l.pokrivalo === 'beretka') p.r(3, 0, 10, 4, O).r(4, 1, 8, 2, l.bojaPokrivala ?? '#c4303a').r(6, 0, 1, 1, l.bojaPokrivala ?? '#c4303a');
   if (l.sal) p.r(4, 9, 9, 3, O).r(5, 10, 7, 1, l.sal).r(9, 11, 2, 4, l.sal);
-  if (l.novine) p.r(6, 1, 10, 9, O).r(7, 2, 8, 7, '#f7f1df').r(8, 3, 6, 1, '#3a3048').r(8, 5, 3, 1, '#a39a8e').r(8, 7, 3, 1, '#a39a8e').r(12, 5, 2, 3, '#8d9ab4');
 }
 
 /** Zaobljeni pravokutnik: kutovi su odrezani za po jedan ili dva piksela. */
@@ -176,7 +177,8 @@ export function nacrtajPortret(p: Platno, l: Izgled, kadar: number): void {
   // Oči i obrve
   const obrva = l.frizura === 'celav' ? l.kosa : sjena(l.kosa, 0.35);
   for (const x of [11, 18]) {
-    p.r(x, 13, 3, 3, '#ffffff').r(x + 1, 13, 2, 3, O).r(x + 1, 13, 1, 1, '#ffffff');
+    if (l.spava) p.r(x - 1, 14, 5, 1, O).r(x, 15, 3, 1, O);
+    else p.r(x, 13, 3, 3, '#ffffff').r(x + 1, 13, 2, 3, O).r(x + 1, 13, 1, 1, '#ffffff');
     p.r(x, 11, 3, 1, obrva);
     if (l.star) p.r(x, 17, 3, 1, kozaSjena);
   }
@@ -248,11 +250,6 @@ export function nacrtajPortret(p: Platno, l: Izgled, kadar: number): void {
     oblo(p, 4, 1, 22, 7, kapa);
     p.r(8, 2, 9, 1, sjena(kapa, -0.3)).r(14, 0, 2, 2, O);
   }
-  if (l.novine) {
-    // Kad promrmlja, novine se odignu
-    const y = 6 - kadar;
-    p.r(4, y, 24, 19, O).r(5, y + 1, 22, 17, '#f7f1df').r(7, y + 3, 18, 2, '#3a3048').r(16, y + 1, 1, 17, '#ddd3bb').r(18, y + 7, 7, 6, '#8d9ab4').r(20, y + 9, 3, 4, '#5a6680');
-    for (let v = y + 7; v < y + 17; v += 2) p.r(7, v, 8, 1, '#a39a8e');
-    p.r(18, y + 15, 7, 1, '#a39a8e');
-  }
+  // Usta ispod brka: hrče i dok govori
+  if (l.spava) p.r(12, 20, 8, kadar ? 4 : 2, O).r(13, 20, 6, kadar ? 3 : 1, '#7a2338').r(14, 20 + (kadar ? 2 : 0), 4, 1, '#e8697a');
 }

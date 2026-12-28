@@ -74,7 +74,7 @@ const sviObrati = [true, false].flatMap((stigao) => [90, 0].map((kulen) => obrat
 describe('veliki obrat', () => {
   it.each([[true, 90], [true, 5], [false, 90], [false, 5]] as const)('stigao na vrijeme: %s, kulena %i %%: sve ide redom', (stigao, kulen) => {
     const tekst = redci(samoPrizori(obrat(stigao, kulen))).map(({ tekst }) => tekst).join('\n');
-    const redom = ['Sljedeća stanica: more. Iza nje opet more.', 'Ja taj glas znam.', 'Maše, naravno.', 'Di si, mali!', 'Vozio si avion.', 'Pa ostalo je samo more.', 'Ukrcala sam se još u Splitu.', 'krenuli prije mene?!', 'Netko je morao ponijeti ručak.', 'Gospodin H se probudi', 'Što nisi išao avionom?', 'Komisija. Obojica.', 'Komisija ima troje.', 'Fali ti još jedan glas. Moj.', 'prespavaš finale', 'Petnaest mjesta', 'pomogao da zakasnim', 'samo kao hrana', 'mogao sam avionom?', 'U deset i četrdeset.', 'Sjedaj!', 'Da sam letio', 'Jel moj prvak na broju?', 'Hrana.', 'TKO JE TO REKAO?', 'podigne pečat prema Sir Jozi', 'podigne putovnicu'];
+    const redom = ['Sljedeća stanica: more. Iza nje opet more.', 'Ja taj glas znam.', 'Maše, naravno.', 'Di si, mali!', 'Vozio si avion.', 'Pa ostalo je samo more.', 'Ukrcala sam se još u Splitu.', 'krenuli prije mene?!', 'Netko je morao ponijeti ručak.', 'Hrkanje stane', 'Što nisi išao avionom?', 'Komisija. Obojica.', 'Komisija ima troje.', 'Fali ti još jedan glas. Moj.', 'prespavaš finale', 'Od aviona do broda', 'pomogao da zakasnim', 'samo kao hrana', 'mogao sam avionom?', 'U deset i četrdeset.', 'Sjedaj!', 'Da sam letio', 'Jel moj prvak na broju?', 'Hrana.', 'TKO JE TO REKAO?', 'podigne pečat prema Sir Jozi', 'podigne putovnicu'];
     let od = 0;
     for (const dio of redom) {
       const gdje = tekst.indexOf(dio, od);

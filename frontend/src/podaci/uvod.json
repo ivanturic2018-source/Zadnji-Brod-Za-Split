@@ -12,7 +12,7 @@
     },
     {
       "sat": "05:00",
-      "tekst": "Mate: \"Mama, samo tri dana.\"\nMama: \"Onda šest sendviča.\"",
+      "tekst": "Mama je Mati spremila 20 sendviča, čisto da ne bude gladan.",
       "svjetlo": "dan",
       "dijelovi": [
         {
@@ -43,7 +43,7 @@
     },
     {
       "sat": "05:20",
-      "tekst": "Mate: \"Avionom tamo, avionom natrag.\"\nMate: \"Što može poći po zlu?\"",
+      "tekst": "Mate i Jozo krenuše rano ujutro na bus za aerodrom. Mate stane i reče: \"Avionom tamo, avionom nazad, ništa lakše.\"",
       "svjetlo": "dan",
       "dijelovi": [
         {
@@ -54,25 +54,28 @@
         {
           "slika": "uvod-silueta",
           "x": 128,
-          "y": 78,
+          "y": 73,
           "animacija": "silueta-mase",
-          "mirno": true
+          "mirno": true,
+          "nakon": 3300
         },
         {
           "slika": "mate",
-          "x": 104,
+          "x": 96,
           "dno": 121,
           "animacija": "mate-hoda",
           "nosiKulen": true,
-          "ideDo": 176,
-          "trajanje": 5200
+          "ideDo": 158,
+          "trajanje": 2900,
+          "stane": true
         },
         {
           "slika": "jozo",
-          "x": 134,
+          "x": 122,
           "dno": 122,
-          "ideDo": 206,
-          "trajanje": 5200
+          "ideDo": 178,
+          "trajanje": 2900,
+          "stane": true
         }
       ]
     },
@@ -95,7 +98,8 @@
         {
           "slika": "uvod-putnik",
           "x": 182,
-          "dno": 91
+          "dno": 91,
+          "hrce": true
         },
         {
           "slika": "uvod-sjedala",
@@ -139,7 +143,7 @@
     },
     {
       "sat": "08:50",
-      "tekst": "\"Pobjednik se smatra vozilom\", čita službenik. Mate se nasmije. To mu je zadnji put taj dan.",
+      "tekst": "Službenik čita: \"Pobjednik ove utrke ide direktno u finale.\"",
       "svjetlo": "dan",
       "dijelovi": [
         {
@@ -179,28 +183,41 @@
     },
     {
       "sat": "08:51",
-      "tekst": "Mate je samo vezao cipelu. Salama je u stropu, kranjska je skrenula, a kulen je prvi na cilju.",
+      "tekst": "Mate je samo išao zavezati cipelu, a kulen je poletio nizbrdo. Hrenovka je u stropu, kranjska je skrenula, a kulen? Kulen je na cilj došao prvi.",
       "svjetlo": "dan",
       "zvuk": "kotrljanje",
       "dijelovi": [
         {
           "slika": "uvod-nizbrdo",
           "x": 0,
-          "y": 0,
-          "brzina": 260
+          "y": 0
         },
         {
-          "slika": "uvod-par",
-          "x": 30,
-          "y": 68,
-          "ideDo": 120,
-          "trajanje": 6000
+          "slika": "mate",
+          "x": 20,
+          "dno": 59,
+          "kadar": "SJEDI"
+        },
+        {
+          "slika": "jozo",
+          "x": 4,
+          "dno": 57
+        },
+        {
+          "slika": "kulen-kotrlja",
+          "x": 46,
+          "y": 47,
+          "animacija": "kulen-kotrlja",
+          "ideDo": 284,
+          "ideDoY": 80,
+          "trajanje": 3000,
+          "stane": true
         }
       ]
     },
     {
       "sat": "08:55",
-      "tekst": "Sato: \"Dva glasa za vozilo! Treći član kasni.\"\nMate: \"A ako je protiv?\" Sato: \"Onda bi došao.\"",
+      "tekst": "Nakon utrke. Komisija je glasala. Sato, dio komisije, kaže: \"Službeno je, kulen je od danas klasificiran kao vozilo.\"",
       "svjetlo": "dan",
       "zvuk": "zig",
       "dijelovi": [

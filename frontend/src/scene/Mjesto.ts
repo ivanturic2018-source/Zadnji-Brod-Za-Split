@@ -1,5 +1,6 @@
 import Phaser from 'phaser';
 import { napisi } from '../grafika/font';
+import { dodajHrkanje, ustaSpavaca } from '../grafika/hrkanje';
 import { uskladiKulen } from '../grafika/likovi';
 import { OSNOVNE } from '../grafika/palete';
 import { kljucMiniIgre, type ImeMiniIgre } from '../miniigre/MiniIgra';
@@ -98,7 +99,7 @@ export class Mjesto extends Phaser.Scene {
   private odraz?: Phaser.GameObjects.Image;
   private sjaj?: Phaser.GameObjects.Sprite;
   private osobe: Osoba[] = [];
-  private spavac!: Phaser.GameObjects.Sprite;
+  private spavac?: Phaser.GameObjects.Sprite;
   private uputa!: Phaser.GameObjects.BitmapText;
   private podloga?: Phaser.GameObjects.Rectangle;
   private oblacic!: Phaser.GameObjects.Image;
@@ -209,11 +210,12 @@ export class Mjesto extends Phaser.Scene {
 
   /** Iza svih likova i iza Mate, da nikome ne smeta. */
   private dodajSpavaca(): void {
-    const { spavac, tlo, spavacY = tlo - 2, spavacVozi } = this.mjesto;
-    this.spavac = this.prizor.dodaj(this.add.sprite(spavac, spavacY, `spavac-${this.ime}`).setOrigin(0.5, 1).setDepth(tlo - 2));
-    if (manjePokreta()) return;
-    this.spavac.play(`spavac-${this.ime}-dise`);
-    if (spavacVozi) this.tweens.add({ targets: this.spavac, x: { from: spavac - spavacVozi, to: spavac + spavacVozi }, duration: 9000, ease: 'Sine.easeInOut', yoyo: true, repeat: -1 });
+    const { spavac, tlo } = this.mjesto;
+    if (spavac === undefined) return;
+    const slika = `spavac-${this.ime}`;
+    this.spavac = this.prizor.dodaj(this.add.sprite(spavac, tlo - 2, slika).setOrigin(0.5, 1).setDepth(tlo - 2));
+    if (!manjePokreta()) this.spavac.play(`${slika}-dise`);
+    dodajHrkanje(this, ...ustaSpavaca(this.spavac), tlo - 1);
   }
 
   /** Suvenir je skriven: vidi se samo povremeni odsjaj. */
@@ -339,7 +341,8 @@ export class Mjesto extends Phaser.Scene {
         radnja: () => this.uzmiSuvenir(),
       });
     }
-    mete.push({ x: this.spavac.x, vrh: this.spavac.y - Math.max(44, this.spavac.height), uputa: this.imeSpavaca(), cijena: '', radnja: () => this.razgovor.prikazi(this.tekstovi.spavac) });
+    const { spavac: oSpavacu } = this.tekstovi;
+    if (this.spavac && oSpavacu) mete.push({ x: this.spavac.x, vrh: this.spavac.y - 48, uputa: this.imeSpavaca(), cijena: '', radnja: () => this.razgovor.prikazi(oSpavacu) });
     if (this.ime === RATNIK) {
       mete.push({ x: PRAVI_X, vrh: tlo - 47, uputa: dvor.ratnik.uputa, cijena: '', radnja: () => this.nakloniSe() });
     }

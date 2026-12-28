@@ -81,8 +81,8 @@ export interface TekstoviMjesta {
   uvod: Redak[];
   /** Što se kaže kad Mate zaustavi prolaznika. */
   susreti?: Partial<Record<ImeLika, Redak[]>>;
-  /** Što Mate kaže kad naiđe na gospodina koji spava. */
-  spavac: Redak[];
+  /** Što Mate kaže kad naiđe na gospodina koji spava, gdje ga ima. */
+  spavac?: Redak[];
   /** Matin odgovor mami, ovisno o tome je li kulen još čitav. */
   mama?: Record<'citav' | 'nacet', Redak[]> & { /** Umjesto uobičajenog maminog pitanja. */ pitanje?: Redak };
   tocke: { hrana: Usputno; posao: Usputno; suvenir: { uputa: string; poslije: Redak[] } };

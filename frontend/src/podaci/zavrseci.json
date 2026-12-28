@@ -185,7 +185,7 @@
               "redci": [
                 {
                   "tko": null,
-                  "tekst": "(I zaspi. Teta Kata mu poslije ostavi krišku na novinama.)"
+                  "tekst": "(I zaspi. Teta Kata mu poslije ostavi krišku kraj jastučića.)"
                 }
               ]
             }
@@ -1219,7 +1219,7 @@
           "redci": [
             {
               "tko": null,
-              "tekst": "(Na ležaljci spava gospodin s novinama preko lica.)"
+              "tekst": "(Na ležaljci spava jedan gospodin. Brod plovi u ritmu njegova hrkanja.)"
             },
             {
               "tko": "mate",
@@ -1236,7 +1236,7 @@
             {
               "tko": null,
               "zvuk": "sirena",
-              "tekst": "(Stipe zatrubi. Novine polete uvis. Gospodin H se probudi.)"
+              "tekst": "(Stipe zatrubi. Hrkanje stane. Gospodin H otvori jedno oko, pa i drugo.)"
             }
           ]
         }
@@ -1346,7 +1346,7 @@
             },
             {
               "tko": null,
-              "tekst": "(Na molu su ostali Mate, Sir Jozo i gospodin s novinama preko lica.)"
+              "tekst": "(Na molu su ostali Mate, Sir Jozo i gospodin koji hrče.)"
             },
             {
               "tko": "mate",
@@ -1468,7 +1468,7 @@
             {
               "tko": null,
               "zvuk": "truba",
-              "tekst": "(Stipe zatrubi za polazak. Novine polete uvis. Gospodin H se probudi.)"
+              "tekst": "(Stipe zatrubi za polazak. Hrkanje stane. Gospodin H otvori jedno oko, pa i drugo.)"
             }
           ]
         }
@@ -1561,7 +1561,7 @@
         "redci": [
           {
             "tko": "mate",
-            "tekst": "Petnaest mjesta sam prolazio kraj vas na prstima!"
+            "tekst": "Od aviona do broda prolazio sam kraj vas na prstima!"
           },
           {
             "tko": "gospodin-h",

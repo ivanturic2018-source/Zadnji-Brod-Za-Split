@@ -1,4 +1,5 @@
 import Phaser from 'phaser';
+import { dodajHrkanje, ustaSpavaca } from '../grafika/hrkanje';
 import { KADAR_SJEDI, uskladiKulen } from '../grafika/likovi';
 import { SVJETLO } from '../grafika/palete';
 import { manjePokreta, SIRINA } from '../sustavi/ekran';
@@ -20,7 +21,7 @@ const DUBINA_NEBA = 2;
 /** Publika u tri reda, lijevo i desno od stola. */
 const PUBLIKA = { redova: 3, y: 139, razmak: 7, lijevo: 8, desno: 214, sirina: 98 };
 
-/** Isti gospodin, bez novina na licu. */
+/** Isti gospodin, otvorenih očiju. */
 const BUDAN: ImeLika = 'gospodin-h';
 
 /** Prizor bez hodanja: likovi stoje na pozornici i razgovaraju, a ponetko uđe ili izađe. */
@@ -33,6 +34,7 @@ export class Pozornica {
   private readonly predmeti = new Map<string, Phaser.GameObjects.Sprite>();
   private readonly glumci = new Map<string, Phaser.GameObjects.Sprite>();
   private readonly spavac?: Phaser.GameObjects.Sprite;
+  private readonly hrkanje?: Phaser.GameObjects.Container;
   /** Dok stoji, jastučić drži pod rukom. */
   private jastucic?: Phaser.GameObjects.Image;
 
@@ -55,6 +57,7 @@ export class Pozornica {
       const { slika, x, y, budan } = p.gospodin;
       this.spavac = scena.add.sprite(x, y, slika).setOrigin(0.5, 1).setDepth(y - 2).setTint(this.svjetlo);
       if (!manjePokreta()) this.spavac.play(`${slika}-dise`);
+      this.hrkanje = dodajHrkanje(scena, ...ustaSpavaca(this.spavac), y - 1);
       if (budan) this.gospodin('budan');
     }
 
@@ -103,6 +106,7 @@ export class Pozornica {
     this.jastucic.setVisible(stanje === 'budan');
     this.glumci.get(BUDAN)?.setVisible(stanje === 'budan');
     this.spavac?.setVisible(stanje === 'spava');
+    this.hrkanje?.setVisible(stanje === 'spava');
   }
 
   private digniPecat(): void {

@@ -33,6 +33,10 @@
         "redci": [
           {
             "tko": "hrkac",
+            "tekst": "Hrrrr... pšššš..."
+          },
+          {
+            "tko": "hrkac",
             "tekst": "...potvrda u tri primjerka... i kiseli krastavac..."
           },
           {
@@ -51,7 +55,7 @@
             "tko": null,
             "slika": "portret-jozo",
             "naslov": "Sir Jozo",
-            "tekst": "(Sir Jozo mu stoji na glavi i čita mu novine. Upravo je okrenuo stranicu.)"
+            "tekst": "(Sir Jozo mu stoji na glavi. Diže se i spušta u ritmu hrkanja.)"
           }
         ]
       },
@@ -179,6 +183,22 @@
           {
             "tko": "aoki",
             "tekst": "Dvostrukim čvorom. Hvala, rijetko tko se toga sjeti."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "hrkac",
+            "tekst": "Hrrrr... pšššš..."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Opet on! Taj gospodin prati mene ili ja njega?"
+          },
+          {
+            "tko": "aoki",
+            "tekst": "Tiho, molim. Hrče točno u ritmu tračnica. Strojovođa po njemu drži brzinu."
           }
         ]
       },
@@ -574,6 +594,22 @@
       {
         "redci": [
           {
+            "tko": "hrkac",
+            "tekst": "Hrrrr... pšššš..."
+          },
+          {
+            "tko": "nana",
+            "tekst": "Njemu je broj 7 već pojeo kartu. Nije ni trepnuo."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Kako bi trepnuo? Od aviona nije otvorio oči."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
             "tko": "nana",
             "tekst": "U Osaki pazi. Ondje svi stalno jedu."
           },
@@ -866,6 +902,26 @@
           {
             "tko": "lan",
             "tekst": "Ovaj vagon. I sljedeća tri. Strojovođa je u drugom redu, lijevo."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "hrkac",
+            "tekst": "Hrrrr... pšššš..."
+          },
+          {
+            "tko": "robot",
+            "tekst": "Gospodinu sam triput donio večeru. Triput ju je prehrkao."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Hoćeš reći: prespavao?"
+          },
+          {
+            "tko": "robot",
+            "tekst": "Izmjerio sam. Prehrkao."
           }
         ]
       },
@@ -1453,6 +1509,26 @@
       {
         "redci": [
           {
+            "tko": "hrkac",
+            "tekst": "Hrrrr... pšššš..."
+          },
+          {
+            "tko": "vlakwei",
+            "tekst": "Čujete? Kočnice su nove, a opet nešto škripi."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Nije vlak. To je gospodin do prozora."
+          },
+          {
+            "tko": "vlakwei",
+            "tekst": "Onda dobro. Baka s četvrtog kata već je mislila da smo zatrubili."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
             "tko": "stricbo",
             "tekst": "Idem i ja. Nosim hladnjak do Zhangjiajiea."
           },
@@ -1681,6 +1757,26 @@
           {
             "tko": "luo",
             "tekst": "To je stijena. Vi ste ono lijevo, naopako."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "hrkac",
+            "tekst": "Hrrrr... pšššš..."
+          },
+          {
+            "tko": "an",
+            "tekst": "Njega ne budim. Karta mu vrijedi do njegove stanice."
+          },
+          {
+            "tko": "mate",
+            "tekst": "A koja je njegova?"
+          },
+          {
+            "tko": "an",
+            "tekst": "Zasad ih prolazi sve."
           }
         ]
       },

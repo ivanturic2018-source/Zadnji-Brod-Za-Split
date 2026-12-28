@@ -320,3 +320,13 @@ export function nacrtajSobu(p: Platno): void {
   p.r(34, 40, 60, 4, O).r(35, 41, 58, 2, DRVO.svijetlo).r(40, 44, 4, 12, O).r(84, 44, 4, 12, O).r(58, 34, 14, 7, O).r(59, 35, 12, 5, '#8a8fa0').r(60, 34, 10, 2, CILI.svijetla);
   for (const [x, gore, kosa] of [[40, '#3f7ac4', '#2a2036'], [78, '#c2447a', '#d8d4de'], [26, '#5f9a5a', '#2a2036']] as const) p.r(x, 26, 10, 10, O).r(x + 1, 27, 8, 8, '#f0c69c').r(x + 1, 27, 8, 3, kosa).r(x - 1, 35, 12, 9, O).r(x, 36, 10, 8, gore);
 }
+
+/** Kabina žičare, prazna: svi su otišli na lonac. */
+export const KABINA_ZICARE = { sirina: 52, visina: 72 };
+export function nacrtajKabinuZicare(p: Platno): void {
+  const O = OSNOVNE.obrub;
+  p.r(25, 0, 3, 14, O).r(20, 0, 13, 4, O).r(21, 1, 11, 2, '#c9cfdc');
+  p.r(2, 12, 48, 54, O).r(3, 13, 46, 52, '#c4352a').r(3, 13, 46, 2, '#f0644a').r(6, 18, 40, 30, O).r(7, 19, 38, 28, '#ffe2a8').r(3, 58, 46, 7, '#7d2028').r(4, 54, 44, 2, '#ffc45a');
+  p.r(7, 40, 38, 2, O).r(7, 42, 38, 5, '#a5703f').r(25, 48, 2, 17, O);
+  for (const x of [15, 36]) p.r(x, 19, 1, 8, O).r(x - 1, 27, 3, 4, '#8d83a3');
+}

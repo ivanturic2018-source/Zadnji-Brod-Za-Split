@@ -263,7 +263,6 @@
         "x": 948
       }
     ],
-    "spavac": 500,
     "tocke": {
       "hrana": 384,
       "posao": 726,
@@ -416,7 +415,6 @@
         "x": 912
       }
     ],
-    "spavac": 530,
     "tocke": {
       "hrana": 382,
       "posao": 586,
@@ -559,7 +557,6 @@
         "x": 800
       }
     ],
-    "spavac": 310,
     "tocke": {
       "hrana": 470,
       "posao": 640,
@@ -842,7 +839,6 @@
         "x": 1062
       }
     ],
-    "spavac": 700,
     "tocke": {
       "hrana": 290,
       "posao": 556,
@@ -991,7 +987,6 @@
         "x": 970
       }
     ],
-    "spavac": 500,
     "odlazi": {
       "lik": "robot",
       "x": 142
@@ -1133,7 +1128,6 @@
         "x": 912
       }
     ],
-    "spavac": 310,
     "tocke": {
       "hrana": 492,
       "posao": 690,
@@ -1384,7 +1378,6 @@
         "x": 956
       }
     ],
-    "spavac": 1046,
     "tocke": {
       "hrana": 352,
       "posao": 482,
@@ -1599,6 +1592,11 @@
         "y": 152
       },
       {
+        "slika": "kabina-zicare",
+        "x": 740,
+        "y": 130
+      },
+      {
         "slika": "stube-lan",
         "x": 858,
         "y": 150
@@ -1640,9 +1638,6 @@
         "x": 1000
       }
     ],
-    "spavac": 766,
-    "spavacY": 130,
-    "spavacVozi": 36,
     "tocke": {
       "hrana": 378,
       "posao": 462,
@@ -1755,7 +1750,6 @@
         "x": 738
       }
     ],
-    "spavac": 890,
     "tocke": {
       "hrana": 332,
       "posao": 1026,
@@ -1871,7 +1865,6 @@
         "x": 1016
       }
     ],
-    "spavac": 602,
     "tocke": {
       "hrana": 396,
       "posao": 694,

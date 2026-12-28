@@ -21,12 +21,6 @@
       "tekst": "Tražite Reiku, ona je mehaničarka na kraju garaže. Samo je nemojte gurati. Ona gura natrag."
     }
   ],
-  "spavac": [
-    {
-      "tko": "mate",
-      "tekst": "Pusti čovjeka, neka spava. Kako uopće može, uz ovu buku?"
-    }
-  ],
   "mama": {
     "citav": [
       {
@@ -143,7 +137,7 @@
         },
         {
           "tko": "sato",
-          "tekst": "Kranjska vodi. Salama s mlaznim motorom još je na stropu dvorane, pa sudjeluje dopisno."
+          "tekst": "Kranjska vodi. Hrenovka u uskom odijelu još je u stropu dvorane, pa sudjeluje dopisno."
         },
         {
           "tko": "sato",
@@ -165,7 +159,7 @@
       "poslije": [
         {
           "tko": "sato",
-          "tekst": "Javila se salama. Dobro je. Pita može li se strop priznati kao cilj."
+          "tekst": "Javila se hrenovka. Dobro je. Pita može li se strop priznati kao cilj."
         }
       ]
     },

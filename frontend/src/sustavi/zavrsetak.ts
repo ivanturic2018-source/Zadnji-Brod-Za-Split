@@ -29,7 +29,7 @@ export interface Predmet {
   skriveno?: boolean;
 }
 
-/** Gospodin s novinama: spava na svojoj podlozi, a kad se probudi, stoji pokraj nje. */
+/** Gospodin koji hrče: spava na svojoj podlozi, a kad se probudi, stoji pokraj nje. */
 export interface Gospodin {
   slika: string;
   /** Sredina podloge. */
@@ -68,7 +68,7 @@ export interface DioPrice {
   klizi?: { slika: string; x: number; y?: number; od?: number; trajanje: number; zvuk?: Zvuk; cekaj?: boolean };
   /** Predmet promijeni kadar, npr. čamac iz kojeg je netko izašao. */
   kadar?: { slika: string; kadar: number };
-  /** Gospodin s novinama se probudi ili opet zaspi. */
+  /** Gospodin koji hrče se probudi ili opet zaspi. */
   gospodin?: 'budan' | 'spava';
   /** Glazba stane usred takta ili krene ispočetka. */
   glazba?: Kraj | null;

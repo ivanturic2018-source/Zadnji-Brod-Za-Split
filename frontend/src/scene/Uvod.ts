@@ -1,6 +1,7 @@
 import Phaser from 'phaser';
 import { napisi } from '../grafika/font';
-import { uskladiKulen } from '../grafika/likovi';
+import { dodajHrkanje } from '../grafika/hrkanje';
+import { KADAR_SJEDI, uskladiKulen } from '../grafika/likovi';
 import { OSNOVNE, SVJETLO } from '../grafika/palete';
 import { IKONA } from '../grafika/sucelje';
 import karta from '../podaci/karta.json';
@@ -50,8 +51,14 @@ interface Dio {
   mirno?: boolean;
   /** Uz `ideDo`: i donji rub se pomiče, npr. nizbrdo. */
   ideDoY?: number;
-  /** Kadar slike koja ih ima više. */
-  kadar?: number;
+  /** Kadar slike koja ih ima više; SJEDI je Matin čučanj. */
+  kadar?: number | 'SJEDI';
+  /** Uz `ideDo`: kad stigne, stane. */
+  stane?: boolean;
+  /** Iznad njega se dižu slova. */
+  hrce?: boolean;
+  /** Animacija krene tek nakon toliko milisekundi. */
+  nakon?: number;
 }
 
 interface Kadar {
@@ -175,38 +182,46 @@ export class Uvod extends Phaser.Scene {
     }
     this.tekst.setMaxWidth(SIRINA - TEKST_X - 16).setText(tekst);
     this.cijeli = this.tekst.getTextBounds().wrappedText;
+    const redova = this.cijeli.split('\n').length;
     this.mrak.setVisible(crno);
     this.sat.setVisible(!crno);
-    this.tekst.setPosition(crno ? Math.round((SIRINA - this.tekst.width) / 2) : TEKST_X, crno ? 82 : PLOCA_Y + 6);
+    this.tekst.setPosition(crno ? Math.round((SIRINA - this.tekst.width) / 2) : TEKST_X, crno ? 82 : PLOCA_Y + (redova > 3 ? 3 : 6));
+    this.tekst.setLineSpacing(redova > 3 ? 0 : 1);
     this.tekst.setMaxWidth(0).setText('');
     this.ispisano = 0;
     this.znakDalje.setVisible(false);
   }
 
   private dodajDio(dio: Dio, svjetlo: number): Phaser.GameObjects.GameObject[] {
-    const { slika, x, y = 0, dno, lijevo = false, animacija, brzina, ideDo, trajanje, naKraju, nosiKulen, ideDoY, kadar, mirno } = dio;
+    const { slika, x, y = 0, dno, lijevo = false, animacija, brzina, ideDo, trajanje, naKraju, nosiKulen, ideDoY, kadar, mirno, stane, nakon = 0, hrce } = dio;
     if (brzina) {
       const sloj = this.add.tileSprite(x, y, SIRINA, VISINA, slika).setOrigin(0).setTint(svjetlo);
       if (!manjePokreta()) this.prolaze.push({ sloj, brzina });
       return [sloj];
     }
-    const novi = this.add.sprite(x, dno ?? y, slika, kadar).setOrigin(0, dno === undefined ? 0 : 1).setFlipX(lijevo);
+    const novi = this.add.sprite(x, dno ?? y, slika, kadar === 'SJEDI' ? KADAR_SJEDI : kadar).setOrigin(0, dno === undefined ? 0 : 1).setFlipX(lijevo);
     if (!slika.startsWith('nebo') && !slika.startsWith('uvod')) novi.setTint(svjetlo);
-    if (animacija && !(mirno && manjePokreta())) novi.play(animacija);
+    if (animacija && !(mirno && manjePokreta())) novi.playAfterDelay(animacija, nakon);
     const kreni = () => {
-      if (ideDo !== undefined) this.tweens.add({ targets: novi, x: ideDo, duration: trajanje });
+      if (ideDo !== undefined) this.tweens.add({ targets: novi, x: ideDo, duration: trajanje, onComplete: () => stane && this.zaustavi(novi) });
       if (ideDoY !== undefined) this.tweens.add({ targets: novi, y: ideDoY, duration: trajanje });
     };
     // Ono što dolazi na kraju, tada i krene.
     if (naKraju) this.naKraju.push(() => (novi.setVisible(true), kreni()));
     else kreni();
     if (naKraju) novi.setVisible(false);
+    if (hrce) return [novi, dodajHrkanje(this, x + novi.width + 1, novi.y - novi.height + 3)];
     if (!nosiKulen) return [novi];
     // Kulen u ruksaku računa s Matom kojem je ishodište između stopala.
     novi.setOrigin(0.5, 1);
     const kulen = this.add.image(0, 0, 'kulen-ruksak').setTint(svjetlo);
     this.nosac = { mate: novi, kulen };
     return [kulen, novi];
+  }
+
+  private zaustavi(tko: Phaser.GameObjects.Sprite): void {
+    if (tko.texture.key === 'mate') tko.play('mate-stoji');
+    else tko.stop().setFrame(0);
   }
 
   /** Karta s rutom, a na ploči što igrač treba napraviti i na što paziti. */

@@ -76,8 +76,12 @@ export function nacrtajDvoranu(p: Platno): void {
 
 /** Vrh strmine na kojoj su kvalifikacije. */
 export function nacrtajStazu(p: Platno): void {
-  p.prijelaz(0, 0, 320, 100, ['#5db4f3', '#83ccf8', '#d8f2fb']);
-  for (const [x, y, w] of [[176, 44, 30], [204, 26, 26], [228, 52, 34], [260, 36, 27], [286, 48, 34]] as const) p.r(x, y, w, 90, '#a9bfe4').r(x, y, 1, 90, '#bccfee');
+  dvorana(p, 5);
+  const rnd = sijac(77);
+  for (let i = 0; i < 110; i++) {
+    const x = 118 + rnd() * 200;
+    p.krug(x, 58 + (x - 104) * 0.29 - 3 - rnd() * 16, 3, ['#6b5fb0', '#362c6c', '#7d70c4'][i % 3]!);
+  }
   for (let x = 0; x < 320; x++) {
     const y = Math.round(x < 104 ? 58 : 58 + (x - 104) * 0.29);
     p.r(x, y, 1, 128 - y, '#575472').r(x, y, 1, 1, O).r(x, y + 1, 1, 3, x % 16 < 8 ? '#d8432f' : BIJELA).r(x, Math.min(127, y + 16), 1, 2, x % 30 < 16 ? '#e4e0ee' : '#575472');
@@ -100,60 +104,59 @@ export function nacrtajMaminuKuhinju(p: Platno): void {
   p.r(252, 8, 28, 46, '#f5dfae').krug(266, 28, 14, O).krug(266, 28, 13, BIJELA).r(266, 17, 1, 3, O).r(266, 37, 1, 2, O).r(256, 28, 2, 1, O).r(275, 28, 2, 1, O).r(266, 19, 1, 10, O).linija(266, 28, 270, 34, '#d8432f');
   // Lampa nad stolom
   p.r(150, 0, 1, 4, O).trapez(146, 10, 138, 26, 4, 8, O).trapez(147, 8, 140, 22, 5, 6, '#e8392f');
-  // Stol, šest sendviča i kutija koja se vraća
+  // Stol i dvadeset sendviča, složenih kao da ide vojska
   p.r(112, 84, 82, 5, O).r(113, 85, 80, 3, BIJELA).r(116, 89, 74, 12, O).r(117, 89, 72, 11, '#3f8fd0').r(122, 101, 4, 20, O).r(180, 101, 4, 20, O);
   for (let x = 120; x < 188; x += 8) p.r(x, 89, 4, 11, BIJELA);
-  for (let i = 0; i < 6; i++) sendvic(p, 116 + (i % 3) * 12 + (i > 2 ? 6 : 0) - (i > 2 ? 0 : 0), i > 2 ? 70 : 77);
-  p.r(162, 72, 26, 13, O).r(163, 73, 24, 11, '#e8f2f6').r(163, 78, 24, 5, '#e3a85a').r(161, 70, 28, 4, O).r(162, 71, 26, 2, '#ff8a62');
+  for (const [red, koliko] of [7, 6, 5, 2].entries()) for (let i = 0; i < koliko; i++) sendvic(p, 153 - Math.round((koliko * 11.5) / 2) + Math.round(i * 11.5), 77 - red * 7);
 }
 
 function sendvic(p: Platno, x: number, y: number): void {
   p.r(x, y, 11, 8, O).r(x + 1, y + 1, 9, 2, '#e3a85a').r(x + 1, y + 3, 9, 1, '#74b345').r(x + 1, y + 4, 9, 1, '#fff1d0').r(x + 1, y + 5, 9, 2, '#d18f45');
 }
 
-/** Kobasica u trku; desni rub je točno u stupcu `vrh`. */
-function trkac(p: Platno, vrh: number, y: number, d: number, h: number, [osnovna, svijetla, tamna]: readonly [string, string, string]): void {
-  const x = vrh - d + 1;
-  p.r(x, y + 5, d, h - 10, O).r(x + 2, y + 2, d - 4, h - 4, O).r(x + 5, y, d - 10, h, O);
-  p.r(x + 1, y + 6, d - 2, h - 12, osnovna).r(x + 3, y + 3, d - 6, h - 6, osnovna).r(x + 6, y + 1, d - 12, h - 2, osnovna).r(x + 8, y + 3, d - 18, 2, svijetla).r(x + 6, y + h - 4, d - 12, 3, tamna);
-}
-const KULEN_BOJE = [KULEN.osnovna, KULEN.svijetla, KULEN.tamna] as const;
-const HRENOVKA_BOJE = ['#f08a5a', '#ffc09a', '#c8643c'] as const;
-
-function kulenUTrku(p: Platno, vrh: number, y: number, d: number, h: number): void {
-  trkac(p, vrh, y, d, h, KULEN_BOJE);
-  for (let k = 1; k < 4; k++) p.r(vrh - d + (k * d) / 4, y + 1, 1, h - 2, KULEN.spaga);
-  p.r(vrh - d - 5, y + h / 2 - 1, 6, 2, KULEN.spaga);
-}
-/** Odijelo joj pokriva sve osim vrha. */
-function hrenovkaUTrku(p: Platno, vrh: number, y: number, d: number, h: number): void {
-  trkac(p, vrh, y, d, h, HRENOVKA_BOJE);
-  p.r(vrh - d + 6, y + 1, d - 24, h - 2, '#4fd8ff').r(vrh - d + 2, y + 5, 6, h - 10, '#4fd8ff').r(vrh - d + 8, y + 4, d - 30, 2, BIJELA).r(vrh - d + 6 + d * 0.4, y + 1, 5, h - 2, '#2a2447').r(vrh - 19, y + 1, 1, h - 2, O);
-}
-
-/** Staza niz koju se juri; slika se ponavlja. */
-export function nacrtajNizbrdo(p: Platno): void {
+/** Dvorana u kojoj se utrkuje: zastori, publika i strop od greda. */
+function dvorana(p: Platno, strop: number): void {
   p.r(0, 0, 320, 128, '#4a3d8a');
+  for (let x = 0; x < 320; x += 40) p.trapez(x + 16, 6, x - 6, 52, 0, 96, '#5a4c9e');
+  p.r(0, 0, 320, strop, '#2f2560').r(0, strop, 320, 1, O);
+  for (let x = 6; x < 320; x += 44) p.r(x, 0, 5, strop, '#41347a');
+}
+
+/** Koliko se staza spusti po pikselu. */
+const NAGIB = 0.139;
+const tloNizbrdo = (x: number): number => Math.round(56 + x * NAGIB);
+
+/** Cijela utrka na jednoj slici: tko je u stropu, tko je skrenuo i gdje je cilj. */
+export function nacrtajNizbrdo(p: Platno): void {
+  dvorana(p, 9);
   const rnd = sijac(79);
-  for (let i = 0; i < 190; i++) p.krug(4 + rnd() * 312, 18 + rnd() * 38, 3, ['#6b5fb0', '#362c6c', '#7d70c4', '#e8705f', '#ffc247'][i % 5]!);
-  p.r(0, 60, 320, 8, O).r(0, 61, 320, 6, '#d8432f');
-  for (let x = 0; x < 320; x += 32) p.r(x, 61, 16, 6, BIJELA);
-  p.r(0, 68, 320, 60, '#575472').r(0, 97, 320, 1, '#e4e0ee');
-  for (let i = 0; i < 22; i++) p.r(rnd() * 270, 70 + rnd() * 54, 20 + rnd() * 26, 1, '#8a86b0');
+  for (let i = 0; i < 150; i++) {
+    const x = rnd() * 320;
+    p.krug(x, tloNizbrdo(x) - 6 - rnd() * 16, 3, ['#6b5fb0', '#362c6c', '#7d70c4', '#e8705f', '#ffc247'][i % 5]!);
+  }
+  for (let x = 0; x < 320; x++) {
+    const y = tloNizbrdo(x);
+    p.r(x, y - 5, 1, 6, O).r(x, y - 4, 1, 4, x % 24 < 12 ? '#d8432f' : BIJELA).r(x, y, 1, 128 - y, '#575472').r(x, y, 1, 1, O).r(x, y + 19, 1, 1, x % 26 < 14 ? '#e4e0ee' : '#575472');
+  }
+  // Hrenovka: glava joj je prošla kroz strop, a odijelo nije
+  p.r(108, 2, 38, 8, O).linija(108, 9, 100, 14, O).linija(145, 9, 152, 15, O).linija(116, 9, 113, 16, O);
+  p.r(118, 6, 18, 31, O).r(120, 36, 14, 3, O).r(119, 6, 16, 30, '#4fd8ff').r(121, 36, 12, 2, '#4fd8ff').r(121, 8, 2, 26, BIJELA).r(119, 22, 16, 4, '#2a2447').r(119, 6, 16, 4, '#f08a5a');
+  for (const [x, y] of [[104, 24], [112, 33], [143, 28], [150, 38]] as const) p.r(x, y, 3, 3, O).r(x, y, 2, 2, '#41347a');
+  // Kranjska: trag gume vodi ravno u bale
+  for (let i = 0; i < 34; i++) p.r(122 + i, 86 + Math.round((i * i) / 58), 3, 1, '#35314f').r(122 + i, 92 + Math.round((i * i) / 58), 3, 1, '#35314f');
+  for (const [x, y] of [[160, 110], [184, 112], [170, 101], [194, 103]] as const) p.r(x, y, 25, 12, O).r(x + 1, y + 1, 23, 10, '#e8c25a').r(x + 1, y + 1, 23, 2, '#f8e08a').r(x + 8, y + 1, 1, 10, '#b88a34').r(x + 16, y + 1, 1, 10, '#b88a34');
+  p.r(146, 97, 32, 11, O).r(144, 100, 36, 5, O).r(147, 98, 30, 9, '#b8604a').r(148, 99, 24, 2, '#e08a6a').r(141, 101, 4, 3, '#e3cfa0');
+  p.r(174, 99, 3, 6, '#e8c25a').r(180, 97, 2, 5, '#f8e08a');
+  // Cilj
+  const y = tloNizbrdo(270);
+  for (let i = 0; i < 5; i++) for (let k = 0; k < 2; k++) p.r(268 + k * 4, y + 1 + i * 4, 4, 4, (i + k) % 2 ? O : BIJELA);
+  p.r(256, 40, 4, y - 38, O).r(308, 40, 4, y - 32, O).r(257, 40, 2, y - 39, '#c9d1e4').r(309, 40, 2, y - 33, '#c9d1e4').okvir(250, 30, 68, 15, '#d8432f', O).tekst('Cilj', 276, 29, BIJELA);
 }
 
-/** Dvoje koji su ostali. */
-export const UVOD_PAR = { sirina: 150, visina: 58 };
-export function nacrtajPar(p: Platno): void {
-  for (const y of [6, 14, 38, 46]) p.r(0, y, 26, 1, BIJELA).r(8, y + 3, 14, 1, BIJELA);
-  kulenUTrku(p, 146, 0, 104, 24);
-  hrenovkaUTrku(p, 140, 32, 102, 22);
-}
-
-/** Susjed iz sredine: spava, bez novina i bez imena, a iza glave mu je jastučić. */
+/** Susjed iz sredine: spava otvorenih usta, bez imena, a iza glave mu je jastučić. */
 export const UVOD_PUTNIK = { sirina: 22, visina: 24 };
 export const nacrtajPutnika =
-  ({ novine: _n, sal: _s, ...izgled }: Izgled) =>
+  (izgled: Izgled) =>
   (p: Platno): void => {
     nacrtajJastucic(p, 0, 2);
     p.pomaknuto(6, 0, (q) => nacrtajOsobu(q, izgled, 1));
@@ -171,13 +174,17 @@ function kucnaVrata(p: Platno, svijetlo: boolean): void {
   p.r(13, 62, 14, 40, O).r(14, 63, 12, 38, svijetlo ? '#3f8a8a' : '#262a5a').r(23, 81, 2, 2, svijetlo ? '#ffc247' : '#3d4280');
 }
 
-/** Čovjek u čamcu, jedva dva tona tamniji od mora. Kadar 0 stoji s podignutom rukom, 1 je spusti. */
-export const UVOD_SILUETA = { sirina: 14, visina: 10 };
+/** Čovjek u čamcu, crn pred mjesečinom. Kadar 0 stoji mirno, 1 i 2 mašu. */
+export const UVOD_SILUETA = { sirina: 24, visina: 20 };
 export function nacrtajSiluetu(p: Platno, kadar: number): void {
-  const T = '#151a42';
-  p.r(1, 7, 12, 1, T).r(2, 8, 10, 1, T).r(3, 9, 8, 1, T).r(6, 3, 3, 4, T).r(6, 1, 2, 2, T);
-  if (kadar) p.r(9, 4, 2, 1, T).r(10, 5, 1, 1, T);
-  else p.r(9, 3, 1, 1, T).r(10, 1, 1, 2, T).r(11, 0, 1, 1, T);
+  const T = '#0b0e2a';
+  // Bljesak na vodi oko čamca, da se oblik odvoji od mora
+  p.r(0, 17, 24, 1, '#5a68a8').r(3, 19, 17, 1, '#46539a');
+  p.r(1, 13, 22, 2, T).r(2, 15, 20, 1, T).r(4, 16, 16, 2, T).r(9, 6, 5, 8, T).r(10, 2, 3, 4, T).r(9, 1, 5, 1, T);
+  if (kadar === 0) p.r(14, 7, 1, 5, T);
+  else if (kadar === 1) p.r(14, 5, 2, 2, T).r(15, 1, 2, 5, T);
+  else p.r(14, 5, 2, 2, T).r(16, 3, 2, 3, T).r(18, 1, 2, 3, T);
+  if (kadar !== 1) p.r(8, 7, 1, 5, T);
 }
 
 /** Ulica uz more prije zore. `svijetlo` je ista slika s kraja priče: sad se vidi sve što je bilo tu od početka. */

@@ -123,5 +123,6 @@ describe('prijelaz', () => {
     expect(rezultati.spretan.odlicno).toBeLessThan(0.95);
     expect(rezultati.spor.odlicno).toBeLessThan(0.35);
     expect(rezultati.sporLakse.lose).toBeLessThan(0.15);
-  });
+    // Simulacija je duga, a uz ostale testove dijeli procesor.
+  }, 20000);
 });

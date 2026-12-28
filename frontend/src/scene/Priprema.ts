@@ -81,8 +81,8 @@ export class Priprema extends Phaser.Scene {
       repeatDelay: 6000,
     });
     this.anims.create({ key: 'galeb-na-mostu', frames: [{ key: 'brod', frame: 3, duration: 3400 }, { key: 'brod', frame: 4, duration: 1500 }], repeat: -1 });
-    // Mahne dvaput, polako, pa stane. Tko trepne, nije vidio ništa.
-    this.anims.create({ key: 'silueta-mase', frames: [0, 1, 0, 1, 0].map((frame) => ({ key: 'uvod-silueta', frame, duration: 750 })) });
+    // Mahne točno dvaput, pa spusti ruku.
+    this.anims.create({ key: 'silueta-mase', frames: ([[0, 200], [1, 330], [2, 420], [1, 260], [0, 520], [1, 330], [2, 420], [1, 260], [0, 200]] as const).map(([frame, duration]) => ({ key: 'uvod-silueta', frame, duration })) });
     this.anims.create({ key: 'kulen-kotrlja', frames: kadrovi('kulen-kotrlja', 0, 3), frameRate: 14, repeat: -1 });
     this.anims.create({ key: 'ekran-svijetli', frames: kadrovi('zgrada-ekran', 0, 3), frameRate: 5, repeat: -1 });
     this.anims.create({ key: 'navijaci-masu', frames: kadrovi('navijaci', 0, 1), frameRate: 3, repeat: -1 });

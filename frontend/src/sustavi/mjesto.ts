@@ -37,11 +37,8 @@ export interface PodaciMjesta {
   tocke: { hrana: number; posao: number; posaoSlika?: string; suvenir: number };
   /** Nema ga u Hong Kongu: ondje mama ne zove. */
   mamaZoveX?: number;
-  /** Sredina mjesta na kojem spava gospodin s novinama. */
-  spavac: number;
-  /** Dno njegove slike, ako ne sjedi na tlu, i koliko se od sredine vozi lijevo i desno. */
-  spavacY?: number;
-  spavacVozi?: number;
+  /** Sredina mjesta na kojem spava gospodin koji hrče; uglavnom ga nema, jer se vozi vlakom. */
+  spavac?: number;
   /** Kulena nema u ruksaku, npr. dok trči po gradu. */
   bezKulena?: boolean;
   jozo: Polozaj;

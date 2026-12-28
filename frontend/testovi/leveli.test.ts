@@ -143,8 +143,17 @@ describe('uvodna priča', () => {
     }
   });
 
+  it('govori ono što je autor igre tražio', () => {
+    const [, kuhinja, bus, , , start, utrka, komisija] = uvod.kadrovi.map(({ tekst }) => tekst);
+    expect(kuhinja).toContain('20 sendviča');
+    expect(bus).toContain('"Avionom tamo, avionom nazad, ništa lakše."');
+    expect(start).toContain('ide direktno u finale');
+    expect(utrka).toContain('Hrenovka je u stropu, kranjska je skrenula');
+    expect(komisija).toContain('kulen je od danas klasificiran kao vozilo');
+  });
+
   it('tekst stane na ploču', () => {
-    for (const { tekst } of uvod.kadrovi) expect(tekst.split('\n').reduce((redova, r) => redova + Math.ceil((sirinaTeksta(r) + 20) / 235), 0), tekst).toBeLessThanOrEqual(3);
+    for (const { tekst } of uvod.kadrovi) expect(tekst.split('\n').reduce((redova, r) => redova + Math.ceil((sirinaTeksta(r) + 20) / 235), 0), tekst).toBeLessThanOrEqual(4);
     const [dan, sat] = danISat(pravila.rok, KRAJ_PUTA).split(' ');
     for (const { tekst } of uvod.cilj.stavke) expect(preduga(popuni(tekst, { novac: 20, dan, sat }), 132)).toEqual([]);
   });
