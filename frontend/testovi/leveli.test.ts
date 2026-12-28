@@ -16,7 +16,7 @@ import { sirinaTeksta } from '../src/grafika/font';
 import { STUPCI } from '../src/sucelje/stupci';
 import { MJESTA, type ImeMjesta } from '../src/sustavi/mjesta';
 import type { PodaciMjesta } from '../src/sustavi/mjesto';
-import { iscrpljen, novoStanje, prespavaj, primijeni, ucinak, ucinakOcjene, ucinakVoznje, zbroji, type Stanje, type Ucinak } from '../src/sustavi/pravila';
+import { iscrpljen, novoStanje, prespavaj, primijeni, ucinak, ucinakOcjene, ucinakVoznje, zbroji, type Nacin, type Stanje, type Ucinak } from '../src/sustavi/pravila';
 import { opciTekstovi, tekstoviMjesta, type Redak } from '../src/sustavi/razgovori';
 import { popuni } from '../src/sustavi/tekst';
 import { danISat, KONACNI_ROK, KRAJ_PUTA } from '../src/sustavi/vrijeme';
@@ -129,8 +129,8 @@ describe('gotovi leveli', () => {
 });
 
 describe('uvodna priča', () => {
-  it('osam dijelova (utrka su tri slike), zadnji je "Tvoj cilj", i igra kreće u 9:00', () => {
-    expect(uvod.kadrovi.length + 1).toBe(8 + 2);
+  it('osam scena redom iz dokumenta, pa "Tvoj cilj", i igra kreće u 9:00', () => {
+    expect(uvod.kadrovi.map(({ sat }) => sat)).toEqual(['04:59', '05:00', '05:20', '23:40', '07:30', '08:50', '08:51', '08:55']);
     expect(uvod.kadrovi[0]).toMatchObject({ crno: true, tekst: 'Trebalo je trajati tri dana.' });
     expect(uvod.cilj.naslov).toBe('Tvoj cilj');
     expect(danISat(0)).toBe(`8.1. ${uvod.polazak}`);
@@ -165,13 +165,13 @@ describe('rok za brod', () => {
     return { stanje, zaspao };
   };
   /** Sve što se u mjestu može: dva razgovora (ili koliko ih stvarno ima), posao, hrana, mama i rad kao način. */
-  const sveRadnje = (mjesto: ImeMjesta): Ucinak[] => {
+  const sveRadnje = (mjesto: ImeMjesta, nacin: Nacin = 'B'): Ucinak[] => {
     const sporednih = Object.hasOwn(mjesta, mjesto) ? podaci(mjesto).likovi.length - 1 : 2;
     return [
       ...Array.from({ length: sporednih }, () => ucinak('razgovor')),
       ucinak('hrana'), ucinak('posao'),
       ...(pravila.bezMaminaPoziva.includes(mjesto) ? [] : [ucinak('mama')]),
-      zbroji(ucinak('osnovno'), ucinak('B')), ucinakOcjene('odlicno'),
+      zbroji(ucinak('osnovno'), ucinak(nacin)), ucinakOcjene('odlicno'),
     ];
   };
 
@@ -185,7 +185,7 @@ describe('rok za brod', () => {
   it('najbrži put stigne s rezervom i prije tajfuna, i nitko ne može biti brži', () => {
     const { stanje, zaspao } = put(() => [zbroji(ucinak('osnovno'), ucinak('A')), ucinakOcjene('odlicno')]);
     expect(zaspao).toBe(false);
-    expect(stanje.minute).toBe(2710);
+    expect(stanje.minute).toBe(2790);
     expect(pravila.rok - stanje.minute).toBeGreaterThan(600);
   });
 
@@ -207,14 +207,9 @@ describe('rok za brod', () => {
     expect(stanje.minute).toBeLessThan(granice.minute.do);
   });
 
-  it('tko radi baš sve, jedva stigne: četiri lošije mini igre još prođu, pet više ne', () => {
-    const { stanje, zaspao } = put(sveRadnje);
-    expect(zaspao).toBe(false);
-    const rezerva = KONACNI_ROK - stanje.minute;
-    const { minute: kazna } = ucinakOcjene('prolaz') as { minute: number };
-    expect(rezerva).toBeGreaterThanOrEqual(4 * kazna);
-    expect(rezerva).toBeLessThan(5 * kazna);
-    expect(stanje).toMatchObject({ kulen: 100 });
-    expect(stanje.novac).toBeGreaterThan(20);
+  it('petnaest levela uz isti rok: tko radi baš sve stigne ako novac ili kulen skrate posao, a tko sve odradi rukama, zakasni', () => {
+    const rezerva = (nacin: Nacin) => KONACNI_ROK - put((m) => sveRadnje(m, nacin)).stanje.minute;
+    expect([rezerva('A'), rezerva('C'), rezerva('B')]).toEqual([275, 125, -175]);
+    expect(put((m) => sveRadnje(m, 'C')).zaspao).toBe(false);
   });
 });

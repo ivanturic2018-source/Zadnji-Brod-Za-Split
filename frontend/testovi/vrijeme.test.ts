@@ -48,7 +48,9 @@ describe('rok za brod', () => {
   });
 
   it('tajfun ga pomakne za dva sata, i na kraju vrijedi samo taj', () => {
-    expect(PORUKA_O_ROKU[0]).toBe('guilin');
+    expect(PORUKA_O_ROKU[0]).toBe('chongqing');
+    // U igrama spremljenima prije novih levela poruka se čula u Guilinu.
+    expect(vazeciRok({ obavljeno: ['guilin/rok'] })).toBe(KONACNI_ROK);
     expect(vazeciRok({ obavljeno: ['tokio/mama'] })).toBe(ROK);
     expect(vazeciRok({ obavljeno: [PORUKA_O_ROKU.join('/')] })).toBe(KONACNI_ROK);
     expect(KONACNI_ROK).toBe(ROK + 120);

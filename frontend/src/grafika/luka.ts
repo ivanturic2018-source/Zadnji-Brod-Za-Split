@@ -138,7 +138,22 @@ function kontejner(p: Platno, x: number, y: number, boja: string, tamna: string)
   for (let i = 3; i < 20; i += 3) p.r(x + i, y + 2, 1, 7, tamna);
 }
 
-/** Pramac gleda udesno. Kadrovi 1 i 2: kapetan maše. */
+/** Na mjestu kapetana stoji galeb. Tko vozi, ne piše nigdje. */
+function galebNaMostu(p: Platno, x: number, y: number, gleda: boolean): void {
+  p.r(x, y + 7, 11, 6, O).r(x - 2, y + 9, 4, 3, O).r(x + 1, y + 8, 9, 4, '#ffffff').r(x, y + 9, 6, 2, '#b9c4d4').r(x + 3, y + 13, 1, 3, '#e8963c').r(x + 6, y + 13, 1, 3, '#e8963c');
+  const g = gleda ? -1 : 0;
+  p.r(x + 6 + g, y + 2, 6, 7, O).r(x + 7 + g, y + 3, 4, 6, '#ffffff').r(x + 8 + g, y + 4, 1, 1, O);
+  if (gleda) p.r(x + 2, y + 4, 4, 3, O).r(x + 2, y + 5, 3, 1, '#ffb63d');
+  else p.r(x + 12, y + 4, 4, 3, O).r(x + 12, y + 5, 3, 1, '#ffb63d');
+}
+
+/** Kapetan u svom malom čamcu, za sliku na kojoj se napokon vidi tko je mahao. */
+export function nacrtajMalogKapetana(p: Platno): void {
+  p.pomaknuto(10, 0, (q) => kapetan(q, 0, 0, 1));
+  p.trapez(0, 34, 4, 26, 15, 8, O).trapez(1, 32, 5, 24, 16, 6, '#e0453a').r(2, 16, 30, 2, '#fffaf0');
+}
+
+/** Pramac gleda udesno. Kadrovi 1 i 2: kapetan maše; 3 i 4: na njegovu je mjestu galeb. */
 export function nacrtajBrod(p: Platno, kadar: number): void {
   const b = BRODA;
   // Dizalica i teret na pramčanoj palubi
@@ -160,7 +175,8 @@ export function nacrtajBrod(p: Platno, kadar: number): void {
   p.r(72, 12, 34, 19, O).r(73, 13, 32, 17, b.krem).r(70, 10, 39, 4, O).r(71, 11, 37, 2, b.bijela);
   p.okvir(77, 16, 28, 9, b.staklo, O).r(78, 21, 26, 3, b.stakloSjena).r(86, 16, 1, 9, O).r(95, 16, 1, 9, O).r(79, 17, 5, 1, b.bijela);
   p.r(104, 30, 17, 3, O).r(105, 31, 15, 1, b.krem);
-  kapetan(p, 109, 14, kadar);
+  if (kadar > 2) galebNaMostu(p, 108, 15, kadar === 4);
+  else kapetan(p, 109, 14, kadar);
   p.r(118, 22, 1, 9, O).r(106, 24, 15, 1, O).r(120, 22, 1, 9, O);
   // Jarbol sa zastavom na krmi mosta
   p.r(83, 0, 1, 11, O).r(80, 3, 7, 1, O);

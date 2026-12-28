@@ -157,3 +157,25 @@ export function nacrtajPalubu(p: Platno): void {
   p.r(0, 126, 176, 2, O).r(0, 136, 176, 2, O).r(0, 127, 176, 1, BIJELA);
   for (let x = 4; x < 176; x += 24) p.r(x, 124, 3, 23, O).r(x + 1, 125, 1, 22, BIJELA);
 }
+
+/* ---------- Kapetan, dok se ne okrene ---------- */
+
+export function nacrtajKapetanaSLedja(p: Platno): void {
+  p.r(4, 17, 8, 7, O).r(5, 17, 3, 5, '#27407a').r(9, 17, 2, 5, '#27407a').r(5, 22, 3, 1, '#8a5232').r(9, 22, 3, 1, '#8a5232');
+  p.r(3, 10, 10, 8, O).r(4, 11, 8, 6, '#33456e').r(7, 11, 2, 6, '#ffc247').r(4, 1, 9, 10, O).r(5, 4, 7, 5, '#e8e2ee').r(6, 9, 5, 1, '#f0b080').r(4, 1, 9, 3, O).r(5, 1, 7, 2, '#27407a');
+}
+
+export function nacrtajPortretSLedja(p: Platno): void {
+  p.r(0, 0, 32, 32, '#2ba7b8').r(0, 24, 32, 8, '#268f9e').trapez(8, 16, 2, 28, 25, 7, O).trapez(9, 14, 3, 26, 26, 6, '#33456e').r(14, 26, 4, 6, '#ffc247');
+  p.r(12, 21, 8, 5, O).r(13, 21, 6, 4, '#d99a6c').r(5, 12, 22, 6, O).r(6, 13, 20, 4, '#f0b080').r(7, 5, 18, 18, O).r(8, 8, 16, 14, '#e8e2ee').r(8, 19, 16, 1, '#c4bccb').r(6, 0, 20, 10, O).r(7, 1, 18, 8, '#27407a').r(7, 7, 18, 1, '#ffc247');
+}
+
+/** Potvrda s vrha Fujija: tri crte za potpis. */
+export function nacrtajPapirSPecatom(p: Platno): void {
+  p.r(0, 0, 32, 32, '#a9c9e8').r(5, 1, 22, 30, O).r(6, 2, 20, 28, BIJELA).r(9, 4, 14, 1, '#6b7a9e').r(9, 6, 10, 1, '#a39a8e');
+  for (const [i, x] of [8, 14, 20].entries()) {
+    p.r(x, 9, 5, 5, '#6b7a9e').r(x + 1, 10, 3, 3, BIJELA);
+    if (i < 2) p.linija(x + 1, 12, x + 3, 10, '#27407a');
+  }
+  p.krug(18, 22, 6, '#d8432f').krug(18, 22, 4, BIJELA).trapez(17, 2, 14, 8, 19, 5, '#d8432f');
+}

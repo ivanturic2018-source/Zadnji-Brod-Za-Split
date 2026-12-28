@@ -31,6 +31,8 @@ export interface Izgled {
   sal?: string;
   /** Novine preko lica: tko ih nosi, spava. */
   novine?: boolean;
+  /** Nije čovjek, i ne govori: crta se u zhangjiajie.ts. */
+  majmun?: boolean;
 }
 
 const MARAMA = { crvena: '#d8432f', tocke: '#fff1d0' };

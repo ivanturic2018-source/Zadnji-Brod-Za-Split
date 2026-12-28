@@ -17,6 +17,7 @@ import {
   nacrtajPortretJoze,
 } from './likovi';
 import * as chengdu from './chengdu';
+import * as chongqing from './chongqing';
 import * as drift from './drift';
 import * as dvor from './dvor';
 import * as fuji from './fuji';
@@ -44,6 +45,7 @@ import * as tokio from './tokio';
 import * as uvod from './uvod';
 import * as vitrina from './vitrina';
 import * as xian from './xian';
+import * as zhangjiajie from './zhangjiajie';
 import * as zid from './zid';
 
 interface Slika {
@@ -95,7 +97,7 @@ export const SLIKE: Record<string, Slika> = {
   'luka-odsjaj': { ...luka.ODSJAJ, kadrova: 3, crtaj: luka.nacrtajOdsjaj },
   'luka-gat': { sirina: 320, visina: 180, crtaj: luka.nacrtajGat },
   'luka-bitve': { sirina: 320, visina: 180, crtaj: luka.nacrtajBitve },
-  brod: { ...luka.BROD, kadrova: 3, crtaj: luka.nacrtajBrod },
+  brod: { ...luka.BROD, kadrova: 5, crtaj: luka.nacrtajBrod },
   'kulen-kotaci': { sirina: 60, visina: 34, crtaj: luka.nacrtajKulenNaKotacima },
   lampion: { sirina: 24, visina: 40, kadrova: 2, crtaj: luka.nacrtajLampion },
 
@@ -361,6 +363,57 @@ export const SLIKE: Record<string, Slika> = {
   'terase-sredina': { sirina: putem.KRUG, visina: 180, crtaj: (p) => xian.nacrtajTerase(p, putem.KRUG) },
   ...saSvjetlima('selo-lampiona', 192, 64, xian.nacrtajSelo, xian.nacrtajSvjetlaSela),
 
+  'chongqing-daleko': { sirina: 500, visina: 180, crtaj: (p) => chongqing.nacrtajDaleko(p, 500) },
+  ...saSvjetlima('chongqing-sredina', 780, 180, (p) => chongqing.nacrtajSredinu(p, 780), (p) => chongqing.nacrtajSvjetlaSredine(p, 780)),
+  'chongqing-tlo': { sirina: 1240, visina: 180, crtaj: (p) => chongqing.nacrtajTlo(p, 1240) },
+  'izlaz-prizemlje': { sirina: 104, visina: 108, crtaj: chongqing.nacrtajPrizemlje },
+  ...saSvjetlima('kuce-stupovi', 200, 142, chongqing.nacrtajKuceNaStupovima, chongqing.nacrtajSvjetlaKuca),
+  'stand-rezanci-cq': { sirina: 68, visina: 60, crtaj: chongqing.nacrtajStandRezanci },
+  'teret-bo': { sirina: 64, visina: 41, crtaj: chongqing.nacrtajTeret },
+  'zgrada-vlak': { ...chongqing.ZGRADA_VLAK, kadrova: 7, crtaj: chongqing.nacrtajZgraduSVlakom },
+  'zgrada-vlak-svjetla': { ...chongqing.ZGRADA_VLAK, crtaj: chongqing.nacrtajSvjetlaZgrade },
+  'uze-zicare': { sirina: chongqing.ZICARA_SIRINA, visina: 100, crtaj: chongqing.nacrtajUzeZicare },
+  'stube-lan': { sirina: 62, visina: 66, crtaj: chongqing.nacrtajStube },
+  ...saSvjetlima('restoran-lan', 162, 106, chongqing.nacrtajRestoran, chongqing.nacrtajSvjetlaRestorana),
+  'kulen-nad-loncem': { sirina: 26, visina: 18, crtaj: chongqing.nacrtajKulenNadLoncem },
+  'stanica-katovi': { sirina: 110, visina: 101, crtaj: chongqing.nacrtajStanicu },
+  'putokaz-katovi': { sirina: 58, visina: 58, crtaj: chongqing.nacrtajPutokazKatova },
+  'suvenir-chongqing': { sirina: 32, visina: 32, crtaj: chongqing.nacrtajSuvenir },
+  'lonac-izbliza': { sirina: 320, visina: 180, crtaj: chongqing.nacrtajLonacIzbliza },
+  'padalica-lonac': { sirina: 18, visina: 18, kadrova: 2, crtaj: chongqing.nacrtajPadalicu },
+  'zlica-lonac': { sirina: 68, visina: 18, crtaj: chongqing.nacrtajZlicu },
+  hladnjak: { sirina: 20, visina: 32, crtaj: chongqing.nacrtajHladnjak },
+  kauc: { sirina: 34, visina: 21, crtaj: chongqing.nacrtajKauc },
+  'ulica-stuba': { sirina: 320, visina: 165, crtaj: chongqing.nacrtajUlicuStuba },
+  'vlak-zgrada': { ...chongqing.VLAK_ZGRADA, crtaj: chongqing.nacrtajVlak },
+  'magla-daleko': { sirina: putem.KRUG, visina: 180, crtaj: (p) => chongqing.nacrtajMagluDaleko(p, putem.KRUG) },
+  'magla-sredina': { sirina: putem.KRUG, visina: 180, crtaj: (p) => chongqing.nacrtajMagluSredinu(p, putem.KRUG) },
+  'magla-tlo': { sirina: putem.KRUG, visina: 180, crtaj: (p) => chongqing.nacrtajMagluTlo(p, putem.KRUG) },
+  'dnevna-soba': { sirina: 132, visina: 62, crtaj: chongqing.nacrtajSobu },
+
+  'zhangjiajie-daleko': { sirina: 500, visina: 180, crtaj: (p) => zhangjiajie.nacrtajDaleko(p, 500) },
+  'zhangjiajie-sredina': { sirina: 770, visina: 180, crtaj: (p) => zhangjiajie.nacrtajSredinu(p, 770) },
+  'zhangjiajie-tlo': { sirina: 1220, visina: 180, crtaj: (p) => zhangjiajie.nacrtajTlo(p, 1220) },
+  'ulaz-stupovi': { sirina: 106, visina: 104, crtaj: zhangjiajie.nacrtajUlaz },
+  'pec-krumpir': { sirina: 68, visina: 60, crtaj: zhangjiajie.nacrtajPec },
+  'salter-majmuni': { sirina: 82, visina: 76, crtaj: zhangjiajie.nacrtajSalter },
+  'prijestolje-banana': { sirina: 72, visina: 58, crtaj: zhangjiajie.nacrtajPrijestolje },
+  'stakleni-most': { ...zhangjiajie.MOST_SLIKA, crtaj: zhangjiajie.nacrtajOgradu },
+  'kanta-staklo': { sirina: 38, visina: 31, crtaj: zhangjiajie.nacrtajKantu },
+  'dizalo-litica': { sirina: 116, visina: 136, crtaj: zhangjiajie.nacrtajDizalo },
+  'suvenir-zhangjiajie': { sirina: 32, visina: 32, crtaj: zhangjiajie.nacrtajSuvenir },
+  provalija: { sirina: putem.KRUG, visina: 180, crtaj: (p) => zhangjiajie.nacrtajProvaliju(p, putem.KRUG) },
+  'staza-staklo': { sirina: putem.KRUG, visina: 60, crtaj: (p) => zhangjiajie.nacrtajStakloStaze(p, putem.KRUG) },
+  'majmun-penjac': { sirina: 18, visina: 21, kadrova: 3, crtaj: zhangjiajie.nacrtajPenjaca },
+  'ploce-stakla': { sirina: 320, visina: 165, crtaj: zhangjiajie.nacrtajPloceStakla },
+  'otisak-sape': { sirina: 20, visina: 18, crtaj: zhangjiajie.nacrtajSapu },
+  brisac: { sirina: 32, visina: 40, crtaj: zhangjiajie.nacrtajBrisac },
+  'stakleno-dizalo': { ...zhangjiajie.KABINA, kadrova: 4, crtaj: zhangjiajie.nacrtajKabinu },
+  minibus: { ...zhangjiajie.MINIBUS, crtaj: zhangjiajie.nacrtajMinibus },
+  'stupovi-daleko': { sirina: putem.KRUG, visina: 180, crtaj: (p) => zhangjiajie.nacrtajStupoveDaleko(p, putem.KRUG) },
+  'stupovi-sredina': { sirina: putem.KRUG, visina: 180, crtaj: (p) => zhangjiajie.nacrtajStupoveSredinu(p, putem.KRUG) },
+  'stupovi-tlo': { sirina: putem.KRUG, visina: 180, crtaj: (p) => zhangjiajie.nacrtajStupoveTlo(p, putem.KRUG) },
+
   'chengdu-daleko': { sirina: 500, visina: 180, crtaj: (p) => chengdu.nacrtajDaleko(p, 500) },
   'chengdu-sredina': { sirina: 770, visina: 180, crtaj: (p) => chengdu.nacrtajSredinu(p, 770) },
   'chengdu-tlo': { sirina: 1220, visina: 180, crtaj: (p) => chengdu.nacrtajTlo(p, 1220) },
@@ -462,9 +515,12 @@ export const SLIKE: Record<string, Slika> = {
   'spavac-sangaj': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('sangaj') },
   'spavac-peking': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('peking') },
   'spavac-zid': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('zid') },
+  'spavac-chongqing': { ...spavac.SPAVAC_ZICARA, kadrova: 2, crtaj: spavac.nacrtajSpavacaZicara },
+  'spavac-zhangjiajie': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('zhangjiajie') },
   'spavac-guilin': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('guilin') },
   'spavac-hong-kong': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('hong-kong') },
   'spavac-brod': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('brod') },
+  'spavac-mol': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('mol') },
   'spavac-xian': { ...spavac.SPAVAC_SIROKI, kadrova: 2, crtaj: spavac.nacrtajSpavacaXian },
   'spavac-chengdu': { ...spavac.SPAVAC_SIROKI, kadrova: 2, crtaj: spavac.nacrtajSpavacaChengdu },
   'kuhinja-velika': { sirina: 320, visina: 180, crtaj: kraj.nacrtajKuhinjuVeliku },
@@ -482,14 +538,27 @@ export const SLIKE: Record<string, Slika> = {
 
   karta: { sirina: 320, visina: 180, crtaj: nacrtajKartu },
   'uvod-kuhinja': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajMaminuKuhinju },
-  'uvod-aerodrom': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajAerodrom },
   'uvod-dvorana': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajDvoranu },
   'uvod-staza': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajStazu },
+  'uvod-avion': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajAvion },
+  'uvod-sjedala': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajSjedala },
+  'uvod-putnik': { ...uvod.UVOD_PUTNIK, crtaj: uvod.nacrtajPutnika(likovi.hrkac.izgled as Izgled) },
+  'uvod-polazak': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajPolazak(false) },
+  'uvod-polazak-svijetlo': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajPolazak(true) },
+  'uvod-silueta': { ...uvod.UVOD_SILUETA, kadrova: 2, crtaj: uvod.nacrtajSiluetu },
+  'uvod-komisija': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajKomisiju(likovi.sato.izgled as Izgled) },
+  'prazan-stolac': { sirina: 320, visina: 180, crtaj: uvod.nacrtajPrazanStolac },
+  'kulen-izbliza': { sirina: 320, visina: 180, kadrova: 2, crtaj: uvod.nacrtajKulenIzbliza },
+  'ruksak-izbliza': { sirina: 320, visina: 180, crtaj: uvod.nacrtajRuksakIzbliza },
+  'pecat-veliki': { ...uvod.PECAT_VELIKI, crtaj: uvod.nacrtajPecatVeliki },
+  'otisak-hrana': { ...uvod.OTISAK, crtaj: uvod.nacrtajOtisak },
+  jastucic: { sirina: 12, visina: 8, crtaj: (p) => spavac.nacrtajJastucic(p, 0, 0) },
+  'pecat-u-ruci': { sirina: 10, visina: 18, crtaj: uvod.nacrtajPecatURuci },
+  'kapetan-ledja': { sirina: 16, visina: 24, crtaj: kraj.nacrtajKapetanaSLedja },
+  'portret-ledja': { sirina: 32, visina: 32, crtaj: kraj.nacrtajPortretSLedja },
+  'papir-pecat': { sirina: 32, visina: 32, crtaj: kraj.nacrtajPapirSPecatom },
   'uvod-nizbrdo': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajNizbrdo },
   'uvod-par': { ...uvod.UVOD_PAR, crtaj: uvod.nacrtajPar },
-  'uvod-cilj': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajCiljUtrke },
-  'uvod-stolica': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajUzStolicu },
-  'uvod-poziv': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajPoziv },
 
   'more-daleko': { sirina: putem.KRUG, visina: 180, crtaj: split.nacrtajMore },
   'split-sredina': { sirina: 720, visina: 180, crtaj: (p) => split.nacrtajSredinu(p, 720) },
@@ -531,14 +600,14 @@ for (const [ime, izgled] of izgledi) {
     sirina: 32,
     visina: 32,
     kadrova: 2,
-    crtaj: (p, kadar) => nacrtajPortret(p, izgled, kadar),
+    crtaj: (p, kadar) => (izgled.majmun ? zhangjiajie.nacrtajPortretMajmuna(p, kadar) : nacrtajPortret(p, izgled, kadar)),
   };
   if (ime !== 'mate') {
     SLIKE[`lik-${ime}`] = {
       sirina: 16,
       visina: 24,
       kadrova: 4,
-      crtaj: (p, kadar) => nacrtajOsobu(p, izgled, kadar),
+      crtaj: (p, kadar) => (izgled.majmun ? zhangjiajie.nacrtajMajmuna(p, kadar) : nacrtajOsobu(p, izgled, kadar)),
     };
   }
 }

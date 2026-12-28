@@ -15,6 +15,8 @@ const GDJE: [RegExp, od: number, doX: number][] = [
   [/na početku/, 0, 0.3],
   [/na sredini/, 0.35, 0.65],
   [/na kraju/, 0.7, 1],
+  // Zhangjiajie: Huang stoji ondje gdje staklo počinje, ni koraka dalje.
+  [/kod staklenog mosta/, 0.55, 0.65],
   // Kyoto: čajna kuća stoji iza vrta s pijeskom.
   [/iza vrta/, 0.5, 0.75],
 ];

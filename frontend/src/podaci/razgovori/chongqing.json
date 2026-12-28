@@ -1,0 +1,336 @@
+{
+  "uvod": [
+    {
+      "tko": "gao",
+      "tekst": "Chongqing! Zaspao sam samo u lijevim zavojima."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Izašao sam iz prizemlja, a piše jedanaesti kat!"
+    },
+    {
+      "tko": "gao",
+      "tekst": "Ovdje je prizemlje stvar dogovora. Zasad se nisu dogovorili."
+    },
+    {
+      "tko": "gao",
+      "tekst": "Javili su na radiju: zbog tajfuna brod iz Hong Konga kasni dva sata. Kreće 10. siječnja u 21 sat."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Još dva sata! Prvo jedan u Šangaju, a sad i dva. Ja samo osvajam! Čekaj, a gdje mi je kulen?"
+    },
+    {
+      "tko": "gao",
+      "tekst": "Otkotrljao se niz stube. Traži tetu Lan, ima lonac na kraju stuba. Stube imaju tri kraja. Sretno."
+    }
+  ],
+  "spavac": [
+    {
+      "tko": "mate",
+      "tekst": "Pusti čovjeka, neka spava. Vozi se već deseti krug, a kartu je platio jednom."
+    }
+  ],
+  "mama": {
+    "citav": [
+      {
+        "tko": "mate",
+        "tekst": "U Chongqingu, mama. Jesam, rezance. Kulen je čitav, samo visi iznad lonca."
+      },
+      {
+        "tko": null,
+        "tekst": "(U pozadini viče majmun. Jako uvjerljivo.)"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Jel to kod tebe ili kod mene? Ma kod tebe. Sigurno kod tebe."
+      },
+      {
+        "tko": "mate",
+        "tekst": "Ovdje nema majmuna, mama."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Onda ti se to čini od gladi! Uzmi još jednu zdjelu!"
+      }
+    ],
+    "nacet": [
+      {
+        "tko": "mate",
+        "tekst": "U Chongqingu, mama. Jesam, rezance. Kulen je malo kraći i visi iznad lonca."
+      },
+      {
+        "tko": null,
+        "tekst": "(U pozadini viče majmun. Jako uvjerljivo.)"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Jel to kod tebe ili kod mene? Ma kod tebe. Sigurno kod tebe."
+      },
+      {
+        "tko": "mate",
+        "tekst": "Ovdje nema majmuna, mama."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Onda ti se to čini od gladi! I skini tog kulena, dok ga još ima!"
+      }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Pojedi malu zdjelu rezanaca",
+      "prizor": "Zdjela je bila mala, a ljutina nije.\nMate je tri minute govorio samo samoglasnike.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Nosi teret za strica Boa",
+      "prizor": "Hladnjak je stigao na jedanaesti kat.\nIli u podrum. Vlasnik je zadovoljan.",
+      "poslije": [
+        {
+          "tko": "stricbo",
+          "tekst": "Ni jedno jaje nije puklo! Bilo ih je šest, sad ih je sedam. Ne pitaj. Evo ti osamdeset juana. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji iza stanice",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-chongqing",
+          "naslov": "Suvenir: vlakić u zgradi",
+          "tekst": "Izlazi iz četvrtog kata makete, točno na minutu. Na petom se katu tada upali svjetlo i ugasi televizor."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? Nakon lonca čeka te vlak, na četvrtom katu.",
+    "kreni": "Uzmi žlicu",
+    "scena": [
+      {
+        "tko": "tetalan",
+        "tekst": "Okruglice lovi, papričice puštaj. One su tu samo zbog mene."
+      },
+      {
+        "tko": "mate",
+        "tekst": "A ako ulovim papričicu?"
+      },
+      {
+        "tko": "tetalan",
+        "tekst": "Onda ćeš nakratko vidjeti svoje pretke. Pozdravi ih."
+      },
+      {
+        "tko": null,
+        "slika": "portret-jozo",
+        "naslov": "Sir Jozo",
+        "tekst": "(Sir Jozo spusti vizir. Pa ga malo odškrine, zbog mirisa.)"
+      }
+    ]
+  },
+  "likovi": {
+    "stricbo": {
+      "uputa": "Razgovaraj sa stricem Boom",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Što to sve nosite?"
+        },
+        {
+          "tko": "stricbo",
+          "tekst": "Hladnjak, kauč i mišljenje. Hladnjak je najlakši."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Na koji kat?"
+        },
+        {
+          "tko": "stricbo",
+          "tekst": "Na prvi. To je odavde tri kata dolje, pa sedam gore."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A zašto ne dizalom?"
+        },
+        {
+          "tko": "stricbo",
+          "tekst": "Dizalo ide samo do pola. Od pola ima svoje mišljenje, a moje je bolje."
+        },
+        {
+          "tko": "stricbo",
+          "tekst": "Tvoj sam kulen sreo na stubama. Nije stao. Ne bih ni ja, da se znam kotrljati."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "stricbo",
+          "tekst": "Stube ne broji. Ja sam jednom počeo, pa sam se do pola oženio."
+        }
+      ]
+    },
+    "xiaoyu": {
+      "uputa": "Razgovaraj s vodičkom Xiao Yu",
+      "prvi": [
+        {
+          "tko": "mate",
+          "tekst": "Kako da dođem do stanice?"
+        },
+        {
+          "tko": "xiaoyu",
+          "tekst": "Lijevo, pa dolje, pa si na krovu."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Ne trebam krov, trebam vlak!"
+        },
+        {
+          "tko": "xiaoyu",
+          "tekst": "Vlak i jest na krovu. Četvrti kat, treća vrata, i ne kucaj. On ne kuca."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A gdje je prizemlje?"
+        },
+        {
+          "tko": "xiaoyu",
+          "tekst": "Imamo ih jedanaest. Ovo je drugo po popularnosti."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Imate li možda kartu grada?"
+        },
+        {
+          "tko": "xiaoyu",
+          "tekst": "Imam. Ima osam katova."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "xiaoyu",
+          "tekst": "Ako se izgubiš, samo stani. Grad će već doći do tebe, obično odozgo."
+        }
+      ]
+    },
+    "tetalan": {
+      "uputa": "Razgovaraj s tetom Lan",
+      "prvi": [
+        {
+          "tko": "tetalan",
+          "tekst": "Ne diraj, to se suši! Novi sastojak, crven i dugačak. Došao je sam."
+        },
+        {
+          "tko": "mate",
+          "tekst": "To je moj kulen! Otkotrljao se!"
+        },
+        {
+          "tko": "tetalan",
+          "tekst": "Sastojak koji dođe sam? U kuhinji se to zove sudbina."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A koliko je ljut taj lonac?"
+        },
+        {
+          "tko": "tetalan",
+          "tekst": "Blag je. Blag znači da ćeš moći govoriti do srijede."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A što je onda ljuto?"
+        },
+        {
+          "tko": "tetalan",
+          "tekst": "Ne znam. Nitko se nije javio."
+        },
+        {
+          "tko": "tetalan",
+          "tekst": "Čaj? Pije se poslije. Prije nema smisla, a poslije nemaš izbora."
+        },
+        {
+          "tko": "tetalan",
+          "tekst": "Kulen dam onome tko me uvjeri: kriškom, poslom ili otkupninom. Tko viče, dobije zdjelu."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "tetalan",
+          "tekst": "Jesi odlučio? Voda vrije, a tvoj se sastojak počeo znojiti. To je dobar znak."
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Daj joj krišku da proba",
+          "prizor": "Teta Lan je zaplakala prvi put od 1996.\nKuhinja je iz poštovanja ugasila vatru.",
+          "poslije": [
+            {
+              "tko": "tetalan",
+              "tekst": "Ovo nije od paprike. Ovo je od srca. I malo od češnjaka."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Znači, vratit ćete ga?"
+            },
+            {
+              "tko": "tetalan",
+              "tekst": "Takvo se što ne kuha, takvo se što gleda. Samo mi prvo izvadi okruglice iz lonca. Javi mi kad si spreman."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Posluži šest stolova",
+          "prizor": "Pet stolova na pet katova i jedan na krovu.\nPladanj je stigao prije Mate.",
+          "poslije": [
+            {
+              "tko": "mate",
+              "tekst": "Stol četiri već dvadeset minuta samo pokazuje na vodu."
+            },
+            {
+              "tko": "tetalan",
+              "tekst": "Pusti ga. Taj uživa."
+            },
+            {
+              "tko": "tetalan",
+              "tekst": "Kulen je tvoj. Samo mi izvadi okruglice iz lonca. Javi mi kad si spreman."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Plati otkupninu",
+          "prizor": "Na računu piše: sastojak, jedan, nagovoren.\nI napojnica, za lonac.",
+          "poslije": [
+            {
+              "tko": "tetalan",
+              "tekst": "Pošten si. Drugi za svoje sastojke ne ponude ništa."
+            },
+            {
+              "tko": "mate",
+              "tekst": "On nije sastojak!"
+            },
+            {
+              "tko": "tetalan",
+              "tekst": "Svi tako kažu prvi dan. Izvadi mi još okruglice iz lonca. Javi mi kad si spreman."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "tetalan",
+              "tekst": "Razmisli. Samo ne iznad lonca, para ulazi u mišljenje."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "tetalan",
+          "tekst": "Okruglice plivaju, papričice vrebaju, a žlica je topla. Spreman?"
+        }
+      ],
+      "obavijest": "Kulen je slobodan, a okruglice čekaju.\nJavi se teti Lan kad si spreman za lonac."
+    }
+  }
+}

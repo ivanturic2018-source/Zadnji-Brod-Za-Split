@@ -37,7 +37,7 @@
           },
           {
             "tko": "mate",
-            "tekst": "Ovaj gospodin spava još od dvorane."
+            "tekst": "Pa to je onaj iz aviona!"
           },
           {
             "tko": "haruka",
@@ -45,7 +45,7 @@
           },
           {
             "tko": "mate",
-            "tekst": "Samo po disanju."
+            "tekst": "Spavali smo rame uz rame cijelu noć. Ne znam kako se zove."
           },
           {
             "tko": null,
@@ -285,6 +285,12 @@
           {
             "tko": "mate",
             "tekst": "Upisan, ovjeren i malo ljepljiv. Kao i ja."
+          },
+          {
+            "tko": null,
+            "slika": "papir-pecat",
+            "naslov": "Potvrda s vrha",
+            "tekst": "(Papir je još topao, a pečat malo ukoso. Sir Jozo ga je već ponjušio i odobrio.)"
           }
         ]
       },
@@ -686,19 +692,23 @@
           },
           {
             "tko": "hrkac",
-            "tekst": "...senf..."
+            "tekst": "Mladiću, pratite li vi mene?"
           },
           {
             "tko": "mate",
-            "tekst": "Gospodine, vašu smo postaju sigurno već prošli."
+            "tekst": "Ja vas?!"
           },
           {
-            "tko": null,
-            "tekst": "(Gospodin se okrene na drugi bok. Novine se okrenu s njim.)"
+            "tko": "hrkac",
+            "tekst": "Avion, metro, a sad i brod. Da ne spavam ovako čvrsto, zabrinuo bih se."
           },
           {
             "tko": "mate",
-            "tekst": "Dobro. Laku noć i vama."
+            "tekst": "A kako se vi uopće zovete?"
+          },
+          {
+            "tko": "hrkac",
+            "tekst": "Ja sam... hrrrr..."
           }
         ]
       },
@@ -1181,7 +1191,7 @@
           },
           {
             "tko": "mate",
-            "tekst": "Nitko ga ne poznaje. On samo spava ondje kamo ja tek idem."
+            "tekst": "Nitko ga ne poznaje. On samo uvijek stigne prvi."
           },
           {
             "tko": "su",
@@ -1221,20 +1231,20 @@
       {
         "redci": [
           {
+            "tko": "hrkac",
+            "tekst": "Mladiću, opet vi. Zar vi nikad ne spavate?"
+          },
+          {
             "tko": "mate",
-            "tekst": "Gospodine, recite mi barem kako se zovete!"
+            "tekst": "Recite mi barem kako se zovete!"
           },
           {
             "tko": "hrkac",
-            "tekst": "...senf..."
-          },
-          {
-            "tko": "mate",
-            "tekst": "Drago mi je. Ja sam Mate."
+            "tekst": "Piše na karti, iznad kreveta."
           },
           {
             "tko": null,
-            "tekst": "(Gospodin se ne probudi, ali mu novine pristojno zašušte.)"
+            "tekst": "(Na karti piše: donji krevet, gospodin H. Ostatak je prekriven jastukom.)"
           }
         ]
       }
@@ -1296,7 +1306,7 @@
           },
           {
             "tko": "mate",
-            "tekst": "Koliko ih ima do Guilina?"
+            "tekst": "Koliko ih ima do Chongqinga?"
           },
           {
             "tko": "gao",
@@ -1364,7 +1374,7 @@
         "poslije": [
           {
             "tko": null,
-            "tekst": "(Cijeli autobus je brojao do Guilina. Kod petstotog su dodali i drugi glas.)"
+            "tekst": "(Cijeli autobus je brojao do Chongqinga. Kod petstotog su dodali i drugi glas.)"
           }
         ]
       },
@@ -1395,7 +1405,241 @@
         ]
       }
     ],
-    "dolazak": "Autobus je stigao u Guilin.\nRavna cesta Mati se još dugo činila sumnjivom."
+    "dolazak": "Autobus je stao u prizemlju Chongqinga.\nMate je pogledao dolje. Bilo je još deset katova."
+  },
+  "chongqing": {
+    "vozilo": "vlak-zgrada",
+    "brzina": 170,
+    "krajolik": "grad-magla",
+    "vozi": "Wei, kroz četvrti kat",
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": "vlakwei",
+            "tekst": "Poštovani putnici, prolazimo kroz četvrti kat. Molimo, ne gledajte u tuđe lonce."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Mi idemo kroz zgradu?!"
+          },
+          {
+            "tko": "vlakwei",
+            "tekst": "Zgrada i ja imamo dogovor. Ja ne trubim, a oni ne suše rublje na pruzi."
+          }
+        ]
+      },
+      {
+        "dogadaj": "dnevna-soba",
+        "redci": [
+          {
+            "tko": "mate",
+            "tekst": "Ona obitelj upravo večera!"
+          },
+          {
+            "tko": "vlakwei",
+            "tekst": "Obitelj s desne strane. Kasnimo dvije minute, vidim po desertu."
+          },
+          {
+            "tko": "mate",
+            "tekst": "A ne smeta im buka?"
+          },
+          {
+            "tko": "vlakwei",
+            "tekst": "Smeta im kad nas nema. Baka onda ne zna koliko je sati."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": "stricbo",
+            "tekst": "Idem i ja. Nosim hladnjak do Zhangjiajiea."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Vlakom? Pa to nije nošenje!"
+          },
+          {
+            "tko": "stricbo",
+            "tekst": "Vlak nosi mene, a ja nosim hladnjak. Teži dio je i dalje moj."
+          },
+          {
+            "tko": "vlakwei",
+            "tekst": "U Zhangjiajieu pazite na džepove. Majmuni su ondje organizirani."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Kao banda?"
+          },
+          {
+            "tko": "vlakwei",
+            "tekst": "Gore. Kao ured."
+          }
+        ]
+      }
+    ],
+    "pitanje": "S četvrtog kata netko kroz prozor pruža juhu.",
+    "odgovori": [
+      {
+        "natpis": "Hvala! Vratit ću zdjelu.",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "tekst": "(Zdjelu je vratio na petom katu. Ondje su je već tražili.)"
+          }
+        ]
+      },
+      {
+        "natpis": "Dajem krišku za juhu.",
+        "ucinak": {
+          "kulen": -4,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "tekst": "(Unutra je otišla kriška, a van juha i kusur. Na šestom su katu već čekali s tanjurom.)"
+          }
+        ]
+      },
+      {
+        "natpis": "Držat ću je, tko god jeo.",
+        "ucinak": {
+          "energija": -5,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": "vlakwei",
+            "tekst": "Tri zgrade i nijedna kap! To se ovdje plaća. I upisuje u vozni red."
+          }
+        ]
+      }
+    ],
+    "dolazak": "Vlak je izašao iz zadnje zgrade u maglu.\nKad se razišla, nije bilo više nijednog kata."
+  },
+  "zhangjiajie": {
+    "vozilo": "stakleno-dizalo",
+    "brzina": 0,
+    "krajolik": "stupovi",
+    "vozi": "stakleno dizalo, pa Min bez kočnica",
+    "dijelovi": [
+      {
+        "redci": [
+          {
+            "tko": "huang",
+            "tekst": "Idem s vama do dna. Netko mora potvrditi da ste stigli."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Zašto držite oči zatvorene?"
+          },
+          {
+            "tko": "huang",
+            "tekst": "Dizalo je od stakla. Ja nisam."
+          }
+        ]
+      },
+      {
+        "redci": [
+          {
+            "tko": null,
+            "tekst": "(Gospođa Qin prođe kraj dizala. Izvana. Natraške.)"
+          },
+          {
+            "tko": "mate",
+            "tekst": "Kako ona...?!"
+          },
+          {
+            "tko": "huang",
+            "tekst": "Ne govorite mi. Samo mi recite je li mahnula."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Jest."
+          },
+          {
+            "tko": "huang",
+            "tekst": "Onda je sve u redu."
+          }
+        ]
+      },
+      {
+        "presjedanje": {
+          "vozilo": "minibus",
+          "krajolik": "sume",
+          "brzina": 170,
+          "minute": 20,
+          "opis": "Na dnu čeka minibus za Guilin.\nBio je pun, pa su svi ušli."
+        },
+        "redci": [
+          {
+            "tko": "min",
+            "tekst": "Dobar dan, ja sam Min. Minibus vozi sam, a ja pjevam da ne zaspi."
+          },
+          {
+            "tko": "mate",
+            "tekst": "A kočnice?"
+          },
+          {
+            "tko": "min",
+            "tekst": "Izvrsne su. Čuvam ih za posebne prigode."
+          },
+          {
+            "tko": null,
+            "slika": "portret-jozo",
+            "naslov": "Sir Jozo",
+            "tekst": "(Sir Jozo sjedne na krov i zaveže remen. Pa ga zaveže još jednom.)"
+          }
+        ]
+      }
+    ],
+    "pitanje": "U minibusu sjedi majmun. Ima i kartu.",
+    "odgovori": [
+      {
+        "natpis": "Neka sjedi, ima kartu.",
+        "ucinak": {
+          "energija": 5
+        },
+        "poslije": [
+          {
+            "tko": null,
+            "tekst": "(Majmun je cijelim putem gledao kroz prozor. Na kraju je ostavio napojnicu.)"
+          }
+        ]
+      },
+      {
+        "natpis": "Dat ću mu krišku, da šuti.",
+        "ucinak": {
+          "kulen": -4,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": "min",
+            "tekst": "Ušutio je! Sad i ostali viču, da dobiju istu. I plaćaju."
+          }
+        ]
+      },
+      {
+        "natpis": "Ustupit ću mu mjesto.",
+        "ucinak": {
+          "energija": -5,
+          "novac": 5
+        },
+        "poslije": [
+          {
+            "tko": "banana",
+            "tekst": "(Šef Banana ti izda potvrdu o stajanju. S njom se podiže i dnevnica.)"
+          }
+        ]
+      }
+    ],
+    "dolazak": "Minibus je stigao u Guilin bez ijednog kočenja.\nMajmun je izašao prvi i ovjerio putnike."
   },
   "guilin": {
     "vozilo": "vlak-jug",
@@ -1452,11 +1696,11 @@
           },
           {
             "tko": "mate",
-            "tekst": "Kapetan bi čekao i bez tajfuna. Njemu je ovo polazna stanica."
+            "tekst": "Znači, i kapetan se boji vjetra?"
           },
           {
             "tko": "an",
-            "tekst": "Znam. Zvao je da pita imamo li rezervni volan."
+            "tekst": "Ne znamo. Zvali smo ga dvaput. Oba puta je samo zatrubio."
           },
           {
             "tko": null,

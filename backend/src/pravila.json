@@ -27,15 +27,15 @@
     },
     "suveniri": {
       "od": 0,
-      "do": 13
+      "do": 15
     },
     "mamaPozivi": {
       "od": 0,
-      "do": 12
+      "do": 14
     },
     "odlicneMiniIgre": {
       "od": 0,
-      "do": 13
+      "do": 15
     }
   },
   "slanje": {
@@ -56,6 +56,8 @@
     "zid",
     "xian",
     "chengdu",
+    "chongqing",
+    "zhangjiajie",
     "guilin",
     "hong-kong"
   ],

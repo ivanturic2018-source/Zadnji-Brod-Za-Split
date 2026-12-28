@@ -150,6 +150,10 @@
           "tekst": "Vaš kulen vozi zadnji, jer je upisan pod slovom V. Kao vozilo. Vi ste upisani kao dodatna oprema."
         },
         {
+          "tko": "sato",
+          "tekst": "Treći glas nije stigao ni na finale. Tko šuti, slaže se."
+        },
+        {
           "tko": "mate",
           "tekst": "Dodatna oprema?!"
         },

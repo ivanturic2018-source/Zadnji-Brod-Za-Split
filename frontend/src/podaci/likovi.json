@@ -90,7 +90,7 @@
     }
   },
   "hrkac": {
-    "ime": "Gospodin koji spava",
+    "ime": "Gospodin koji hrče",
     "izgled": {
       "koza": "#eeb489",
       "kosa": "#8d83a3",
@@ -104,8 +104,8 @@
       "novine": true
     }
   },
-  "sudac": {
-    "ime": "Sudac H",
+  "gospodin-h": {
+    "ime": "Gospodin H",
     "izgled": {
       "koza": "#eeb489",
       "kosa": "#8d83a3",
@@ -751,6 +751,115 @@
       "gore": "#4a6a4a",
       "dolje": "#33404a",
       "pozadina": "#d9c3e8"
+    }
+  },
+  "tetalan": {
+    "ime": "Teta Lan",
+    "izgled": {
+      "koza": "#f0c69c",
+      "kosa": "#4a2a36",
+      "frizura": "pundja",
+      "gore": "#c4352a",
+      "dolje": "#5a2430",
+      "pregaca": "#ffe2a8",
+      "star": true,
+      "pozadina": "#f2b49a"
+    }
+  },
+  "stricbo": {
+    "ime": "Stric Bo",
+    "izgled": {
+      "koza": "#cf9668",
+      "kosa": "#8d8494",
+      "frizura": "kratka",
+      "gore": "#6f9ac4",
+      "dolje": "#3f4a5c",
+      "kratke": true,
+      "pokrivalo": "marama",
+      "bojaPokrivala": "#e8dcb8",
+      "brkovi": true,
+      "star": true,
+      "pozadina": "#c9c4cc"
+    }
+  },
+  "xiaoyu": {
+    "ime": "Xiao Yu",
+    "izgled": {
+      "koza": "#f3cda6",
+      "kosa": "#2a2036",
+      "frizura": "duga",
+      "gore": "#ffc45a",
+      "dolje": "#3f6a7a",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#c4352a",
+      "pozadina": "#b8d4dc"
+    }
+  },
+  "vlakwei": {
+    "ime": "Strojovođa Wei",
+    "izgled": {
+      "koza": "#e9b98c",
+      "kosa": "#3a3040",
+      "frizura": "kratka",
+      "gore": "#2f4a7a",
+      "dolje": "#27324a",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#c4352a",
+      "naocale": true,
+      "pozadina": "#e4d0c4"
+    }
+  },
+  "huang": {
+    "ime": "Čuvar Huang",
+    "izgled": {
+      "koza": "#e6b083",
+      "kosa": "#4a4050",
+      "frizura": "kratka",
+      "gore": "#4f7a4a",
+      "dolje": "#5a4a3a",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#3f5f3c",
+      "brkovi": true,
+      "pozadina": "#cfe0e4"
+    }
+  },
+  "banana": {
+    "ime": "Šef Banana",
+    "izgled": {
+      "koza": "#f0c69c",
+      "kosa": "#a5703f",
+      "frizura": "celav",
+      "gore": "#a5703f",
+      "dolje": "#7a4f2c",
+      "majmun": true,
+      "pozadina": "#a9cfae"
+    }
+  },
+  "qin": {
+    "ime": "Gospođa Qin",
+    "izgled": {
+      "koza": "#eebf94",
+      "kosa": "#e0dce4",
+      "frizura": "pundja",
+      "gore": "#e0567a",
+      "dolje": "#3f4f7a",
+      "star": true,
+      "naocale": true,
+      "pozadina": "#d8e4b8"
+    }
+  },
+  "min": {
+    "ime": "Vozač Min",
+    "izgled": {
+      "koza": "#e0a878",
+      "kosa": "#2a2036",
+      "frizura": "kratka",
+      "gore": "#e8963c",
+      "dolje": "#3a4a3a",
+      "pokrivalo": "beretka",
+      "bojaPokrivala": "#3f744c",
+      "brkovi": true,
+      "pozadina": "#c4dcb4"
     }
   }
 }

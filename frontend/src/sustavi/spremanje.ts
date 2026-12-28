@@ -1,6 +1,7 @@
 import pravila from '../podaci/pravila.json';
 import { MJESTA, type ImeMjesta } from './mjesta';
 import { obrisi, procitaj, zapisi } from './pohrana';
+import { PORUKA_O_ROKU, vazeciRok, KONACNI_ROK } from './vrijeme';
 import type { Stanje } from './pravila';
 
 /** Mijenja se kad spremljene igre prestanu biti čitljive novoj verziji. */
@@ -49,6 +50,12 @@ function jeStanje(x: unknown): boolean {
   );
 }
 
+/** Tko je stare igre spremio tek u Guilinu, preskočio je mjesto na kojem se sada čuje za tajfun. */
+function dopuniRok(mjesto: ImeMjesta, stanje: Stanje): Stanje {
+  if (MJESTA.indexOf(mjesto) <= MJESTA.indexOf(PORUKA_O_ROKU[0]) || vazeciRok(stanje) === KONACNI_ROK) return stanje;
+  return { ...stanje, obavljeno: [...stanje.obavljeno, PORUKA_O_ROKU.join('/')] };
+}
+
 /** Provjerava zapis iz pohrane, da oštećena igra nikad ne dođe do scena. */
 export function provjeriZapis(zapis: unknown): Zapis {
   if (zapis === undefined) return { vrsta: 'nema' };
@@ -63,7 +70,7 @@ export function provjeriZapis(zapis: unknown): Zapis {
     return { vrsta: 'ostecena' };
   }
   const { mjesto, gotovaMiniIgra, x, stanje } = zapis;
-  return { vrsta: 'igra', mjesto, gotovaMiniIgra, ...(x !== undefined && { x }), stanje: stanje as Stanje };
+  return { vrsta: 'igra', mjesto, gotovaMiniIgra, ...(x !== undefined && { x }), stanje: dopuniRok(mjesto, stanje as Stanje) };
 }
 
 export function ucitajIgru(): Zapis {

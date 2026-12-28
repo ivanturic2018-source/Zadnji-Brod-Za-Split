@@ -1,32 +1,28 @@
 {
   "uvod": [
     {
-      "tko": "gao",
-      "tekst": "Guilin! Zaspao sam samo u lijevim zavojima."
+      "tko": "min",
+      "tekst": "Guilin! Devet sjedala, četrnaest putnika i jedan majmun. Svi su stigli, neki i dvaput."
     },
     {
       "tko": "mate",
-      "tekst": "Vi ste spavali?!"
+      "tekst": "Meni je netko cijelim putem sjedio na glavi."
     },
     {
-      "tko": "gao",
-      "tekst": "Zato su desni ispali onako lijepo."
-    },
-    {
-      "tko": "gao",
-      "tekst": "Javili su na radiju: zbog tajfuna brod iz Hong Konga kasni dva sata. Kreće 10. siječnja u 21 sat."
+      "tko": "min",
+      "tekst": "To je gornji razred. Obično se doplaćuje."
     },
     {
       "tko": "mate",
-      "tekst": "Još dva sata! Prvo jedan u Šangaju, a sad i dva. Ja samo osvajam!"
+      "tekst": "A kako ću do kolodvora?"
     },
     {
-      "tko": "gao",
-      "tekst": "Do kolodvora se ide rijekom. Traži ribara Chena i njegovu splav, na kraju obale."
+      "tko": "min",
+      "tekst": "Rijekom. Tražite ribara Chena i njegovu splav, na kraju obale."
     },
     {
-      "tko": "gao",
-      "tekst": "Splav nema kormilo. Ali nema ni zavoja koji sam ja prespavao."
+      "tko": "min",
+      "tekst": "Splav nema kormilo. Ali ni moj minibus nema kočnice, pa vidite kako smo lijepo stali."
     }
   ],
   "spavac": [

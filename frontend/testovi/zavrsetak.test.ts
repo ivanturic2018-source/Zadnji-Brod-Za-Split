@@ -15,7 +15,7 @@ import { KONACNI_ROK } from '../src/sustavi/vrijeme';
 vi.mock('phaser', () => ({ default: {} }));
 
 const sPozivom = MJESTA.filter((m) => !pravila.bezMaminaPoziva.includes(m));
-const ishod = (minute: number, kulen: number, suvenira = 0, poziva = 12) => ({
+const ishod = (minute: number, kulen: number, suvenira = 0, poziva = 14) => ({
   minute,
   kulen,
   suveniri: MJESTA.slice(0, suvenira),
@@ -26,21 +26,21 @@ const KASNI = KONACNI_ROK + 1;
 
 describe('odabir završetka', () => {
   it.each([
-    ['legenda', STIGAO, 80, 13, 12],
-    ['legenda', 0, 100, 13, 12],
+    ['legenda', STIGAO, 80, 15, 14],
+    ['legenda', 0, 100, 15, 14],
     // Za Legendu mora biti ispunjeno baš sve
-    ['brzina', STIGAO, 79, 13, 12],
-    ['brzina', STIGAO, 100, 12, 12],
-    ['brzina', STIGAO, 100, 13, 11],
+    ['brzina', STIGAO, 79, 15, 14],
+    ['brzina', STIGAO, 100, 14, 14],
+    ['brzina', STIGAO, 100, 15, 13],
     ['brzina', STIGAO, 60, 0, 0],
-    ['sin', STIGAO, 59, 13, 12],
+    ['sin', STIGAO, 59, 15, 14],
     ['sin', STIGAO, 20, 0, 0],
-    ['medalja', STIGAO, 19, 13, 12],
+    ['medalja', STIGAO, 19, 15, 14],
     ['medalja', STIGAO, 0, 0, 0],
     // Minutu nakon roka više nije važno koliko je sve ostalo dobro
-    ['mol', KASNI, 100, 13, 12],
+    ['mol', KASNI, 100, 15, 14],
     ['mol', KASNI, 20, 0, 0],
-    ['kuhar', KASNI, 19, 13, 12],
+    ['kuhar', KASNI, 19, 15, 14],
     ['kuhar', 9000, 0, 0, 0],
   ])('%s: %i minuta, %i %% kulena, %i suvenira, %i javljanja', (id, minute, kulen, suvenira, poziva) => {
     expect(odaberiZavrsetak(ishod(minute, kulen, suvenira, poziva)).id).toBe(id);
@@ -66,33 +66,54 @@ describe('odabir završetka', () => {
 });
 
 const samoPrizori = (koraci: Korak[]): Prizor[] => koraci.filter((k): k is Prizor => 'dijelovi' in k);
-const povrati = (stigao: boolean) => obrat(stigao).flatMap((k) => ('povrat' in k ? [k.povrat] : []));
-const prizoriZa = ({ uvjet, prizori }: (typeof zavrseci)[number]): Prizor[] => [...samoPrizori(obrat(uvjet.naVrijeme)), ...prizori];
+const povrati = (stigao: boolean) => obrat(stigao, 90).flatMap((k) => ('povrat' in k ? [k.povrat] : []));
+const prizoriZa = ({ uvjet, prizori }: (typeof zavrseci)[number]): Prizor[] => [...samoPrizori(obrat(uvjet.naVrijeme, uvjet.kulen)), ...prizori];
 const redci = (prizori: Prizor[]): Redak[] => prizori.flatMap((p) => p.dijelovi.flatMap((d) => d.redci));
+const sviObrati = [true, false].flatMap((stigao) => [90, 0].map((kulen) => obrat(stigao, kulen)));
 
 describe('veliki obrat', () => {
-  it.each([true, false])('stigao na vrijeme: %s, sve ide redom', (stigao) => {
-    const tekst = redci(samoPrizori(obrat(stigao))).map(({ tekst }) => tekst).join('\n');
-    const redom = ['Čak i ovdje.', 'se prvi put probudi', 'Ja sam sudac H. Trinaest vas mjesta čekam.', 'Prvo mjesto: hrenovka. Drugo: kulen.', 'Drugi?', 'Za dužinu senfa.', 'kulen nije vozilo?', 'mogao sam avionom?', 'U deset i četrdeset.', 'Zašto me niste probudili?', 'Jesi jeo?', 'Da sam letio', 'Jel moj prvak na broju?', '...Na broju je.', 'Drugi.', 'TKO JE TO REKAO?', 'pojede omotnicu'];
+  it.each([[true, 90], [true, 5], [false, 90], [false, 5]] as const)('stigao na vrijeme: %s, kulena %i %%: sve ide redom', (stigao, kulen) => {
+    const tekst = redci(samoPrizori(obrat(stigao, kulen))).map(({ tekst }) => tekst).join('\n');
+    const redom = ['Sljedeća stanica: more. Iza nje opet more.', 'Ja taj glas znam.', 'Maše, naravno.', 'Di si, mali!', 'Vozio si avion.', 'Pa ostalo je samo more.', 'Ukrcala sam se još u Splitu.', 'krenuli prije mene?!', 'Netko je morao ponijeti ručak.', 'Gospodin H se probudi', 'Što nisi išao avionom?', 'Komisija. Obojica.', 'Komisija ima troje.', 'Fali ti još jedan glas. Moj.', 'prespavaš finale', 'Petnaest mjesta', 'pomogao da zakasnim', 'samo kao hrana', 'mogao sam avionom?', 'U deset i četrdeset.', 'Sjedaj!', 'Da sam letio', 'Jel moj prvak na broju?', 'Hrana.', 'TKO JE TO REKAO?', 'podigne pečat prema Sir Jozi', 'podigne putovnicu'];
     let od = 0;
     for (const dio of redom) {
       const gdje = tekst.indexOf(dio, od);
       expect(gdje, dio).toBeGreaterThanOrEqual(od);
       od = gdje + dio.length;
     }
-    expect(povrati(stigao).map((p) => p.map(({ mjesto }) => mjesto))).toEqual([['nara', 'chengdu', 'zid', 'hong-kong'], ['tokio']]);
-    for (const { opis } of povrati(stigao).flat()) expect(sirinaTeksta(opis), opis).toBeLessThanOrEqual(304);
+    expect(tekst.includes('već sami zaključili')).toBe(kulen < 20);
+    expect(obrat(stigao, kulen).find((k) => 'izbliza' in k)).toEqual({ izbliza: kulen < 20 ? 'ruksak' : 'kulen' });
+    expect(povrati(stigao).map((p) => p.map(({ mjesto, slika }) => mjesto ?? slika))).toEqual([['uvod-polazak-svijetlo'], ['prazan-stolac'], ['nara', 'chengdu', 'zid', 'hong-kong', 'tokio']]);
+    for (const { opis = '' } of povrati(stigao).flat()) expect(sirinaTeksta(opis), opis).toBeLessThanOrEqual(304);
   });
 
-  it('glazba stane na "Drugi?" i vrati se tek kad nazove teta Kata', () => {
-    const [prvi, ...ostali] = samoPrizori(obrat(true));
-    expect(prvi!.dijelovi.find(({ redci: r }) => r[0]?.tekst === 'Drugi?')!.glazba).toBe(null);
-    for (const { pozornica } of ostali) expect(pozornica.glazba).toBe(null);
-    expect(ostali.at(-1)!.dijelovi.find(({ glazba }) => glazba)!.redci[0]!.tekst).toContain('Teta Kata');
+  it('dok se kapetan ne okrene, ne piše tko je', () => {
+    for (const koraci of sviObrati) {
+      const sve = redci(samoPrizori(koraci));
+      const okrene = sve.findIndex(({ tekst }) => tekst.includes('Kapetan se okrene'));
+      for (const { tko, tekst } of sve.slice(0, okrene + 1)) {
+        expect(tko).not.toBe('stipe');
+        expect(tekst).not.toMatch(/stip/i);
+      }
+    }
   });
 
-  it('u Legendi sudac kaže zadnju riječ', () => {
-    const zadnji = redci(zavrseci.find(({ id }) => id === 'legenda')!.prizori).findLast(({ tko }) => tko === 'sudac')!;
+  it('glazba stane na "Komisija ima troje." i vrati se tek kad nazove teta Kata', () => {
+    for (const koraci of sviObrati) {
+      const prizori = samoPrizori(koraci);
+      const troje = prizori.findIndex((p) => p.dijelovi.some(({ redci: r, glazba }) => r[0]?.tekst === 'Komisija ima troje.' && glazba === null));
+      expect(troje).toBeGreaterThan(0);
+      for (const { pozornica } of prizori.slice(troje + 1)) expect(pozornica.glazba).toBe(null);
+      expect(prizori.at(-1)!.dijelovi.find(({ glazba }) => glazba)!.redci[0]!.tekst).toContain('Teta Kata');
+    }
+  });
+
+  it('kulen je pobijedio: nigdje ne piše drukčije', () => {
+    expect(JSON.stringify(zavrseciJson)).not.toMatch(/hrenovk|senf|drugo mjesto|prvo mjesto|sudac/i);
+  });
+
+  it('u Legendi gospodin H kaže zadnju riječ', () => {
+    const zadnji = redci(zavrseci.find(({ id }) => id === 'legenda')!.prizori).findLast(({ tko }) => tko === 'gospodin-h')!;
     expect(zadnji.tekst).toBe('Da ste me probudili u Tokiju, ne biste se mami javili ni jednom s puta.');
   });
 });
@@ -109,7 +130,7 @@ describe('priče na kraju', () => {
       const predmeti = [...p.predmeti, ...(p.ispred ?? [])].map(({ slika }) => slika);
       expect(new Set(predmeti.filter((s) => s !== 'palma')).size).toBe(predmeti.filter((s) => s !== 'palma').length);
       const glumci = new Set<string>(p.glumci.map(({ lik }) => lik));
-      if (p.gospodin) glumci.add('sudac').add('hrkac');
+      if (p.gospodin) glumci.add('gospodin-h').add('hrkac');
       const skriveni = new Set([...p.predmeti, ...(p.ispred ?? [])].filter(({ skriveno }) => skriveno).map(({ slika }) => slika));
       for (const d of dijelovi) {
         if (d.ulazi) glumci.add(d.ulazi.lik);
@@ -128,7 +149,7 @@ describe('priče na kraju', () => {
   });
 
   it('govore samo likovi koji postoje, a rečenica stane u okvir', () => {
-    const sve = redci([...samoPrizori(obrat(true)), ...samoPrizori(obrat(false)), ...zavrseci.flatMap(({ prizori }) => prizori)]);
+    const sve = redci([...sviObrati.flatMap(samoPrizori), ...zavrseci.flatMap(({ prizori }) => prizori)]);
     for (const { tko, tekst } of sve) {
       if (tko) expect(Object.keys(likovi)).toContain(tko);
       expect(sirinaTeksta(tekst), tekst).toBeLessThan(3 * 246 - 60);
@@ -136,8 +157,8 @@ describe('priče na kraju', () => {
   });
 
   it('nigdje se ne najavljuje nastavak', () => {
-    const sve = JSON.stringify([zavrseci, obrat(true), obrat(false)]);
-    for (const rijec of ['pozivnic', 'nastavak', 'idući put', 'sljedeć', 'prvenstvo u']) expect(sve.toLowerCase().replace('sljedeća stanica: more', '')).not.toContain(rijec);
+    const sve = JSON.stringify([zavrseci, sviObrati]);
+    for (const rijec of ['pozivnic', 'nastavak', 'idući put', 'sljedeć', 'prvenstvo u']) expect(sve.toLowerCase().replaceAll('sljedeća stanica: more', '')).not.toContain(rijec);
   });
 
   it('svaki završetak ima svoju sliku i otključa točno jedan komad odjeće', () => {
@@ -148,17 +169,22 @@ describe('priče na kraju', () => {
   });
 
   it('mama se žali tek od trećeg propuštenog poziva', () => {
-    expect(MAMINIH_POZIVA).toBe(12);
-    expect(mamaPamti({ mamaPozivi: sPozivom.slice(0, 10) })).toEqual([]);
-    expect(mamaPamti({ mamaPozivi: sPozivom.slice(0, 9) })[0]!.tekst).toContain('Zvala sam te 12 puta, a 3 puta');
+    const proslo = (mjesta: readonly string[]) => Object.fromEntries(mjesta.map((m) => [m, 'A' as const]));
+    expect(MAMINIH_POZIVA).toBe(14);
+    expect(mamaPamti({ mamaPozivi: sPozivom.slice(0, 12), odluke: proslo(MJESTA) })).toEqual([]);
+    expect(mamaPamti({ mamaPozivi: sPozivom.slice(0, 11), odluke: proslo(MJESTA) })[0]!.tekst).toContain('Zvala sam te 14 puta, a 3 puta');
+    // Stara spremljena igra: kroz nova dva mjesta Mate nije prošao, pa mu ih mama ne broji.
+    const stara = MJESTA.filter((m) => m !== 'chongqing' && m !== 'zhangjiajie');
+    const javio = stara.filter((m) => m !== 'hong-kong').slice(0, 10);
+    expect(mamaPamti({ mamaPozivi: javio, odluke: proslo(stara) })).toEqual([]);
     expect([100, 60, 59, 20, 19, 1, 0].map(kulenKadar)).toEqual([0, 0, 1, 1, 2, 2, 3]);
   });
 });
 
 describe('špica', () => {
-  it('sudac i pobjednik su na popisu', () => {
-    const popis = JSON.stringify(zavrseciJson.spica.popis);
-    for (const dio of ['gospodin H, spavao 13 puta', 'hrenovka', 'nije bila dostupna za komentar']) expect(popis).toContain(dio);
+  it('treći glas je na popisu', () => {
+    const treci = zavrseciJson.spica.popis.find(({ naslov }) => naslov === 'Treći glas')!;
+    expect(treci.redci.join(' ')).toBe('gospodin H, stigao s petnaest mjesta zakašnjenja');
   });
 
   it('popis stane desno od pramca, a kartica "Kraj" na ploču', () => {
@@ -170,7 +196,7 @@ describe('špica', () => {
 describe('trk do broda', () => {
   it('navija po netko iz svakog mjesta, i to jednim retkom', () => {
     const navijaju = new Set(trk.susreti.flatMap((s) => s.likovi));
-    expect(suputnici().length).toBe(38);
+    expect(suputnici().length).toBe(44);
     // Svi osim onih koji nisu ljudi ili ih je previše za jedan dok.
     expect(suputnici().filter((lik) => !navijaju.has(lik))).toEqual([]);
     let prije = 0;

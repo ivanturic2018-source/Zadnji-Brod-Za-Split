@@ -1,0 +1,320 @@
+{
+  "uvod": [
+    {
+      "tko": "vlakwei",
+      "tekst": "Zhangjiajie! Dalje su samo kameni stupovi, a kroz njih još ne vozimo. Radi se na tome."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Tko ih je ovako ostavio?"
+    },
+    {
+      "tko": "vlakwei",
+      "tekst": "Stoje ovdje tristo milijuna godina. Nitko se nije javio."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Jozo, a gdje ti je putovnica?!"
+    },
+    {
+      "tko": "vlakwei",
+      "tekst": "Eno je, u tuđim rukama. Dlakavim. Šef Banana je zaprima čim vlak stane."
+    },
+    {
+      "tko": "vlakwei",
+      "tekst": "Traži čuvara Huanga kod staklenog mosta. Ako ga ne vidiš, gledaj dolje. Ne, nemoj gledati dolje."
+    }
+  ],
+  "spavac": [
+    {
+      "tko": "mate",
+      "tekst": "Pusti čovjeka, neka spava. Samo neka se ne okrene na lijevi bok."
+    }
+  ],
+  "mama": {
+    "citav": [
+      {
+        "tko": "mate",
+        "tekst": "U planini, mama. Jesam, krumpir. Kulen je čitav, ali stojim na staklu."
+      },
+      {
+        "tko": null,
+        "zvuk": "pljusak",
+        "tekst": "(U pozadini se čuje veslo. Pa još jedno.)"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Stojiš na staklu? A jesi li obuo čiste čarape? Vidi se sve."
+      },
+      {
+        "tko": "mate",
+        "tekst": "Ispod mene je tristo metara zraka, mama."
+      },
+      {
+        "tko": "mama",
+        "tekst": "Onda barem duboko diši. I pojedi krumpir dok je topao!"
+      }
+    ],
+    "nacet": [
+      {
+        "tko": "mate",
+        "tekst": "U planini, mama. Jesam, krumpir. Kulen je lakši, a to je na staklu dobro."
+      },
+      {
+        "tko": null,
+        "zvuk": "pljusak",
+        "tekst": "(U pozadini se čuje veslo. Pa još jedno.)"
+      },
+      {
+        "tko": "mama",
+        "tekst": "Stojiš na staklu? A jesi li obuo čiste čarape? Vidi se sve."
+      },
+      {
+        "tko": "mate",
+        "tekst": "Ispod mene je tristo metara zraka, mama."
+      },
+      {
+        "tko": "mama",
+        "tekst": "I s toliko mjesta ti si izgubio pola kulena?!"
+      }
+    ]
+  },
+  "tocke": {
+    "hrana": {
+      "uputa": "Kupi pečeni slatki krumpir",
+      "prizor": "Krumpir je bio sladak i prevruć za ruke.\nJedan se majmun ponudio da ga pridrži.",
+      "poslije": []
+    },
+    "posao": {
+      "uputa": "Operi most za čuvara Huanga",
+      "prizor": "Staklo je toliko čisto da se ne vidi.\nTroje se turista vratilo kući.",
+      "poslije": [
+        {
+          "tko": "huang",
+          "tekst": "Kažu da je prekrasno. Ja ne gledam. Evo ti osamdeset juana. Po maminom tečaju to je deset."
+        }
+      ]
+    },
+    "suvenir": {
+      "uputa": "Nešto se sjaji kraj dizala",
+      "poslije": [
+        {
+          "tko": null,
+          "slika": "suvenir-zhangjiajie",
+          "naslov": "Suvenir: majmun s pečatom",
+          "tekst": "Drven je i drži pečat. Kad ga okreneš naopako, piše: zaprimljeno. Rok za žalbu istekao je jučer."
+        }
+      ]
+    }
+  },
+  "polazak": {
+    "zaglavlje": "Krećeš? S druge strane mosta je stakleno dizalo.",
+    "kreni": "Zakorači na staklo",
+    "scena": [
+      {
+        "tko": "huang",
+        "tekst": "Idi ravno, diši i slušaj vjetar. I ne vjeruj nikome tko ti je na ruksaku."
+      },
+      {
+        "tko": "mate",
+        "tekst": "Vi ste ovo prešli već tisuću puta?"
+      },
+      {
+        "tko": "huang",
+        "tekst": "Ja? Nijednom. Ja ovdje samo radim."
+      },
+      {
+        "tko": null,
+        "slika": "portret-jozo",
+        "naslov": "Sir Jozo",
+        "tekst": "(Sir Jozo zakorači prvi. On jedini od njih ima plan za slučaj pada.)"
+      }
+    ]
+  },
+  "likovi": {
+    "qin": {
+      "uputa": "Razgovaraj s gospođom Qin",
+      "prvi": [
+        {
+          "tko": "qin",
+          "tekst": "Jesi li ti onaj kojeg sam već prestigla?"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Tek sam stigao!"
+        },
+        {
+          "tko": "qin",
+          "tekst": "Onda ću te prestići kad se budem vraćala. Uštedjet ćemo vrijeme."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Koliko imate godina, ako smijem pitati?"
+        },
+        {
+          "tko": "qin",
+          "tekst": "Osamdeset dvije. Koljena imaju po četrdeset, uzela sam ih rabljena."
+        },
+        {
+          "tko": "mate",
+          "tekst": "I svaki se dan penjete na vrh?"
+        },
+        {
+          "tko": "qin",
+          "tekst": "Samo gore. Dolje idem natraške, da ne propustim pogled."
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "qin",
+          "tekst": "Još si tu? Ja sam u međuvremenu bila gore, dolje i na ručku."
+        }
+      ]
+    },
+    "banana": {
+      "uputa": "Obrati se šefu Banani",
+      "prvi": [
+        {
+          "tko": "banana",
+          "tekst": "(Šef Banana lista Jozinu putovnicu. Kod trećeg pečata se nasmije.)"
+        },
+        {
+          "tko": "mate",
+          "tekst": "To je njegovo! Vratite mu!"
+        },
+        {
+          "tko": "banana",
+          "tekst": "(Podigne jedan prst. Pa pokaže šalter: red je ondje.)"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Pa u redu nema nikoga!"
+        },
+        {
+          "tko": "banana",
+          "tekst": "(Pokaže sat. Pauza. Traje dok on pokazuje sat.)"
+        },
+        {
+          "tko": null,
+          "slika": "portret-jozo",
+          "naslov": "Sir Jozo",
+          "tekst": "(Sir Jozo i šef Banana gledaju se u oči. Ovo je susret dviju administracija.)"
+        }
+      ],
+      "poslije": [
+        {
+          "tko": "banana",
+          "tekst": "(Šef Banana ti izda potvrdu da si pitao. Otisak šape još je vlažan.)"
+        }
+      ]
+    },
+    "huang": {
+      "uputa": "Razgovaraj s čuvarom Huangom",
+      "prvi": [
+        {
+          "tko": "huang",
+          "tekst": "Dobar dan. Ne gledam vas, gledam u stijenu. Stijena je čvrsta."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Vi se bojite visine? Pa radite na planini!"
+        },
+        {
+          "tko": "huang",
+          "tekst": "Dvadeset tri godine. Rekli su da se čovjek navikne. Javit ću im kad se dogodi."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Majmun je Jozi uzeo putovnicu!"
+        },
+        {
+          "tko": "huang",
+          "tekst": "Šef Banana. On ne krade. On zaprima."
+        },
+        {
+          "tko": "mate",
+          "tekst": "I kako da je vratimo?"
+        },
+        {
+          "tko": "huang",
+          "tekst": "Uz administrativnu pristojbu. Prima hranu, rad i novac. Žalbe prima srijedom, i pojede ih."
+        },
+        {
+          "tko": "huang",
+          "tekst": "Čaj? U termosici je. Zavezana je za ogradu. Kao i ja."
+        }
+      ],
+      "podsjetnik": [
+        {
+          "tko": "huang",
+          "tekst": "Jeste li odlučili? Šef Banana upravo uspoređuje svoju sliku s Jozinom."
+        }
+      ],
+      "izbor": {
+        "zaglavlje": "U svakom slučaju prođe {osnovno}. Uz to:",
+        "A": {
+          "natpis": "Ponudi krišku kulena",
+          "prizor": "Majmun je pojeo krišku pa zatražio račun.\nPojeo je i račun.",
+          "poslije": [
+            {
+              "tko": "banana",
+              "tekst": "(Šef Banana otiskom šape ovjeri potvrdu: primljeno, ukusno.)"
+            },
+            {
+              "tko": "huang",
+              "tekst": "Putovnica je opet Jozina. Sad još samo preko mosta. Ja ću žmiriti za vas. Javite mi se kad krećete."
+            }
+          ]
+        },
+        "B": {
+          "natpis": "Skupi zalutale banane",
+          "prizor": "Banane su bile na klupi, u cipeli i u šeširu.\nDvije su bile i na svom mjestu.",
+          "poslije": [
+            {
+              "tko": "mate",
+              "tekst": "Zašto ih ne pokupe sami?"
+            },
+            {
+              "tko": "huang",
+              "tekst": "To je posao za stranke. Službenici ih samo broje. Usmeno."
+            },
+            {
+              "tko": "huang",
+              "tekst": "Putovnica je opet Jozina. Sad još samo preko mosta. Ja ću žmiriti za vas. Javite mi se kad krećete."
+            }
+          ]
+        },
+        "C": {
+          "natpis": "Plati pristojbu",
+          "prizor": "Pristojba, pa pristojba za obradu pristojbe.\nKusur je vraćen u kikirikiju.",
+          "poslije": [
+            {
+              "tko": "banana",
+              "tekst": "(Šef Banana pruži potvrdu. Pa potvrdu da ju je pružio.)"
+            },
+            {
+              "tko": "huang",
+              "tekst": "Putovnica je opet Jozina. Sad još samo preko mosta. Ja ću žmiriti za vas. Javite mi se kad krećete."
+            }
+          ]
+        },
+        "odustani": {
+          "natpis": "Još ću razmisliti",
+          "poslije": [
+            {
+              "tko": "huang",
+              "tekst": "Razmislite. Ja ću dotad držati ogradu. Ili ona mene."
+            }
+          ]
+        }
+      },
+      "rijeseno": [
+        {
+          "tko": "huang",
+          "tekst": "Vjetar je tu, staklo je tu, a most se ne vidi. To je dobro, kažu. Jeste li spremni?"
+        }
+      ],
+      "obavijest": "Jozina putovnica opet je kod Joze.\nJavi se čuvaru Huangu kad krećeš na most."
+    }
+  }
+}

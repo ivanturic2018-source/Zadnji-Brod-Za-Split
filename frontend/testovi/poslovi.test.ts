@@ -119,6 +119,36 @@ describe('sitni poslovi', () => {
     }
   });
 
+  it('nosač: tko drži motku uz kašnjenje, popne se dovoljno, a tko ne dira, zapne', () => {
+    const stuba = (p: typeof poslovi.chongqing, kasni: number, sjeme: number) => {
+      const teret = new Ravnoteza(p, sijac(sjeme));
+      const povijest: number[] = [];
+      let [prijedeno, prije] = [0, 0];
+      for (let t = 0; t < p.trajanje; t += KADAR) {
+        povijest.push(teret.nagib + (teret.nagib - prije) * 14);
+        prije = teret.nagib;
+        const vidi = povijest[povijest.length - 1 - Math.round(kasni / KADAR)] ?? 0;
+        teret.osvjezi(KADAR, kasni === Infinity || Math.abs(vidi) < 0.1 ? 0 : -Math.sign(vidi));
+        if (Math.abs(teret.nagib) < p.granica) prijedeno += p.hod * KADAR;
+      }
+      return prijedeno;
+    };
+    for (const p of uz(poslovi.chongqing)) {
+      const uspjelo = Array.from({ length: 40 }, (_, k) => stuba(p, 0.2, k + 1)).filter((broj) => broj >= p.cilj).length;
+      expect(uspjelo).toBeGreaterThan(32);
+      for (let sjeme = 1; sjeme <= 10; sjeme++) expect(stuba(p, Infinity, sjeme)).toBeLessThan(p.cilj);
+    }
+  });
+
+  it('staklo: majmun dodaje dovoljno otisaka, a stigne i tko svaki put prijeđe tri ploče', () => {
+    for (const p of uz(poslovi.zhangjiajie)) {
+      expect(2 + p.trajanje / p.novi).toBeGreaterThan(p.cilj * 1.5);
+      // Pogled, tri pritiska i brisanje.
+      expect(p.cilj * (0.45 + 3 * 0.17 + 0.25)).toBeLessThan(p.trajanje);
+      expect(p.najvise).toBeGreaterThan(2);
+    }
+  });
+
   it('mreže: i tko svaki čvor gleda tri četvrtine sekunde i dvaput pogriješi, stigne', () => {
     for (const p of uz(poslovi.guilin)) expect(p.cilj * 0.75 + Math.floor(p.cilj / p.poMrezi) * p.novaMreza + 2 * p.zapetljan).toBeLessThan(p.trajanje);
   });

@@ -3,6 +3,7 @@ import { obrisi, pohraniSamoUMemoriju, procitaj, zapisi } from '../src/sustavi/p
 import { provjeriPostavke } from '../src/sustavi/postavke';
 import { novoStanje, type Stanje } from '../src/sustavi/pravila';
 import { obrisiIgru, provjeriZapis, spremiIgru, ucitajIgru } from '../src/sustavi/spremanje';
+import { KONACNI_ROK, vazeciRok } from '../src/sustavi/vrijeme';
 import { dodajUZbirku, provjeriZbirku, ucitajZbirku } from '../src/sustavi/zbirka';
 
 pohraniSamoUMemoriju();
@@ -40,6 +41,14 @@ describe('spremljena igra', () => {
     spremiIgru({ mjesto: 'fuji', gotovaMiniIgra: false, x: 412, stanje });
     expect(ucitajIgru()).toMatchObject({ vrsta: 'igra', x: 412 });
     expect(provjeriZapis(zapis)).not.toHaveProperty('x');
+  });
+
+  it('stara igra iza Chongqinga zna za tajfun, a preskočena mjesta joj se ne vraćaju', () => {
+    const uGuilinu = provjeriZapis({ ...zapis, mjesto: 'guilin' });
+    expect(uGuilinu).toMatchObject({ vrsta: 'igra', mjesto: 'guilin', stanje: { odluke: stanje.odluke } });
+    if (uGuilinu.vrsta === 'igra') expect(vazeciRok(uGuilinu.stanje)).toBe(KONACNI_ROK);
+    const uChengduu = provjeriZapis({ ...zapis, mjesto: 'chengdu' });
+    expect(uChengduu).toMatchObject({ stanje });
   });
 
   it.each<[string, unknown]>([

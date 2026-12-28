@@ -7,9 +7,9 @@ import type { Ucinak } from './pravila';
 import type { Redak } from './razgovori';
 
 /** Što se usput vidi kroz prozor ili uz cestu. */
-export type DogadajVoznje = 'stanica-izlaz' | 'planina-fuji' | 'lignjari' | 'sangaj-obris' | 'vjetrenjace' | 'baka-bicikl' | 'koze' | 'mei-trci' | 'selo-lampiona' | 'majmuni';
+export type DogadajVoznje = 'stanica-izlaz' | 'planina-fuji' | 'lignjari' | 'sangaj-obris' | 'vjetrenjace' | 'baka-bicikl' | 'koze' | 'mei-trci' | 'selo-lampiona' | 'majmuni' | 'dnevna-soba';
 
-export type Krajolik = 'tunel' | 'polja' | 'snijeg' | 'brda' | 'bambus' | 'predgrade' | 'more' | 'ravnica' | 'zid-brda' | 'padina' | 'terase' | 'sume' | 'krs';
+export type Krajolik = 'tunel' | 'polja' | 'snijeg' | 'brda' | 'bambus' | 'predgrade' | 'more' | 'ravnica' | 'zid-brda' | 'padina' | 'terase' | 'sume' | 'krs' | 'grad-magla' | 'stupovi';
 
 /** Usred puta se prijeđe u drugo vozilo; `opis` piše dok je mrak. */
 export interface Presjedanje {

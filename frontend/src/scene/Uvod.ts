@@ -28,7 +28,6 @@ const TEKST_X = SAT.x + PreklopniSat.SIRINA + 12;
 /** Na zadnjem kadru ploča zauzme lijevu stranu, da ostane mjesta za cilj. */
 const SIRINA_CILJA = 158;
 const TRAJANJE_RUTE = 2600;
-const BOJE_KONFETA = [0xe8392f, 0xffc247, 0x74b345, 0x2ba7b8, 0xff9ab0, 0xffffff];
 const DALJE = ['KeyE', 'Space', 'Enter', 'ArrowRight'];
 
 interface Dio {
@@ -47,6 +46,8 @@ interface Dio {
   /** Pojavi se tek kad je tekst ispisan. */
   naKraju?: boolean;
   nosiKulen?: boolean;
+  /** Uz manje pokreta animacija se ne pokrene i ostane prvi kadar. */
+  mirno?: boolean;
   /** Uz `ideDo`: i donji rub se pomiče, npr. nizbrdo. */
   ideDoY?: number;
   /** Kadar slike koja ih ima više. */
@@ -61,8 +62,6 @@ interface Kadar {
   svjetlo: keyof typeof SVJETLO;
   /** Samo tekst na crnom, bez slike i ploče. */
   crno?: boolean;
-  /** Bljesak fotoaparata i konfeti. */
-  slavlje?: boolean;
   /** Sredina javnog sata. */
   kazaljke?: { x: number; y: number };
   dijelovi: Dio[];
@@ -164,7 +163,7 @@ export class Uvod extends Phaser.Scene {
     else void this.zavrsi(true);
   }
 
-  private pokazi({ sat, tekst, svjetlo, kazaljke, dijelovi, zvuk, crno = false, slavlje }: Kadar): void {
+  private pokazi({ sat, tekst, svjetlo, kazaljke, dijelovi, zvuk, crno = false }: Kadar): void {
     if (zvuk) sviraj(zvuk);
     this.ocisti(sat);
     for (const dio of dijelovi) this.slika.add(this.dodajDio(dio, SVJETLO[svjetlo]));
@@ -179,24 +178,13 @@ export class Uvod extends Phaser.Scene {
     this.mrak.setVisible(crno);
     this.sat.setVisible(!crno);
     this.tekst.setPosition(crno ? Math.round((SIRINA - this.tekst.width) / 2) : TEKST_X, crno ? 82 : PLOCA_Y + 6);
-    if (slavlje) this.proslavi();
     this.tekst.setMaxWidth(0).setText('');
     this.ispisano = 0;
     this.znakDalje.setVisible(false);
   }
 
-  private proslavi(): void {
-    if (manjePokreta()) return;
-    this.cameras.main.flash(450, 255, 255, 255);
-    for (let i = 0; i < 48; i++) {
-      const papiric = this.add.rectangle(Phaser.Math.Between(4, SIRINA - 4), -6, 2, i % 3 ? 2 : 3, Phaser.Utils.Array.GetRandom(BOJE_KONFETA));
-      this.slika.add(papiric);
-      this.tweens.add({ targets: papiric, y: PLOCA_Y + 6, x: papiric.x + Phaser.Math.Between(-16, 16), duration: Phaser.Math.Between(1900, 3600), delay: Phaser.Math.Between(0, 1800), repeat: -1 });
-    }
-  }
-
   private dodajDio(dio: Dio, svjetlo: number): Phaser.GameObjects.GameObject[] {
-    const { slika, x, y = 0, dno, lijevo = false, animacija, brzina, ideDo, trajanje, naKraju, nosiKulen, ideDoY, kadar } = dio;
+    const { slika, x, y = 0, dno, lijevo = false, animacija, brzina, ideDo, trajanje, naKraju, nosiKulen, ideDoY, kadar, mirno } = dio;
     if (brzina) {
       const sloj = this.add.tileSprite(x, y, SIRINA, VISINA, slika).setOrigin(0).setTint(svjetlo);
       if (!manjePokreta()) this.prolaze.push({ sloj, brzina });
@@ -204,7 +192,7 @@ export class Uvod extends Phaser.Scene {
     }
     const novi = this.add.sprite(x, dno ?? y, slika, kadar).setOrigin(0, dno === undefined ? 0 : 1).setFlipX(lijevo);
     if (!slika.startsWith('nebo') && !slika.startsWith('uvod')) novi.setTint(svjetlo);
-    if (animacija) novi.play(animacija);
+    if (animacija && !(mirno && manjePokreta())) novi.play(animacija);
     const kreni = () => {
       if (ideDo !== undefined) this.tweens.add({ targets: novi, x: ideDo, duration: trajanje });
       if (ideDoY !== undefined) this.tweens.add({ targets: novi, y: ideDoY, duration: trajanje });

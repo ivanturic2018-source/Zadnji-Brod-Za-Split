@@ -4,7 +4,7 @@
 
 **Igraj: https://ivanturic2018-source.github.io/Zadnji-Brod-Za-Split/**
 
-Igra ima 13 mjesta, 14 mini igara, tajni level, šest završetaka i ljestvicu.
+Igra ima 15 mjesta, 16 mini igara, tajni level, šest završetaka i ljestvicu.
 
 - `frontend/` je cijela igra (Phaser 3, TypeScript, Vite). Radi i sama.
 - `backend/` je ljestvica najboljih i primanje komentara (Express, TypeScript, SQLite).
@@ -59,7 +59,7 @@ Bez ljestvice sve ostalo u igri radi, a umjesto nje piše "Ljestvica trenutno ni
 
 Rade samo uz `npm.cmd run dev`, a uz njih se ništa trajno ne sprema:
 
-- <http://localhost:5175/?mjesto=osaka> kreće od zadanog mjesta; isto rade `tokio`, `drift`, `fuji`, `kyoto`, `nara`, `sangaj`, `peking`, `zid`, `xian`, `chengdu`, `guilin` i `hong-kong`.
+- <http://localhost:5175/?mjesto=osaka> kreće od zadanog mjesta; isto rade `tokio`, `drift`, `fuji`, `kyoto`, `nara`, `sangaj`, `peking`, `zid`, `xian`, `chengdu`, `chongqing`, `zhangjiajie`, `guilin` i `hong-kong`.
 - <http://localhost:5175/?mjesto=tokio&uvod> kreće od bijega kulena.
 - <http://localhost:5175/?zavrsetak=legenda> kreće od plovidbe i zadanog završetka; ostali su `brzina`, `sin`, `medalja`, `mol` i `kuhar`. Uz `&od=trk`, `zavrsetak`, `spica`, `upis` ili `kraj` kreće od te scene.
 - <http://localhost:5175/?tajna=ratnik> kreće od tajnog levela, uz pečat s Fujija u džepu; ostali dijelovi su `lampion`, `dvor`, `slaganje`, `cijel`, `krivo` i `povratak`. Uz `?zavrsetak=` bilo koji od njih znači da je dvor već iza Mate.

@@ -8,13 +8,13 @@ import { TrakaStanja } from '../sucelje/TrakaStanja';
 import { cekaj, Zatamnjenje } from '../sucelje/Zatamnjenje';
 import { SIRINA, VISINA } from '../sustavi/ekran';
 import { Kontrole } from '../sustavi/kontrole';
-import { likovi, type ImeLika } from '../sustavi/razgovori';
+import { likovi, opciTekstovi, type ImeLika } from '../sustavi/razgovori';
 import { igra } from '../sustavi/stanje';
 import { dobaDana, KRAJ_PUTA, naVrijeme } from '../sustavi/vrijeme';
 import { dodajKorake, glazbaZadatka, sviraj } from '../sustavi/zvuk';
 
 const TLO = 154;
-const DOKOVA = 16;
+const DOKOVA = 18;
 const SIRINA_PUTA = DOKOVA * DOK.sirina;
 /** Koliko prije susreta se pojavi što lik govori. */
 const NAJAVA = 105;
@@ -66,7 +66,7 @@ export class Trk extends Phaser.Scene {
     this.add.image(0, 0, `nebo-${doba}`).setOrigin(0).setScrollFactor(0);
     this.add.image(0, 0, 'hong-kong-daleko').setOrigin(0).setScrollFactor(0.06, 0).setTint(svjetlo);
     if (vecer) this.add.image(0, 0, 'hong-kong-daleko-svjetla').setOrigin(0).setScrollFactor(0.06, 0);
-    const brod = this.add.sprite(podaci.kraj - 40, 148, 'brod', 0).setOrigin(0, 1).setTint(svjetlo).play('kapetan-mase');
+    const brod = this.add.sprite(podaci.kraj - 40, 148, 'brod', 3).setOrigin(0, 1).setTint(svjetlo).play('galeb-na-mostu');
     for (let i = 0; i < DOKOVA; i++) {
       // Zadnji dokovi su prazni, da se vidi brod.
       const kadar = i >= DOKOVA - 3 ? 3 : i % DOK.vrsta;
@@ -114,7 +114,7 @@ export class Trk extends Phaser.Scene {
     if (susret && this.x > susret.x - NAJAVA) {
       this.susreti.shift();
       const tko = (susret.tko ?? susret.likovi[0]!) as ImeLika;
-      this.reci(likovi[tko].ime, (!this.naVrijeme && susret.tekstKasno) || susret.tekst);
+      this.reci(tko === 'hrkac' ? opciTekstovi.spavac.poslije : likovi[tko].ime, (!this.naVrijeme && susret.tekstKasno) || susret.tekst);
     }
     if (!this.bakaKrenula && this.x > BAKA_NAKON) this.pustiBaku();
     this.postavi();

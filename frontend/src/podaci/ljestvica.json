@@ -11,9 +11,8 @@
   "dalje": "Dalje",
   "ukupno": "Putnika: {broj}",
   "putnik": {
-    "uneseno": "Upisano {datum}",
     "sazetak": "Stigao {stigao}, kulen {kulen} %, bodova {bodovi}",
-    "stupci": { "mjesto": "Mjesto", "kako": "Kako je prošao", "igra": "Mini igra", "suvenir": "Suv.", "mama": "Mama" },
+    "stupci": { "igra": "Mini igra", "suvenir": "Suv.", "mama": "Mama" },
     "ocjene": { "odlicno": "odlično", "prolaz": "prolaz", "lose": "loše" },
     "da": "da",
     "ne": "ne",

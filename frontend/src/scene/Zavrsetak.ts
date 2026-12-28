@@ -12,12 +12,12 @@ import { TrakaStanja } from '../sucelje/TrakaStanja';
 import { cekaj, Zatamnjenje } from '../sucelje/Zatamnjenje';
 import { manjePokreta, SIRINA, VISINA } from '../sustavi/ekran';
 import { Kontrole } from '../sustavi/kontrole';
-import { podaciMjesta, Prizor as PrizorMjesta } from '../sustavi/mjesto';
+import { podaciMjesta, Prizor as PrizorMjesta, type ImeMjesta } from '../sustavi/mjesto';
 import { odjecaZa, zapamtiOdjecu } from '../sustavi/odjeca';
 import { igra } from '../sustavi/stanje';
 import { popuni } from '../sustavi/tekst';
 import { naVrijeme } from '../sustavi/vrijeme';
-import { mamaPamti, obrat, odaberiZavrsetak, type Korak, type Povrat, type Prizor, type Zavrsetak as PodaciZavrsetka } from '../sustavi/zavrsetak';
+import { mamaPamti, obrat, odaberiZavrsetak, kulenKadar, type Korak, type Prizor, type SlikaPovrata, type Zavrsetak as PodaciZavrsetka } from '../sustavi/zavrsetak';
 import { dodajUZbirku, ucitajZbirku } from '../sustavi/zbirka';
 import { glazba, sviraj } from '../sustavi/zvuk';
 
@@ -54,7 +54,7 @@ export class Zavrsetak extends Phaser.Scene {
     this.pozornica = undefined;
     this.kisa = undefined;
     this.input.on('pointerdown', () => this.preskoci());
-    void this.odigraj(kraj, [...(bezObrata ? [] : obrat(naVrijeme(igra.sada.minute))), ...kraj.prizori]);
+    void this.odigraj(kraj, [...(bezObrata ? [] : obrat(naVrijeme(igra.sada.minute), igra.sada.kulen)), ...kraj.prizori]);
   }
 
   override update(_vrijeme: number, delta: number): void {
@@ -70,6 +70,10 @@ export class Zavrsetak extends Phaser.Scene {
     for (const [i, prizor] of prizori.entries()) {
       if ('povrat' in prizor) {
         for (const slika of prizor.povrat) await this.prisjetiSe(slika);
+        continue;
+      }
+      if ('izbliza' in prizor) {
+        await this.udariPecat(prizor.izbliza);
         continue;
       }
       await this.otvori(prizor);
@@ -100,9 +104,18 @@ export class Zavrsetak extends Phaser.Scene {
   }
 
   /** Jedno mjesto s puta: Mate, a pet koraka dalje on. Na E ili dodir prođe odmah. */
-  private async prisjetiSe({ mjesto, opis, kisa, prstima }: Povrat['povrat'][number]): Promise<void> {
+  private async prisjetiSe({ mjesto, slika, opis = '', kisa, prstima }: SlikaPovrata): Promise<void> {
     this.ocisti();
-    glazba(null);
+    if (mjesto) this.sloziMjesto(mjesto, kisa, prstima);
+    // Slika iz uvoda stoji između crnih traka; ona s kraja priče zauzme cijeli zaslon.
+    if (slika) this.add.image(0, slika.startsWith('uvod') ? (VISINA - 128) / 2 : 0, slika).setOrigin(0);
+    this.zakljuciPovrat(opis, Boolean(mjesto));
+    this.tama = new Zatamnjenje(this, true);
+    await this.pricekaj(SLIKA_POVRATA);
+    await this.tama.zatamni();
+  }
+
+  private sloziMjesto(mjesto: ImeMjesta, kisa = false, prstima = false): void {
     const { tlo, spavac, sirina } = podaciMjesta(mjesto);
     const prizor = new PrizorMjesta(this, mjesto, MINUTA_POVRATA);
     this.cameras.main.setScroll(Phaser.Math.Clamp(spavac - SIRINA / 2 - KORAKA_DALJE / 2, 0, sirina - SIRINA), 0);
@@ -110,19 +123,51 @@ export class Zavrsetak extends Phaser.Scene {
     const mate = prizor.dodaj(this.add.sprite(spavac - KORAKA_DALJE, tlo, 'mate').setOrigin(0.5, 1).setDepth(tlo)).play(prstima ? { key: 'mate-hoda', frameRate: 3 } : 'mate-stoji');
     if (prstima && !manjePokreta()) this.tweens.add({ targets: mate, x: mate.x + 24, duration: SLIKA_POVRATA + 900 });
     if (kisa) this.kisa = new Kisa(this, tlo + 5);
-    // Izblijedjela boja i dvije crne trake: ovo se već dogodilo.
+  }
+
+  /** Izblijedjela boja i dvije crne trake: ovo se već dogodilo. */
+  private zakljuciPovrat(opis: string, izblijedi: boolean): void {
     const traka = (y: number) => this.add.rectangle(0, y, SIRINA, CRTA_POVRATA, 0x000000).setOrigin(0).setScrollFactor(0).setDepth(DUBINA.oznake);
-    this.add.rectangle(0, 0, SIRINA, VISINA, 0xd9b27a, 0.28).setOrigin(0).setScrollFactor(0).setDepth(DUBINA.oznake - 1);
+    if (izblijedi) this.add.rectangle(0, 0, SIRINA, VISINA, 0xd9b27a, 0.28).setOrigin(0).setScrollFactor(0).setDepth(DUBINA.oznake - 1);
     traka(0);
     traka(VISINA - CRTA_POVRATA);
     napisi(this, SIRINA / 2, VISINA - CRTA_POVRATA + 6, opis, OSNOVNE.krema).setOrigin(0.5, 0).setScrollFactor(0).setDepth(DUBINA.oznake + 1);
-    this.tama = new Zatamnjenje(this, true);
+  }
+
+  /** Prođe zadano vrijeme ili igrač pritisne E, odnosno dodirne zaslon. */
+  private async pricekaj(ms: number): Promise<void> {
     await new Promise<void>((gotovo) => {
       this.preskoci = gotovo;
-      this.time.delayedCall(SLIKA_POVRATA, gotovo);
+      this.time.delayedCall(ms, gotovo);
     });
     this.preskoci = () => {};
+  }
+
+  /** Pečat se digne, pričeka i udari; na kulenu, ili na ruksaku, ostane jedna riječ. */
+  private async udariPecat(sto: 'kulen' | 'ruksak'): Promise<void> {
+    this.ocisti();
+    glazba(null);
+    const x = SIRINA / 2;
+    this.add.image(0, 0, `${sto}-izbliza`, sto === 'kulen' ? kulenKadar(igra.sada.kulen) : undefined).setOrigin(0);
+    const y = sto === 'kulen' ? 93 : 104;
+    const sredina = sto === 'kulen' && kulenKadar(igra.sada.kulen) ? 128 : x;
+    const otisak = this.add.image(sredina, y, 'otisak-hrana').setAngle(-4).setVisible(false);
+    const pecat = this.add.image(sredina, y - 40, 'pecat-veliki').setOrigin(0.5, 1);
+    this.tama = new Zatamnjenje(this, true);
+    await cekaj(this, 900);
+    if (!manjePokreta()) await this.pomakni(pecat, y - 62, 420, 'Sine.easeOut');
+    await this.pomakni(pecat, y + 18, manjePokreta() ? 1 : 110, 'Quad.easeIn');
+    sviraj('zig');
+    otisak.setVisible(true);
+    if (!manjePokreta()) this.cameras.main.shake(260, 0.012);
+    await cekaj(this, 420);
+    await this.pomakni(pecat, -20, 520, 'Quad.easeIn');
+    await this.pricekaj(SLIKA_POVRATA + 600);
     await this.tama.zatamni();
+  }
+
+  private pomakni(slika: Phaser.GameObjects.Image, y: number, duration: number, ease: string): Promise<void> {
+    return new Promise((gotovo) => this.tweens.add({ targets: slika, y, duration, ease, onComplete: () => gotovo() }));
   }
 
   /** Stara pozornica nestane u mraku, pa se složi nova. */

@@ -1527,6 +1527,249 @@
     "uputa": "Panda je zagrlila kulen i zaspala.\nNjegovateljica Ping čuva joj san.",
     "svijetloTlo": true
   },
+  "chongqing": {
+    "naziv": "Chongqing",
+    "sirina": 1240,
+    "tlo": 153,
+    "pocetakX": 78,
+    "miniigra": "lonac",
+    "doba": "zalazak",
+    "dobaKadRijeseno": "noc",
+    "slojevi": [
+      {
+        "slika": "chongqing-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "chongqing-sredina",
+        "brzina": 0.5,
+        "svjetla": true
+      },
+      {
+        "slika": "chongqing-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 50,
+        "y": 16,
+        "brzina": 0.7
+      },
+      {
+        "kadar": 1,
+        "x": 200,
+        "y": 24,
+        "brzina": 0.5
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "izlaz-prizemlje",
+        "x": 8,
+        "y": 150
+      },
+      {
+        "slika": "kuce-stupovi",
+        "x": 122,
+        "y": 150,
+        "svjetla": true
+      },
+      {
+        "slika": "stand-rezanci-cq",
+        "x": 344,
+        "y": 151
+      },
+      {
+        "slika": "teret-bo",
+        "x": 428,
+        "y": 152
+      },
+      {
+        "slika": "zgrada-vlak",
+        "x": 506,
+        "y": 150,
+        "animacija": "vlak-kroz-zgradu",
+        "svjetla": true
+      },
+      {
+        "slika": "uze-zicare",
+        "x": 684,
+        "y": 152
+      },
+      {
+        "slika": "stube-lan",
+        "x": 858,
+        "y": 150
+      },
+      {
+        "slika": "restoran-lan",
+        "x": 916,
+        "y": 150,
+        "svjetla": true
+      },
+      {
+        "slika": "kulen-nad-loncem",
+        "x": 961,
+        "y": 104
+      },
+      {
+        "slika": "stanica-katovi",
+        "x": 1094,
+        "y": 151
+      },
+      {
+        "slika": "putokaz-katovi",
+        "x": 300,
+        "y": 150
+      }
+    ],
+    "vozac": "gao",
+    "likovi": [
+      {
+        "lik": "stricbo",
+        "x": 506
+      },
+      {
+        "lik": "xiaoyu",
+        "x": 650
+      },
+      {
+        "lik": "tetalan",
+        "x": 1000
+      }
+    ],
+    "spavac": 766,
+    "spavacY": 130,
+    "spavacVozi": 36,
+    "tocke": {
+      "hrana": 378,
+      "posao": 462,
+      "posaoSlika": "teret-bo",
+      "suvenir": 1222
+    },
+    "bezKulena": true,
+    "sakrijKadRijeseno": [
+      "kulen-nad-loncem"
+    ],
+    "jozo": {
+      "x": 200,
+      "y": 12
+    },
+    "mamaZoveX": 560,
+    "uputa": "Kulen visi iznad lonca.\nTeta Lan ga drži na kraju stuba.",
+    "svijetloTlo": true
+  },
+  "zhangjiajie": {
+    "naziv": "Zhangjiajie",
+    "sirina": 1220,
+    "tlo": 153,
+    "pocetakX": 78,
+    "miniigra": "most",
+    "doba": "zora",
+    "dobaKadRijeseno": "dan",
+    "slojevi": [
+      {
+        "slika": "zhangjiajie-daleko",
+        "brzina": 0.2
+      },
+      {
+        "slika": "zhangjiajie-sredina",
+        "brzina": 0.5
+      },
+      {
+        "slika": "zhangjiajie-tlo",
+        "brzina": 1
+      }
+    ],
+    "oblaci": [
+      {
+        "kadar": 0,
+        "x": 40,
+        "y": 20,
+        "brzina": 0.6
+      },
+      {
+        "kadar": 1,
+        "x": 170,
+        "y": 28,
+        "brzina": 0.4
+      },
+      {
+        "kadar": 0,
+        "x": 260,
+        "y": 16,
+        "brzina": 0.7
+      }
+    ],
+    "predmeti": [
+      {
+        "slika": "ulaz-stupovi",
+        "x": 10,
+        "y": 150
+      },
+      {
+        "slika": "pec-krumpir",
+        "x": 300,
+        "y": 151
+      },
+      {
+        "slika": "salter-majmuni",
+        "x": 392,
+        "y": 150
+      },
+      {
+        "slika": "prijestolje-banana",
+        "x": 560,
+        "y": 151
+      },
+      {
+        "slika": "stakleni-most",
+        "x": 756,
+        "y": 152
+      },
+      {
+        "slika": "kanta-staklo",
+        "x": 1010,
+        "y": 151
+      },
+      {
+        "slika": "dizalo-litica",
+        "x": 1072,
+        "y": 150
+      }
+    ],
+    "vozac": "vlakwei",
+    "likovi": [
+      {
+        "lik": "qin",
+        "x": 226
+      },
+      {
+        "lik": "banana",
+        "x": 640
+      },
+      {
+        "lik": "huang",
+        "x": 738
+      }
+    ],
+    "spavac": 890,
+    "tocke": {
+      "hrana": 332,
+      "posao": 1026,
+      "posaoSlika": "kanta-staklo",
+      "suvenir": 1204
+    },
+    "jozo": {
+      "x": 600,
+      "y": 120
+    },
+    "mamaZoveX": 500,
+    "uputa": "Šef Banana drži Jozinu putovnicu.\nČuvar Huang je kod staklenog mosta.",
+    "svijetloTlo": true
+  },
   "guilin": {
     "naziv": "Guilin",
     "sirina": 1220,
@@ -1613,7 +1856,7 @@
         "y": 151
       }
     ],
-    "vozac": "gao",
+    "vozac": "min",
     "likovi": [
       {
         "lik": "luo",

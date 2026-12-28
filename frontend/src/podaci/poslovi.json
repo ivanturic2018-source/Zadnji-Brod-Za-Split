@@ -377,6 +377,79 @@
       ]
     }
   },
+  "chongqing": {
+    "upute": "Motka na ramenima se naginje. Strelicama lijevo i desno drži je\nravno: kad je nagnuta, Mate stoji. Prijeđi barem {cilj} stuba.",
+    "uputeDodir": "Motka na ramenima se naginje. Gumbima lijevo i desno drži je\nravno: kad je nagnuta, Mate stoji. Prijeđi barem {cilj} stuba.",
+    "gumbi": [
+      "lijevo",
+      "desno"
+    ],
+    "trajanje": 15,
+    "cilj": 28,
+    "ukupno": 44,
+    "brojac": "Stube: {broj} / {cilj}",
+    "hod": 3,
+    "prevrce": 5,
+    "ispravlja": 7.6,
+    "koci": 1.5,
+    "nalet": {
+      "jacina": 1,
+      "svakih": {
+        "od": 0.9,
+        "do": 1.8
+      }
+    },
+    "granica": 0.42,
+    "klizi": 1,
+    "lakse": {
+      "cilj": 20,
+      "prevrce": 3.4,
+      "nalet": {
+        "jacina": 0.7,
+        "svakih": {
+          "od": 1.2,
+          "do": 2.3
+        }
+      }
+    },
+    "neuspjeh": {
+      "prizor": "Hladnjak je stao na trećem katu i odbio dalje.\nObitelj s trećeg kata ga je zadržala.",
+      "poslije": [
+        {
+          "tko": "stricbo",
+          "tekst": "Pola puta je isto put. Samo što je ovdje pola puta tri kata. Evo ti četrdeset juana. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  },
+  "zhangjiajie": {
+    "upute": "Lijevo i desno ideš od ploče do ploče, a na E obrišeš otisak šape.\nMajmun dodaje nove! Obriši ih barem {cilj} na vrijeme.",
+    "uputeDodir": "Dodirni ploču s otiskom šape, ili idi gumbima i obriši na E.\nMajmun dodaje nove! Obriši ih barem {cilj} na vrijeme.",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "radnja"
+    ],
+    "trajanje": 15,
+    "cilj": 9,
+    "ukupno": 18,
+    "brojac": "Otisci: {broj} / {cilj}",
+    "novi": 0.75,
+    "najvise": 4,
+    "lakse": {
+      "cilj": 6,
+      "novi": 0.9
+    },
+    "neuspjeh": {
+      "prizor": "Na staklu je sada više šapa nego stakla.\nTuristi kažu da se tako barem vidi gdje je.",
+      "poslije": [
+        {
+          "tko": "huang",
+          "tekst": "Hvala. Prvi put znam gdje most počinje. Evo ti četrdeset juana. Po maminom tečaju to je pet."
+        }
+      ]
+    }
+  },
   "guilin": {
     "upute": "Svaki čvor ima strelicu. Pritisni istu strelicu na tipkovnici i\nčvor popusti. Raspetljaj ih barem {cilj} prije kraja vremena.",
     "uputeDodir": "Svaki čvor ima strelicu. Pritisni gumb s istim smjerom i čvor\npopusti. Raspetljaj ih barem {cilj} prije kraja vremena.",

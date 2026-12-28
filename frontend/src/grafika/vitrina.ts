@@ -7,7 +7,7 @@ const DRVO = { srednje: '#a5623f', svijetlo: '#d98a5a', tamno: '#7d432f', dubina
 /** Tajni pretinac je zadnji: zlatan rub i baršun, jer ga nije radio isti stolar. */
 const BARSUN = { osnovni: '#7a1f3a', svijetli: '#9c3050', tamni: '#571429' };
 /** Police za suvenir iz svakog mjesta i jedan tajni, svaki 32x32. Šire su od ekrana, pa klize. */
-export const POLICA = { prva: 4, korak: 35, y: 82, velicina: 32, mjesta: 14, sirina: 494, visina: 43 };
+export const POLICA = { prva: 4, korak: 35, y: 82, velicina: 32, mjesta: 16, sirina: 564, visina: 43 };
 /** Šest uokvirenih slika na zidu iznad vitrine. */
 export const OKVIR = { prvi: 7, korak: 52, y: 28, sirina: 46, visina: 36 };
 

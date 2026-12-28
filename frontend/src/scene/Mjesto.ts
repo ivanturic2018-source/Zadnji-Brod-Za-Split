@@ -19,6 +19,7 @@ import { igraSeDodirom, pokaziGumbe, prikazaniGumbi } from '../sustavi/dodir';
 import { manjePokreta, SIRINA, VISINA } from '../sustavi/ekran';
 import { Kontrole } from '../sustavi/kontrole';
 import { Prizor, podaciMjesta, type ImeMjesta, type PodaciMjesta } from '../sustavi/mjesto';
+import { MJESTA } from '../sustavi/mjesta';
 import { postavke } from '../sustavi/postavke';
 import { nedostaje, ucinak, zbroji, type Nacin, type Ucinak } from '../sustavi/pravila';
 import {
@@ -97,6 +98,7 @@ export class Mjesto extends Phaser.Scene {
   private odraz?: Phaser.GameObjects.Image;
   private sjaj?: Phaser.GameObjects.Sprite;
   private osobe: Osoba[] = [];
+  private spavac!: Phaser.GameObjects.Sprite;
   private uputa!: Phaser.GameObjects.BitmapText;
   private podloga?: Phaser.GameObjects.Rectangle;
   private oblacic!: Phaser.GameObjects.Image;
@@ -150,7 +152,11 @@ export class Mjesto extends Phaser.Scene {
     this.dodajSpavaca();
     this.dodajSuvenir();
     if (igra.obavljeno(ime, 'posao')) this.prizor.sakrij(this.mjesto.tocke.posaoSlika);
-    if (ime in igra.sada.odluke) this.prizor.sakrij(...(this.mjesto.sakrijKadRijeseno ?? []));
+    if (ime in igra.sada.odluke) {
+      this.prizor.sakrij(...(this.mjesto.sakrijKadRijeseno ?? []));
+      this.prizor.neka(this.mjesto.dobaKadRijeseno);
+      this.prizor.postaviVrijeme(igra.sada.minute);
+    }
     else this.skrivene(false);
 
     this.x = uvod ? -14 : Phaser.Math.Clamp(nastavak ?? pocetakX, RUB, this.mjesto.sirina - RUB);
@@ -203,9 +209,11 @@ export class Mjesto extends Phaser.Scene {
 
   /** Iza svih likova i iza Mate, da nikome ne smeta. */
   private dodajSpavaca(): void {
-    const { spavac, tlo } = this.mjesto;
-    const slika = this.prizor.dodaj(this.add.sprite(spavac, tlo - 2, `spavac-${this.ime}`).setOrigin(0.5, 1).setDepth(tlo - 2));
-    if (!manjePokreta()) slika.play(`spavac-${this.ime}-dise`);
+    const { spavac, tlo, spavacY = tlo - 2, spavacVozi } = this.mjesto;
+    this.spavac = this.prizor.dodaj(this.add.sprite(spavac, spavacY, `spavac-${this.ime}`).setOrigin(0.5, 1).setDepth(tlo - 2));
+    if (manjePokreta()) return;
+    this.spavac.play(`spavac-${this.ime}-dise`);
+    if (spavacVozi) this.tweens.add({ targets: this.spavac, x: { from: spavac - spavacVozi, to: spavac + spavacVozi }, duration: 9000, ease: 'Sine.easeInOut', yoyo: true, repeat: -1 });
   }
 
   /** Suvenir je skriven: vidi se samo povremeni odsjaj. */
@@ -331,11 +339,17 @@ export class Mjesto extends Phaser.Scene {
         radnja: () => this.uzmiSuvenir(),
       });
     }
-    mete.push({ x: this.mjesto.spavac, vrh: tlo - 46, uputa: opciTekstovi.spavac.uputa, cijena: '', radnja: () => this.razgovor.prikazi(this.tekstovi.spavac) });
+    mete.push({ x: this.spavac.x, vrh: this.spavac.y - Math.max(44, this.spavac.height), uputa: this.imeSpavaca(), cijena: '', radnja: () => this.razgovor.prikazi(this.tekstovi.spavac) });
     if (this.ime === RATNIK) {
       mete.push({ x: PRAVI_X, vrh: tlo - 47, uputa: dvor.ratnik.uputa, cijena: '', radnja: () => this.nakloniSe() });
     }
     return mete;
+  }
+
+  /** Do Xi'ana samo hrče, a otad ima i jedno slovo. */
+  private imeSpavaca(): string {
+    const { uputa, poslije, od } = opciTekstovi.spavac;
+    return MJESTA.indexOf(this.ime) > MJESTA.indexOf(od as ImeMjesta) ? poslije : uputa;
   }
 
   /** Uputa na cesti: što se može učiniti i koliko to košta. */
@@ -423,7 +437,10 @@ export class Mjesto extends Phaser.Scene {
       return;
     }
     igra.odluci(this.ime, odabir);
-    await this.obavi(zbroji(ucinak('osnovno'), ucinak(odabir)), izbor[odabir].prizor, this.mjesto.sakrijKadRijeseno, () => this.skrivene(true));
+    await this.obavi(zbroji(ucinak('osnovno'), ucinak(odabir)), izbor[odabir].prizor, this.mjesto.sakrijKadRijeseno, () => {
+      this.skrivene(true);
+      this.prizor.neka(this.mjesto.dobaKadRijeseno);
+    });
     await this.razgovor.prikazi(izbor[odabir].poslije);
   }
 

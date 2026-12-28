@@ -28,10 +28,10 @@ const tekstovi = (x: unknown): string[] => (typeof x === 'string' ? [x] : typeof
 const preduga = (tekst: string, sirina: number) => tekst.split('\n').filter((redak) => sirinaTeksta(redak) > sirina);
 
 describe('mjesta', () => {
-  it('trinaest ih je, redom iz dokumenta', () => {
+  it('petnaest ih je, redom iz dokumenta', () => {
     expect(karta.ruta.map((m) => m.mjesto)).toEqual([...MJESTA]);
     expect(karta.ruta.map((m) => m.naziv)).toEqual([
-      'Tokio', 'Drift arena', 'Planina Fuji', 'Kyoto', 'Nara', 'Osaka', 'Šangaj', 'Peking', 'Kineski zid', "Xi'an", 'Chengdu', 'Guilin', 'Hong Kong',
+      'Tokio', 'Drift arena', 'Planina Fuji', 'Kyoto', 'Nara', 'Osaka', 'Šangaj', 'Peking', 'Kineski zid', "Xi'an", 'Chengdu', 'Chongqing', 'Zhangjiajie', 'Guilin', 'Hong Kong',
     ]);
   });
 
@@ -149,8 +149,8 @@ describe('melodije', () => {
     }
   });
 
-  it('ima ih za Japan, Kinu i luku i po jedna za svaku mini igru, bez iste melodije dvaput', () => {
-    expect(new Set(karta.ruta.map((m) => m.kraj))).toEqual(new Set(['japan', 'kina', 'luka']));
+  it('ima ih za Japan, Kinu, oba nova levela i luku i po jedna za svaku mini igru, bez iste melodije dvaput', () => {
+    expect(new Set(karta.ruta.map((m) => m.kraj))).toEqual(new Set(['japan', 'kina', 'chongqing', 'zhangjiajie', 'luka']));
     const igre = Object.keys(miniigre).filter((i) => i !== 'zajednicko');
     expect([...ZADACI].sort()).toEqual([...igre, 'trk'].sort());
     const zapisi = Object.values({ ...krajevi, ...zadaci }).map((m) => m.note);

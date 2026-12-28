@@ -18,7 +18,7 @@ export class PrizorLuke {
     const mirno = manjePokreta();
     scena.add.image(0, 0, 'luka-daleko').setOrigin(0);
     const voda = scena.add.sprite(0, VODA_Y, 'luka-odsjaj', 0).setOrigin(0);
-    const brod = scena.add.sprite(BROD_X, RUB_GATA + GAZ - BROD.visina, 'brod', 0).setOrigin(0).setTint(zora);
+    const brod = scena.add.sprite(BROD_X, RUB_GATA + GAZ - BROD.visina, 'brod', 3).setOrigin(0).setTint(zora);
     for (const sloj of ['luka-gat', 'luka-bitve']) scena.add.image(0, 0, sloj).setOrigin(0);
     // Mate čeka u odjeći koju je igrač odabrao.
     scena.add.sprite(MATE.x, MATE.y, 'mate').setOrigin(0.5, 1).play('mate-stoji');
@@ -27,7 +27,7 @@ export class PrizorLuke {
     if (mirno) return;
 
     voda.play('voda-svjetluca');
-    brod.playAfterDelay('kapetan-mase', 2500);
+    brod.play('galeb-na-mostu');
     // Brod na vodi nikad ne stoji sasvim mirno.
     scena.tweens.add({ targets: brod, y: brod.y + 1, duration: 2600, ease: 'Sine.easeInOut', yoyo: true, repeat: -1 });
     this.pustiGaleba();

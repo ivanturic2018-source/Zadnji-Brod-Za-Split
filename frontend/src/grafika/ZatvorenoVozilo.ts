@@ -59,6 +59,10 @@ export const RASPOREDI = {
   'spavaci-vlak': { slika: 'spavaci-vlak', vozac: 'hrkac', vozacX: 66, vozacY: -43, vozacLezi: true, mateX: 172, putniciY: -29, uz: { lik: 'su', x: 250 }, jozo: { x: 224, y: -52 }, iznutra: true },
   // Gao broji zavoje, a Tao iza Mate toči čaj preko dva reda sjedala.
   'bus-brda': { slika: 'bus-brda', vozac: 'gao', vozacX: 245, mateX: 138, putniciY: -38, uz: { lik: 'tao', x: 70 }, jozo: { x: 118, y: -81 }, unutra: { x: 5, y: -72, sirina: 256, visina: 36, boja: 0xe9dcc0 } },
+  // Stric Bo u vlaku nosi hladnjak, a Jozo na krovu pazi na sušila za rublje.
+  'vlak-zgrada': { slika: 'vlak-zgrada', vozac: 'vlakwei', vozacX: 258, mateX: 84, putniciY: -27, uz: { lik: 'stricbo', x: 170 }, jozo: { x: 122, y: -69 }, unutra: { x: 8, y: -60, sirina: 278, visina: 32, boja: 0xe9dcc0 } },
+  'stakleno-dizalo': { slika: 'stakleno-dizalo', animacija: 'dizalo-silazi', vozac: 'huang', vozacX: 122, mateX: 62, putniciY: -28, jozo: { x: 90, y: -27 }, iznutra: true },
+  minibus: { slika: 'minibus', vozac: 'min', vozacX: 172, mateX: 82, putniciY: -34, uz: { lik: 'banana', x: 36 }, jozo: { x: 150, y: -66 }, unutra: { x: 10, y: -59, sirina: 182, visina: 24, boja: 0xe9dcc0 } },
   'vlak-jug': { slika: 'vlak-jug', vozac: 'an', vozacX: 78, mateX: 160, putniciY: -29, uz: { lik: 'luo', x: 207 }, jozo: { x: 184, y: -70 }, unutra: { x: 8, y: -61, sirina: 224, visina: 29, boja: 0xe9dcc0 } },
   trajekt: { slika: 'trajekt', vozac: 'ling', vozacX: 196, mateX: 150, putniciY: -56, jozo: { x: 172, y: -69 }, unutra: { x: 131, y: -93, sirina: 84, visina: 38, boja: 0xf2dca8 }, leti: true, svjetla: true },
   // Gospodin koji hrče opet je stigao prije Mate i uzeo donji krevet.

@@ -2,7 +2,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import mjesta from '../src/podaci/mjesta.json';
 import { SLIKE } from '../src/grafika/registar';
-import { VRHOVI } from '../src/grafika/uvod';
 import { MJESTA } from '../src/sustavi/mjesta';
 import type { PodaciMjesta } from '../src/sustavi/mjesto';
 import { likovi, opciTekstovi, tekstoviMjesta, type Redak } from '../src/sustavi/razgovori';
@@ -20,7 +19,8 @@ const redci = (x: unknown): Redak[] =>
 describe('gospodin koji spava', () => {
   it.each(MJESTA)('%s: spava ondje gdje nikome ne smeta', (ime) => {
     const { spavac, likovi: naMapi, tocke, pocetakX, sirina } = podaci(ime);
-    const pola = SLIKE[`spavac-${ime}`]!.sirina / 2;
+    // Tko se vozi žičarom, zauzima i cijeli svoj put.
+    const pola = SLIKE[`spavac-${ime}`]!.sirina / 2 + (podaci(ime).spavacVozi ?? 0);
     expect(spavac).toBeGreaterThan(pocetakX + 160);
     expect(spavac + pola).toBeLessThan(sirina - 40);
     // Lik je širok 16 piksela, a uz njega treba stati i Mate.
@@ -37,44 +37,54 @@ describe('gospodin koji spava', () => {
     expect(new Set(MJESTA.map((ime) => tekstoviMjesta(ime)!.spavac[0]!.tekst)).size).toBe(MJESTA.length);
   });
 
-  it('nema imena, a u snu dvaput spomene senf', () => {
-    expect(likovi.hrkac.ime).toBe('Gospodin koji spava');
-    expect(opciTekstovi.spavac.uputa).toBe('Gospodin koji spava');
-    const uSnu = redci(sviTekstovi['../src/podaci/voznje.json']).filter(({ tko }) => tko === 'hrkac');
-    expect(uSnu.filter(({ tekst }) => /senf/i.test(tekst)).length).toBe(2);
-    // Budan ne kaže ništa: sve je mrmljanje.
-    for (const { tekst } of uSnu) expect(tekst).toMatch(/\.\.\.$/);
+  it('hrče, a ime mu se sazna tek u spavaćem vlaku', () => {
+    expect(likovi.hrkac.ime).toBe('Gospodin koji hrče');
+    expect(opciTekstovi.spavac).toEqual({ uputa: 'Gospodin koji hrče', poslije: 'Gospodin H', od: 'xian' });
+    const voznje = sviTekstovi['../src/podaci/voznje.json'] as Record<string, unknown>;
+    const spominju = Object.entries(voznje).filter(([, v]) => niske(v).some((t) => /gospodin H\b/i.test(t))).map(([iz]) => iz);
+    expect(spominju).toEqual(['xian']);
+    expect(niske(voznje).join('\n')).not.toMatch(/senf/i);
   });
 
-  it('na slici cilja vrh hrenovke je jedan piksel ispred kulena', () => {
-    expect(VRHOVI.hrenovka - VRHOVI.kulen).toBe(1);
+  it('jedini tragovi: treći glas, polje na papiru i prazno polje', () => {
+    const drift = niske(sviTekstovi['../src/podaci/razgovori/drift.json']);
+    expect(drift).toContain('Treći glas nije stigao ni na finale. Tko šuti, slaže se.');
+    expect(redci((sviTekstovi['../src/podaci/voznje.json'] as Record<string, unknown>).fuji).some(({ slika }) => slika === 'papir-pecat')).toBe(true);
+    expect(niske(sviTekstovi['../src/podaci/razgovori/hong-kong.json'])).toContain('Jedno je polje prazno. Prazna polja ne čitam. Za njih nisam plaćena.');
   });
 });
 
 describe('čuvanje iznenađenja', () => {
   const prije = Object.entries(sviTekstovi).filter(([f]) => !f.endsWith('/zavrseci.json'));
 
-  it('sudac H se prije kraja nigdje ne spominje', () => {
+  const tekstovi = (f: string, sadrzaj: unknown) => niske(f.endsWith('/likovi.json') ? { ...(sadrzaj as object), 'gospodin-h': undefined, stipe: undefined } : sadrzaj).join('\n');
+
+  it('tko je gospodin H i zašto je važan ne piše nigdje prije kraja', () => {
+    const smije = ['/voznje.json', '/opcenito.json'];
     for (const [f, sadrzaj] of prije) {
-      const tekst = niske(f.endsWith('/likovi.json') ? { ...(sadrzaj as object), sudac: undefined } : sadrzaj).join('\n');
-      expect(tekst, f).not.toMatch(/sudac H|suca H|gospodin H\b/i);
+      if (!smije.some((s) => f.endsWith(s))) expect(tekstovi(f, sadrzaj), f).not.toMatch(/gospodin H\b/i);
+      expect(tekstovi(f, sadrzaj), f).not.toMatch(/sudac|suca|član komisije|jastuči/i);
     }
   });
 
-  it('hrenovka se nakon utrke više ne spominje, osim u obratu i špici', () => {
-    for (const [f, sadrzaj] of prije) if (!f.endsWith('/uvod.json')) expect(niske(sadrzaj).join('\n'), f).not.toMatch(/hrenovk/i);
-    const { zavrseci } = sviTekstovi['../src/podaci/zavrseci.json'] as { zavrseci: unknown };
-    expect(JSON.stringify(zavrseci)).not.toMatch(/hrenovk/i);
+  it('kapetana nitko ne prepozna, a čamac i kofer iz uvoda nitko ne spominje', () => {
+    for (const [f, sadrzaj] of prije) expect(tekstovi(f, sadrzaj), f).not.toMatch(/stip[aeiu]|voznom redu|čam(ac|cu|ca)|kofer/i);
+    const slike = JSON.stringify(prije.filter(([f]) => !f.endsWith('/likovi.json')).map(([, s]) => s));
+    expect(slike).not.toMatch(/stipe|kapetan-mase/);
+  });
+
+  it('kulen je pobjednik: nigdje ne piše drukčije', () => {
+    expect(niske(prije.map(([, s]) => s)).join('\n')).not.toMatch(/hrenovk|kulen (nije pobijedio|je bio drugi)/i);
   });
 
   it('od starih obrata nije ostalo ništa', () => {
     const sve = Object.values(sviTekstovi).flatMap(niske).join('\n');
-    expect(sve).not.toMatch(/mjesto iza|iza ugla i gledala|Iza mamina glasa|puta sam ti mahao|prekvalificira|iz čamca/i);
+    expect(sve).not.toMatch(/mjesto iza|iza ugla i gledala|Iza mamina glasa|puta sam ti mahao|prekvalificira|iz čamca|štoperic/i);
   });
 });
 
 describe('vizualne fore', () => {
-  const FORE = ['automat-rukav', 'znak-sunce', 'patka-stalak', 'list-kovceg', 'red-jelen', 'kraj-reda', 'usisavac-plese', 'brzina-bake', 'trazi-se-opeka', 'ratnik-rucak', 'panda-pauza', 'kormoran-rucak', 'galeb-kapetan'];
+  const FORE = ['automat-rukav', 'znak-sunce', 'patka-stalak', 'list-kovceg', 'red-jelen', 'kraj-reda', 'usisavac-plese', 'brzina-bake', 'trazi-se-opeka', 'ratnik-rucak', 'panda-pauza', 'putokaz-katovi', 'salter-majmuni', 'kormoran-rucak', 'galeb-kapetan'];
 
   it('svaki level ima točno jednu, i nije ispod gospodina koji spava', () => {
     MJESTA.forEach((ime, i) => {

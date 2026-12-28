@@ -11,14 +11,16 @@ export type DobaDana = 'zalazak' | 'noc' | 'zora' | 'dan' | 'kisa';
 /** Rok koji vrijedi na kraju: svatko tko stigne u Hong Kong prošao je Guilin. */
 export const KONACNI_ROK = pravila.noviRok;
 /** Pod ovim se imenom pamti da je stigla poruka o tajfunu; dolazi odmah nakon Chengdua. */
-export const PORUKA_O_ROKU = ['guilin', 'rok'] as const;
+export const PORUKA_O_ROKU = ['chongqing', 'rok'] as const;
+/** Prije novih levela stizala je u Guilin; stare spremljene igre pamte je tako. */
+const STARA_PORUKA = 'guilin/rok';
 
 /** Dolazak na brod uvijek se piše po satu u Hong Kongu. */
 export const KRAJ_PUTA = MJESTA.at(-1)!;
 
 /** Od poruke o tajfunu brod kreće dva sata kasnije. */
 export function vazeciRok({ obavljeno }: Pick<Stanje, 'obavljeno'>): number {
-  return obavljeno.includes(PORUKA_O_ROKU.join('/')) ? pravila.noviRok : pravila.rok;
+  return obavljeno.includes(PORUKA_O_ROKU.join('/')) || obavljeno.includes(STARA_PORUKA) ? pravila.noviRok : pravila.rok;
 }
 
 const redni = (mjesto: string) => MJESTA.indexOf(mjesto as ImeMjesta);

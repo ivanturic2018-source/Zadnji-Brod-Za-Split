@@ -15,17 +15,17 @@ import { opisOdluke } from '../sustavi/razgovori';
 import { popuni } from '../sustavi/tekst';
 import { danISat, KRAJ_PUTA } from '../sustavi/vrijeme';
 import { odaberiZavrsetak } from '../sustavi/zavrsetak';
-import { zdesna, type UlazLjestvice } from './Ljestvica';
+import type { UlazLjestvice } from './Ljestvica';
 
 const { putnik: t } = tekstovi;
 const RUB = 8;
 const DESNO = SIRINA - RUB;
-/** Trinaest mjesta stane samo ovako zbijeno, od zaglavlja do gumba na dnu. */
-const PRVI_REDAK = 33;
-const ZAGLAVLJE = PRVI_REDAK - 11;
+/** Petnaest mjesta stane samo ovako zbijeno, od zaglavlja do gumba na dnu. */
+const PRVI_REDAK = 27;
+const ZAGLAVLJE = PRVI_REDAK - 13;
 /** Ispod zadnjeg retka ostane mjesta za repiće slova. */
 const GUMBI_Y = VISINA - 14;
-const VISINA_RETKA = 10;
+const VISINA_RETKA = 9;
 const VISINA_GUMBA = 13;
 /** Širina polja za prethodnog i idućeg putnika. */
 const SUSJED = 70;
@@ -50,10 +50,10 @@ export class Putnik extends Phaser.Scene {
     const { minute, kulen, bodovi, suveniri, mamaPozivi, uneseno, put } = putnik;
     this.add.rectangle(0, 0, SIRINA, VISINA, boja(OSNOVNE.plocaTamna)).setOrigin(0);
     this.add.image(0, 0, 'traka').setOrigin(0);
-    napisi(this, RUB, 0, `${putnik.mjesto}. ${uFontu(putnik.nadimak)}`, OSNOVNE.zlatna);
-    if (uneseno) zdesna(this, DESNO, 0, popuni(t.uneseno, { datum: datum(uneseno) }), OSNOVNE.plocaTekst);
+    const ime = napisi(this, RUB, 0, `${putnik.mjesto}. ${uFontu(putnik.nadimak)}`, OSNOVNE.zlatna);
 
-    napisi(this, X.mjesto, 12, popuni(t.sazetak, { stigao: danISat(minute, KRAJ_PUTA), kulen, bodovi }), OSNOVNE.krema);
+    // U istom su retku i natpisi zadnjih triju stupaca.
+    napisi(this, X.mjesto, ZAGLAVLJE, popuni(t.sazetak, { stigao: danISat(minute, KRAJ_PUTA), kulen, bodovi }), OSNOVNE.krema);
     // Za završetak je važno samo koliko ih je, a ne koji.
     const { naziv } = odaberiZavrsetak({
       minute,
@@ -61,7 +61,13 @@ export class Putnik extends Phaser.Scene {
       suveniri: Array<string>(suveniri).fill(''),
       mamaPozivi: Array<string>(mamaPozivi).fill(''),
     });
-    zdesna(this, DESNO - 3, 12, naziv, OSNOVNE.zlatna);
+    const zavrsetak = napisi(this, 0, 0, naziv, OSNOVNE.krema);
+    zavrsetak.x = DESNO - Math.ceil(zavrsetak.width);
+    if (uneseno) {
+      const kada = napisi(this, ime.x + ime.width + 8, 0, datum(uneseno), OSNOVNE.plocaTekst);
+      // Uz najdulji nadimak i završetak za datum nema mjesta.
+      kada.setVisible(kada.x + kada.width + 6 <= zavrsetak.x);
+    }
 
     if (put) this.nacrtajPut(put);
     else napisi(this, SIRINA / 2, 88, t.bezPuta, OSNOVNE.krema).setOrigin(0.5, 0);
@@ -93,9 +99,7 @@ export class Putnik extends Phaser.Scene {
   private nacrtajPut(put: Record<string, Dionica>): void {
     // Prvo svi redovi, a tek onda slova, da idući redak ne odreže repić slovu g.
     karta.ruta.forEach((_, i) => this.add.rectangle(RUB, PRVI_REDAK + i * VISINA_RETKA, SIRINA - RUB * 2, VISINA_RETKA - 1, boja(OSNOVNE.ploca)).setOrigin(0));
-    const { mjesto, kako, igra, suvenir, mama } = t.stupci;
-    napisi(this, X.mjesto, ZAGLAVLJE, mjesto, OSNOVNE.plocaTekst);
-    napisi(this, X.kako, ZAGLAVLJE, kako, OSNOVNE.plocaTekst);
+    const { igra, suvenir, mama } = t.stupci;
     napisi(this, X.igra, ZAGLAVLJE, igra, OSNOVNE.plocaTekst);
     this.sredina(X.suvenir, ZAGLAVLJE, suvenir, OSNOVNE.plocaTekst);
     this.sredina(X.mama, ZAGLAVLJE, mama, OSNOVNE.plocaTekst);

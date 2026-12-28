@@ -119,7 +119,8 @@ export class OkvirRazgovora extends Phaser.GameObjects.Container {
     this.portret.setVisible(Boolean(slika));
     this.ime.setText(redak.naslov ?? (tko ? likovi[tko].ime : ''));
     if (slika) this.portret.setTexture(slika, tko ? 0 : undefined);
-    this.govornik = tko;
+    // Šef Banana ne govori, pa mu ni portret ne miče ustima.
+    this.govornik = tko && !likovi[tko].izgled.majmun ? tko : null;
     this.doGlasa = 0;
     if (redak.zvuk) sviraj(redak.zvuk);
 

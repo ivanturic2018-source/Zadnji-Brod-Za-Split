@@ -3,6 +3,8 @@ import { Caj } from './miniigre/Caj';
 import { Dizalo } from './miniigre/Dizalo';
 import { Drift } from './miniigre/Drift';
 import { Kuglice } from './miniigre/Kuglice';
+import { Lonac } from './miniigre/Lonac';
+import { Most } from './miniigre/Most';
 import { Naklon } from './miniigre/Naklon';
 import { Pravi } from './miniigre/Pravi';
 import { Prijelaz } from './miniigre/Prijelaz';
@@ -66,7 +68,7 @@ const igra = new Phaser.Game({
   // Zvuk ne ide kroz Phaser, nego ga generira sustavi/zvuk.ts.
   audio: { noAudio: true },
   scale: { mode: Phaser.Scale.NONE, zoom: uvecanje() },
-  scene: [Priprema, Izbornik, Uvod, Mjesto, Prijelaz, Drift, Uspon, Caj, Naklon, Kuglice, Dizalo, Utrka, Stube, Pravi, Tiho, Splav, Trajekt, Slaganje, Lampion, Dvor, Karta, Voznja, Trk, Zavrsetak, Spica, Kraj, Garderoba, Zbirka, Tajna, Ljestvica, Putnik, Upis, Komentar, Pauza, Postavke],
+  scene: [Priprema, Izbornik, Uvod, Mjesto, Prijelaz, Drift, Uspon, Caj, Naklon, Kuglice, Dizalo, Utrka, Stube, Pravi, Tiho, Lonac, Most, Splav, Trajekt, Slaganje, Lampion, Dvor, Karta, Voznja, Trk, Zavrsetak, Spica, Kraj, Garderoba, Zbirka, Tajna, Ljestvica, Putnik, Upis, Komentar, Pauza, Postavke],
 });
 
 const uvecaj = () => igra.scale.setZoom(uvecanje());

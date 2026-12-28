@@ -80,6 +80,9 @@ export class Priprema extends Phaser.Scene {
       repeat: -1,
       repeatDelay: 6000,
     });
+    this.anims.create({ key: 'galeb-na-mostu', frames: [{ key: 'brod', frame: 3, duration: 3400 }, { key: 'brod', frame: 4, duration: 1500 }], repeat: -1 });
+    // Mahne dvaput, polako, pa stane. Tko trepne, nije vidio ništa.
+    this.anims.create({ key: 'silueta-mase', frames: [0, 1, 0, 1, 0].map((frame) => ({ key: 'uvod-silueta', frame, duration: 750 })) });
     this.anims.create({ key: 'kulen-kotrlja', frames: kadrovi('kulen-kotrlja', 0, 3), frameRate: 14, repeat: -1 });
     this.anims.create({ key: 'ekran-svijetli', frames: kadrovi('zgrada-ekran', 0, 3), frameRate: 5, repeat: -1 });
     this.anims.create({ key: 'navijaci-masu', frames: kadrovi('navijaci', 0, 1), frameRate: 3, repeat: -1 });
@@ -87,6 +90,9 @@ export class Priprema extends Phaser.Scene {
     for (const ime of Object.keys(SLIKE).filter((s) => s.startsWith('spavac-'))) {
       this.anims.create({ key: `${ime}-dise`, frames: [{ key: ime, frame: 0, duration: 1500 }, { key: ime, frame: 1, duration: 1100 }], repeat: -1 });
     }
+    // Vlak kroz zgradu prođe svakih nekoliko sekundi, a stanari se ne okreću.
+    this.anims.create({ key: 'vlak-kroz-zgradu', frames: [0, 1, 2, 3, 4, 5, 6].map((frame) => ({ key: 'zgrada-vlak', frame, duration: frame ? 210 : 4200 })), repeat: -1 });
+    this.anims.create({ key: 'dizalo-silazi', frames: kadrovi('stakleno-dizalo', 0, 3), frameRate: 7, repeat: -1 });
     this.anims.create({ key: 'camac-mase', frames: kadrovi('mali-camac', 0, 1), frameRate: 4, repeat: -1 });
     this.anims.create({ key: 'hobotnica-mase', frames: kadrovi('kuca-hobotnica', 0, 1), frameRate: 2, repeat: -1 });
     this.anims.create({ key: 'stapici-mijesaju', frames: [0, 1, 2, 1].map((frame) => ({ key: 'kuca-zdjela', frame })), frameRate: 3, repeat: -1 });

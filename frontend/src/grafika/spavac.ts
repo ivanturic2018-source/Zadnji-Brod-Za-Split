@@ -15,17 +15,20 @@ export const SPAVAC_SIROKI = { sirina: 68, visina: 48 };
 /** Visina sjedala, mjereno od dna slike. */
 const SJEDALO = 12;
 
+/** Jastučić za put, s jednom prugom. Uvijek isti. */
+export function nacrtajJastucic(p: Platno, x: number, y: number): void {
+  p.r(x + 1, y, 10, 8, O).r(x, y + 1, 12, 6, O).r(x + 1, y + 1, 10, 6, '#7fa89a').r(x + 2, y + 1, 7, 1, '#a9cabd').r(x + 5, y + 1, 2, 6, '#f0dfae').r(x + 1, y + 6, 10, 1, '#5d8478');
+}
+
 /**
  * Gospodin u kaputu i šalu, s novinama preko lica. (x, y) su njegovi kukovi na sjedalu.
  * Kad udahne, novine se dignu za jedan piksel.
  */
-export function nacrtajUspavanog(p: Platno, x: number, y: number, dah = 0, { omotnica = true, noge = true } = {}): void {
+export function nacrtajUspavanog(p: Platno, x: number, y: number, dah = 0, { noge = true, jastuk = false } = {}): void {
   if (noge) p.r(x + 2, y - 5, 13, 6, O).r(x + 3, y - 4, 11, 4, HLACE).r(x + 10, y - 1, 6, 11, O).r(x + 11, y - 2, 4, 11, HLACE).r(x + 10, y + 8, 9, 4, O).r(x + 11, y + 9, 7, 2, '#8a5232');
   p.r(x - 4, y - 17, 12, 18, O).r(x - 3, y - 16, 10, 16, KAPUT.osnovni).r(x - 3, y - 16, 2, 16, KAPUT.tamni).r(x + 4, y - 14, 1, 13, KAPUT.svijetli).r(x + 7, y - 6, 4, 3, KAPUT.osnovni);
-  if (omotnica) p.r(x - 7, y - 11, 10, 7, O).r(x - 6, y - 10, 8, 5, '#fdf3d0').r(x - 3, y - 8, 2, 1, '#d8432f');
+  if (jastuk) nacrtajJastucic(p, x - 9, y - 11);
   p.r(x + 1, y - 10, 10, 4, O).r(x + 1, y - 9, 8, 2, KAPUT.svijetli).r(x + 9, y - 9, 1, 2, KOZA);
-  // Štoperica viri iz džepa
-  p.r(x + 1, y - 4, 1, 5, '#e8b43c').krug(x + 1, y + 2, 2, O).krug(x + 1, y + 2, 1, '#ffe27a');
   p.r(x - 3, y - 28, 10, 11, O).r(x - 2, y - 27, 8, 9, KOZA).r(x - 2, y - 24, 2, 5, '#8d83a3');
   p.r(x - 4, y - 20, 12, 4, O).r(x - 3, y - 19, 10, 2, SAL).r(x + 5, y - 17, 3, 7, O).r(x + 5, y - 17, 2, 6, SAL);
   const v = y - 29 - dah;
@@ -74,9 +77,11 @@ const PODLOGE: Record<string, Podloga> = {
   sangaj: lezaljka('#e0567a', PAPIR),
   peking: pletena('#b8352f', '#e8705f'),
   zid: lezaljka('#3f7a5a', '#f2c04a'),
+  zhangjiajie: lezaljka('#3f7a5a', PAPIR),
   guilin: pletena('#7fae5a', '#cfe08a'),
   'hong-kong': kovcezi,
   brod: lezaljka('#2f6fb8', PAPIR),
+  mol: kovcezi,
 };
 
 export const nacrtajSpavaca =
@@ -84,7 +89,7 @@ export const nacrtajSpavaca =
   (p: Platno, kadar: number): void => {
     const y = SPAVAC.visina - SJEDALO;
     PODLOGE[mjesto]!(p, y);
-    nacrtajUspavanog(p, 15, y, kadar);
+    nacrtajUspavanog(p, 15, y, kadar, { jastuk: mjesto === 'brod' || mjesto === 'mol' });
     // Snijeg na novinama: ovdje je već neko vrijeme
     if (mjesto === 'fuji') p.r(15, y - 31 - kadar, 13, 2, '#ffffff').r(11, y - 19, 4, 2, '#ffffff').r(26, y - 7, 5, 2, '#ffffff');
   };
@@ -102,6 +107,16 @@ export function nacrtajSpavacaXian(p: Platno, kadar: number): void {
   const y = dno - SJEDALO;
   p.r(20, y, 28, SJEDALO, O).r(21, y + 1, 26, SJEDALO - 2, '#d9cfa8').r(21, y + 5, 26, 1, '#a89a70');
   nacrtajUspavanog(p, 29, y, kadar);
+}
+
+/** U kabini žičare: vozi se amo-tamo, a kartu je platio jednom. */
+export const SPAVAC_ZICARA = { sirina: 52, visina: 72 };
+export function nacrtajSpavacaZicara(p: Platno, kadar: number): void {
+  p.r(25, 0, 3, 14, O).r(20, 0, 13, 4, O).r(21, 1, 11, 2, '#c9cfdc');
+  p.r(2, 12, 48, 54, O).r(3, 13, 46, 52, '#c4352a').r(3, 13, 46, 2, '#f0644a').r(6, 18, 40, 30, O).r(7, 19, 38, 28, '#ffe2a8').r(3, 58, 46, 7, '#7d2028').r(4, 54, 44, 2, '#ffc45a');
+  // Viri iznad ruba, sjedi na klupi koja se ne vidi
+  p.isjeceno(7, 14, 38, 33, (q) => nacrtajUspavanog(q, 18, 49, kadar, { noge: false }));
+  p.r(25, 48, 2, 17, O);
 }
 
 /** Zagrljen s pandom. Oboje spavaju, a nitko ne zna tko je prvi počeo. */

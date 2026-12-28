@@ -8,9 +8,11 @@ import { Lopata } from './Lopata';
 import { Metla } from './Metla';
 import { Mreze } from './Mreze';
 import { Narudzbe } from './Narudzbe';
+import { Nosac } from './Nosac';
 import { Opeke } from './Opeke';
 import type { Okruzenje, Posao } from './Posao';
 import { Rezanci } from './Rezanci';
+import { Staklo } from './Staklo';
 import { Zmaj } from './Zmaj';
 import { Vezanje } from './Vezanje';
 
@@ -26,6 +28,8 @@ const POSLOVI: Partial<Record<ImeMjesta, new (okruzenje: Okruzenje) => Posao>> =
   zid: Opeke,
   xian: Rezanci,
   chengdu: Bambus,
+  chongqing: Nosac,
+  zhangjiajie: Staklo,
   guilin: Mreze,
   'hong-kong': Vezanje,
 };

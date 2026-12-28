@@ -1,6 +1,7 @@
 import type { Izgled } from '../grafika/osobe';
 import likoviJson from '../podaci/likovi.json';
 import chengdu from '../podaci/razgovori/chengdu.json';
+import chongqing from '../podaci/razgovori/chongqing.json';
 import drift from '../podaci/razgovori/drift.json';
 import fuji from '../podaci/razgovori/fuji.json';
 import guilin from '../podaci/razgovori/guilin.json';
@@ -13,6 +14,7 @@ import peking from '../podaci/razgovori/peking.json';
 import sangaj from '../podaci/razgovori/sangaj.json';
 import tokio from '../podaci/razgovori/tokio.json';
 import xian from '../podaci/razgovori/xian.json';
+import zhangjiajie from '../podaci/razgovori/zhangjiajie.json';
 import zid from '../podaci/razgovori/zid.json';
 import type { ImeMjesta } from './mjesta';
 import type { Nacin } from './pravila';
@@ -95,11 +97,12 @@ export const opciTekstovi = opcenito as {
   san: Record<'jozo' | 'prespavao', Redak[]>;
   mama: { zaglavlje: string; javiSe: string; neJaviSe: string; pitanje: Redak; propusteno: Redak[] };
   polazak: { ostani: string };
-  spavac: { uputa: string };
+  /** Ime mu se sazna u spavaćem vlaku koji kreće iz mjesta `od`. */
+  spavac: { uputa: string; poslije: string; od: string };
 };
 
 /** Razgovori gotovih mjesta; puni se korak po korak. */
-const mjesta: Partial<Record<ImeMjesta, TekstoviMjesta>> = { tokio, drift, fuji, kyoto, nara, osaka, sangaj, peking, zid, xian, chengdu, guilin, 'hong-kong': hongKong } as Partial<Record<ImeMjesta, TekstoviMjesta>>;
+const mjesta: Partial<Record<ImeMjesta, TekstoviMjesta>> = { tokio, drift, fuji, kyoto, nara, osaka, sangaj, peking, zid, xian, chengdu, chongqing, zhangjiajie, guilin, 'hong-kong': hongKong } as Partial<Record<ImeMjesta, TekstoviMjesta>>;
 
 /** Glas prati izgled: brkovi su dublji, pundže i marame više, a svatko ima i svoju boju. */
 export function visinaGlasa(tko: ImeLika): number {

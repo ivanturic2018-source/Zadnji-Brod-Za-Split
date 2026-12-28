@@ -7,8 +7,8 @@
       "uvjet": {
         "naVrijeme": true,
         "kulen": 80,
-        "suvenira": 13,
-        "mamaPoziva": 12
+        "suvenira": 15,
+        "mamaPoziva": 14
       },
       "prizori": [
         {
@@ -29,7 +29,7 @@
                 "slika": "brod",
                 "x": 64,
                 "y": 142,
-                "animacija": "kapetan-mase",
+                "animacija": "galeb-na-mostu",
                 "dubina": 1
               },
               {
@@ -122,7 +122,7 @@
                 },
                 {
                   "tko": "mama",
-                  "tekst": "Svi, ali pristojno. I javio mi se svih dvanaest puta. DVANAEST! Harukice, jesi li to snimila?"
+                  "tekst": "Svi, ali pristojno. I javio mi se svih četrnaest puta. ČETRNAEST! Harukice, jesi li to snimila?"
                 },
                 {
                   "tko": "haruka",
@@ -175,7 +175,7 @@
               "gospodin": "budan",
               "redci": [
                 {
-                  "tko": "sudac",
+                  "tko": "gospodin-h",
                   "tekst": "Da ste me probudili u Tokiju, ne biste se mami javili ni jednom s puta."
                 }
               ]
@@ -192,7 +192,7 @@
           ]
         }
       ],
-      "kartica": "Trinaest gradova, trinaest suvenira i jedna Riva.\nZadnju krišku nitko nije htio uzeti. Uzeo ju je galeb."
+      "kartica": "Petnaest mjesta, petnaest suvenira i jedna Riva.\nZadnju krišku nitko nije htio uzeti. Uzeo ju je galeb."
     },
     {
       "id": "brzina",
@@ -554,7 +554,7 @@
                 },
                 {
                   "tko": "mate",
-                  "tekst": "Između njih je bio Istok, teta Kata. Trinaest gradova. Svima se svidio."
+                  "tekst": "Između njih je bio Istok, teta Kata. Petnaest mjesta. Svima se svidio."
                 },
                 {
                   "tko": "kata",
@@ -928,7 +928,7 @@
                 },
                 {
                   "tko": "mate",
-                  "tekst": "Pojeli su ga, mama. Trinaest gradova. Svaki put je netko rekao hvala."
+                  "tekst": "Pojeli su ga, mama. Petnaest mjesta. Svaki put je netko rekao hvala."
                 },
                 {
                   "tko": "mama",
@@ -1083,7 +1083,14 @@
           "pucina-daleko",
           "paluba-brod"
         ],
-        "predmeti": [],
+        "predmeti": [
+          {
+            "slika": "kapetan-ledja",
+            "x": 94,
+            "y": 166,
+            "dubina": 166
+          }
+        ],
         "mate": {
           "x": 158,
           "y": 166
@@ -1098,11 +1105,6 @@
             "lik": "mama",
             "x": 130,
             "y": 166
-          },
-          {
-            "lik": "stipe",
-            "x": 102,
-            "y": 166
           }
         ]
       },
@@ -1111,14 +1113,70 @@
         "x": 238,
         "y": 164
       },
-      "poslije": {},
-      "dijelovi": [
+      "poslije": {
+        "predmeti": [],
+        "glumci": [
+          {
+            "lik": "mama",
+            "x": 130,
+            "y": 166
+          },
+          {
+            "lik": "stipe",
+            "x": 102,
+            "y": 166
+          }
+        ]
+      },
+      "otkrivanje": [
         {
           "redci": [
             {
               "tko": null,
               "zvuk": "brodsko-zvono",
               "tekst": "(Maestral plovi. More je mirno, a kulenova medalja zvecka u taktu motora.)"
+            },
+            {
+              "tko": null,
+              "slika": "portret-ledja",
+              "naslov": "Kapetan",
+              "tekst": "Sljedeća stanica: more. Iza nje opet more."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Ja taj glas znam."
+            }
+          ]
+        },
+        {
+          "makni": [
+            "kapetan-ledja"
+          ],
+          "redci": []
+        },
+        {
+          "ulazi": {
+            "lik": "stipe",
+            "x": 102,
+            "od": 102,
+            "y": 166
+          },
+          "redci": [
+            {
+              "tko": null,
+              "tekst": "(Kapetan se okrene. Maše, naravno.)"
+            },
+            {
+              "tko": "stipe",
+              "tekst": "Di si, mali!"
+            },
+            {
+              "tko": "mate",
+              "tekst": "Vozio si bus. Vozio si avion."
+            },
+            {
+              "tko": "stipe",
+              "tekst": "Pa ostalo je samo more."
             },
             {
               "tko": "mama",
@@ -1130,11 +1188,21 @@
             },
             {
               "tko": "mama",
-              "tekst": "Ukrcala sam se još u Splitu. Znaš li ti što kapetan jede? Sendvič. Jedan!"
+              "tekst": "Ukrcala sam se još u Splitu."
+            }
+          ]
+        }
+      ],
+      "budjenje": [
+        {
+          "redci": [
+            {
+              "tko": "mate",
+              "tekst": "Vi ste krenuli prije mene?!"
             },
             {
-              "tko": "stipe",
-              "tekst": "Sljedeća stanica: more. Iza nje opet more. Tko silazi, neka se javi."
+              "tko": "mama",
+              "tekst": "Netko je morao ponijeti ručak. Znaš li ti što kapetan jede? Sendvič. Jedan!"
             },
             {
               "tko": "mama",
@@ -1168,7 +1236,7 @@
             {
               "tko": null,
               "zvuk": "sirena",
-              "tekst": "(Stipe zatrubi. Novine polete uvis. Gospodin se prvi put probudi.)"
+              "tekst": "(Stipe zatrubi. Novine polete uvis. Gospodin H se probudi.)"
             }
           ]
         }
@@ -1189,7 +1257,7 @@
             "slika": "brod",
             "x": 70,
             "y": 150,
-            "animacija": "kapetan-mase",
+            "animacija": "galeb-na-mostu",
             "dubina": 10
           },
           {
@@ -1204,6 +1272,13 @@
             "x": 0,
             "y": 180,
             "dubina": 20
+          },
+          {
+            "slika": "kapetan-ledja",
+            "x": 86,
+            "y": 166,
+            "dubina": 166,
+            "skriveno": true
           }
         ],
         "mate": {
@@ -1218,7 +1293,7 @@
         "glumci": []
       },
       "gospodin": {
-        "slika": "spavac-hong-kong",
+        "slika": "spavac-mol",
         "x": 230,
         "y": 164
       },
@@ -1251,7 +1326,7 @@
           }
         ]
       },
-      "dijelovi": [
+      "otkrivanje": [
         {
           "sjedni": true,
           "klizi": {
@@ -1267,7 +1342,7 @@
             },
             {
               "tko": "mate",
-              "tekst": "Zakasnio sam. Trinaest mjesta, a falio mi je jedan mol."
+              "tekst": "Zakasnio sam. Petnaest mjesta, a falio mi je jedan mol."
             },
             {
               "tko": null,
@@ -1295,16 +1370,51 @@
             "slika": "mali-camac",
             "kadar": 2
           },
+          "pokazi": [
+            "kapetan-ledja"
+          ],
+          "redci": [
+            {
+              "tko": null,
+              "slika": "portret-ledja",
+              "naslov": "Kapetan",
+              "tekst": "Sljedeća stanica: more. Iza nje opet more."
+            },
+            {
+              "tko": "mate",
+              "tekst": "Ja taj glas znam."
+            }
+          ]
+        },
+        {
+          "makni": [
+            "kapetan-ledja"
+          ],
+          "redci": []
+        },
+        {
           "ulazi": {
             "lik": "stipe",
             "x": 94,
-            "od": 40,
+            "od": 94,
             "y": 166
           },
           "redci": [
             {
+              "tko": null,
+              "tekst": "(Kapetan se okrene. Maše, naravno.)"
+            },
+            {
               "tko": "stipe",
-              "tekst": "Di si, mali! Veliki brod ne zna čekati. Zato sam po tebe došao manjim!"
+              "tekst": "Di si, mali!"
+            },
+            {
+              "tko": "mate",
+              "tekst": "Vozio si bus. Vozio si avion."
+            },
+            {
+              "tko": "stipe",
+              "tekst": "Pa ostalo je samo more. Veliki brod ne zna čekati, zato sam po tebe došao manjim."
             }
           ]
         },
@@ -1326,7 +1436,21 @@
             },
             {
               "tko": "mama",
-              "tekst": "Ukrcala sam se još u Splitu. Znaš li ti što kapetan jede? Sendvič. Jedan!"
+              "tekst": "Ukrcala sam se još u Splitu."
+            }
+          ]
+        }
+      ],
+      "budjenje": [
+        {
+          "redci": [
+            {
+              "tko": "mate",
+              "tekst": "Vi ste krenuli prije mene?!"
+            },
+            {
+              "tko": "mama",
+              "tekst": "Netko je morao ponijeti ručak. Znaš li ti što kapetan jede? Sendvič. Jedan!"
             },
             {
               "tko": "mama",
@@ -1344,66 +1468,66 @@
             {
               "tko": null,
               "zvuk": "truba",
-              "tekst": "(Stipe zatrubi za polazak. Novine polete uvis. Gospodin se prvi put probudi.)"
+              "tekst": "(Stipe zatrubi za polazak. Novine polete uvis. Gospodin H se probudi.)"
             }
           ]
         }
       ]
     },
-    "otkrice": [
+    "polazak": [
+      {
+        "slika": "uvod-polazak-svijetlo",
+        "opis": "Split, prije tri dana."
+      }
+    ],
+    "razgovor": [
       {
         "gospodin": "budan",
         "redci": [
           {
-            "tko": "sudac",
-            "tekst": "Napokon! Ja sam sudac H. Trinaest vas mjesta čekam."
+            "tko": "gospodin-h",
+            "tekst": "Mali, što ćeš ti ovdje? Što nisi išao avionom?"
           },
           {
-            "tko": null,
-            "tekst": "(Pruži omotnicu. Na njoj piše: hitno. Od prekjučer.)"
-          }
-        ]
-      },
-      {
-        "redci": [
+            "tko": "mate",
+            "tekst": "Pa rekli su mi da je kulen sad vozilo. A vozila ne smiju u avion."
+          },
+          {
+            "tko": "gospodin-h",
+            "tekst": "Tko je to rekao?"
+          },
           {
             "tko": "mate",
-            "tekst": "\"Službeni rezultat. Prvo mjesto: hrenovka. Drugo: kulen.\""
+            "tekst": "Komisija. Obojica."
           }
         ]
       },
       {
         "glazba": null,
-        "stanka": 1300,
+        "stanka": 900,
         "redci": [
           {
-            "tko": "mate",
-            "tekst": "Drugi?"
-          },
-          {
-            "tko": "sudac",
-            "tekst": "Za dužinu senfa."
+            "tko": "gospodin-h",
+            "tekst": "Komisija ima troje."
           }
         ]
-      },
+      }
+    ],
+    "stolac": [
       {
-        "stanka": 700,
+        "slika": "prazan-stolac"
+      }
+    ],
+    "glas": [
+      {
         "redci": [
           {
-            "tko": "mate",
-            "tekst": "Znači... kulen nije vozilo?"
+            "tko": "gospodin-h",
+            "tekst": "Fali ti još jedan glas. Moj."
           },
           {
-            "tko": "sudac",
-            "tekst": "Kulen je kulen."
-          },
-          {
-            "tko": "mate",
-            "tekst": "Znači mogao sam avionom?"
-          },
-          {
-            "tko": "sudac",
-            "tekst": "Prvog dana. U deset i četrdeset."
+            "tko": "gospodin-h",
+            "tekst": "Ups. Takve se stvari dešavaju kad prespavaš finale."
           }
         ]
       }
@@ -1425,27 +1549,65 @@
         "mjesto": "hong-kong",
         "opis": "Bježao sam pred tajfunom.",
         "kisa": true
-      }
-    ],
-    "pitanje": [
-      {
-        "redci": [
-          {
-            "tko": "mate",
-            "tekst": "Zašto me niste probudili?"
-          },
-          {
-            "tko": "sudac",
-            "tekst": "Ja sam spavao. Zašto niste vi mene?"
-          }
-        ]
-      }
-    ],
-    "sapat": [
+      },
       {
         "mjesto": "tokio",
         "opis": "\"Pusti čovjeka, neka spava.\"",
         "prstima": true
+      }
+    ],
+    "pristojno": [
+      {
+        "redci": [
+          {
+            "tko": "mate",
+            "tekst": "Petnaest mjesta sam prolazio kraj vas na prstima!"
+          },
+          {
+            "tko": "gospodin-h",
+            "tekst": "Znam. Vrlo pristojno. Nitko mi nikad nije tako lijepo pomogao da zakasnim."
+          },
+          {
+            "tko": null,
+            "tekst": "(Gospodin H izvadi pečat i dahne na njega.)"
+          }
+        ]
+      }
+    ],
+    "hrana": [
+      {
+        "redci": [
+          {
+            "tko": "gospodin-h",
+            "tekst": "Od sada je kulen kvalificiran samo kao hrana."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Znači, mogao sam avionom?"
+          },
+          {
+            "tko": "gospodin-h",
+            "tekst": "Prvog dana. U deset i četrdeset."
+          }
+        ]
+      }
+    ],
+    "hranaMalo": [
+      {
+        "redci": [
+          {
+            "tko": "gospodin-h",
+            "tekst": "Kvalificiran samo kao hrana. Vidim da ste to već sami zaključili."
+          },
+          {
+            "tko": "mate",
+            "tekst": "Znači, mogao sam avionom?"
+          },
+          {
+            "tko": "gospodin-h",
+            "tekst": "Prvog dana. U deset i četrdeset."
+          }
+        ]
       }
     ],
     "kraj": [
@@ -1455,12 +1617,12 @@
         "redci": [
           {
             "tko": "mama",
-            "tekst": "Jesi jeo?"
+            "tekst": "Hrana? Pa što onda stojimo? Sjedaj!"
           }
         ]
       },
       {
-        "stanka": 1100,
+        "stanka": 900,
         "redci": [
           {
             "tko": "mate",
@@ -1470,15 +1632,6 @@
       },
       {
         "gospodin": "spava",
-        "stanka": 500,
-        "redci": [
-          {
-            "tko": null,
-            "tekst": "(Sudac H već spava.)"
-          }
-        ]
-      },
-      {
         "glazba": "luka",
         "redci": [
           {
@@ -1500,18 +1653,27 @@
           },
           {
             "tko": "hrkac",
-            "naslov": "Sudac H",
-            "tekst": "Drugi."
+            "naslov": "Gospodin H",
+            "tekst": "Hrana."
           },
           {
             "tko": "kata",
             "tekst": "TKO JE TO REKAO?"
+          }
+        ]
+      },
+      {
+        "pecat": true,
+        "redci": [
+          {
+            "tko": null,
+            "tekst": "(Gospodin H u snu podigne pečat prema Sir Jozi.)"
           },
           {
             "tko": null,
             "slika": "portret-jozo",
             "naslov": "Sir Jozo",
-            "tekst": "(Sir Jozo pojede omotnicu. Zajedno s pečatom.)"
+            "tekst": "(Sir Jozo polako podigne putovnicu.)"
           }
         ]
       }
@@ -1536,7 +1698,8 @@
       "mama": "Mama: {javio}",
       "javio": "javio se",
       "nijeJavio": "propušten poziv",
-      "uzivo": "nije zvala, kuhala je"
+      "uzivo": "nije zvala, kuhala je",
+      "preskoceno": "Ovuda te ovaj put nije vodio put."
     },
     "popis": [
       {
@@ -1571,6 +1734,8 @@
           "Gravitacija i Fen",
           "Bai, koji ne spava",
           "Gao, 1.147 zavoja",
+          "Wei, kroz četvrti kat",
+          "Min, bez kočnica",
           "An, s vjetrom u leđa",
           "Mate, trajekt, jednom"
         ]
@@ -1594,16 +1759,10 @@
         ]
       },
       {
-        "naslov": "Sudac",
+        "naslov": "Treći glas",
         "redci": [
-          "gospodin H, spavao 13 puta"
-        ]
-      },
-      {
-        "naslov": "Pobjednik",
-        "redci": [
-          "hrenovka",
-          "(nije bila dostupna za komentar)"
+          "gospodin H, stigao s",
+          "petnaest mjesta zakašnjenja"
         ]
       },
       {
@@ -1630,6 +1789,12 @@
         "redci": [
           "Majstorica Hua, uši i obrve",
           "Pisar Wen, dva štapića"
+        ]
+      },
+      {
+        "naslov": "Potvrde i pristojbe",
+        "redci": [
+          "Šef Banana, otisak šape"
         ]
       },
       {

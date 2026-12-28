@@ -737,6 +737,138 @@
       "lose": "Ping: \"Probudila se, pogledala te i vratila ti ga sama.\""
     }
   },
+  "lonac": {
+    "naziv": "Ljuti lonac",
+    "upute": "Lijevo i desno pomičeš žlicu. Lovi okruglice, a papričice pusti:\ntko ulovi papričicu, od pare nakratko ne vidi ništa.",
+    "uputeDodir": "Gumbima ili prstom vučeš žlicu. Lovi okruglice, a papričice pusti:\ntko ulovi papričicu, od pare nakratko ne vidi ništa.",
+    "gumbi": [
+      "lijevo",
+      "desno"
+    ],
+    "brzina": 185,
+    "polje": 18,
+    "pada": {
+      "od": 1.7,
+      "do": 1.15
+    },
+    "razmak": {
+      "od": 0.72,
+      "do": 1.12
+    },
+    "papricica": 6,
+    "zamuti": 1.15,
+    "okruglica": {
+      "ukupno": 32,
+      "odlicno": 28,
+      "prolaz": 17
+    },
+    "lakse": {
+      "pada": {
+        "od": 2.3,
+        "do": 1.8
+      },
+      "razmak": {
+        "od": 0.95,
+        "do": 1.35
+      },
+      "papricica": 3,
+      "polje": 22,
+      "okruglica": {
+        "ukupno": 26,
+        "odlicno": 22,
+        "prolaz": 12
+      }
+    },
+    "natpisi": {
+      "okruglice": "Okruglice: {broj}",
+      "cilj": "Teta čeka: {broj}",
+      "ulov": "+1",
+      "ljuto": [
+        "Aaa!",
+        "Vode!",
+        "Vidim pretke!"
+      ]
+    },
+    "komentari": {
+      "odlicno": "Teta Lan: \"Ni kapi po podu. Ostani, imam još jedan lonac.\"",
+      "prolaz": "Teta Lan: \"Pola okruglica, pola suza. Dobar omjer.\"",
+      "lose": "Teta Lan: \"Ulovio si uglavnom ljutinu. To je isto dar.\""
+    }
+  },
+  "most": {
+    "naziv": "Stakleni most",
+    "upute": "Lijevo i desno držiš ravnotežu dok puše vjetar. Mate hoda sam.\nKad ti se majmun penje na ruksak, otjeraj ga na E!",
+    "uputeDodir": "Gumbima lijevo i desno držiš ravnotežu, a Mate hoda sam. Kad ti\nse majmun penje na ruksak, dodirni E ili zaslon!",
+    "gumbi": [
+      "lijevo",
+      "desno",
+      "radnja"
+    ],
+    "trajanje": 80,
+    "put": 1500,
+    "brzina": 44,
+    "prevrce": 2,
+    "ispravlja": 4.6,
+    "koci": 1.3,
+    "vjetar": {
+      "svakih": {
+        "od": 0.9,
+        "do": 2.2
+      },
+      "najava": 0.55,
+      "traje": 0.9,
+      "jacina": 2.6
+    },
+    "majmun": {
+      "broj": 4,
+      "penje": 2.1,
+      "vuce": 0.7
+    },
+    "sjedi": 1.3,
+    "udaraca": {
+      "odlicno": 1,
+      "prolaz": 6
+    },
+    "lakse": {
+      "prevrce": 1.5,
+      "vjetar": {
+        "svakih": {
+          "od": 1.5,
+          "do": 3
+        },
+        "najava": 0.7,
+        "traje": 0.8,
+        "jacina": 2.2
+      },
+      "majmun": {
+        "broj": 1,
+        "penje": 3,
+        "vuce": 0.5
+      },
+      "udaraca": {
+        "odlicno": 2,
+        "prolaz": 9
+      }
+    },
+    "natpisi": {
+      "put": "Do kraja mosta {broj} m",
+      "udarci": "Panika: {broj}",
+      "majmun": "Majmun! E!",
+      "majmunDodir": "Majmun! Dodirni!",
+      "otjeran": "Uvrijedio se.",
+      "sjeo": [
+        "Samo malo sjedim.",
+        "Ne gledam dolje!",
+        "Pogledao sam dolje."
+      ],
+      "ukrao": "Sendvič je zaprimljen."
+    },
+    "komentari": {
+      "odlicno": "Huang: \"Prešli ste? Nisam gledao, ali čuo sam tišinu.\"",
+      "prolaz": "Huang: \"Otvorio sam jedno oko. Vidio sam dovoljno.\"",
+      "lose": "Huang: \"Držali ste se za ogradu. Ja vas razumijem.\""
+    }
+  },
   "splav": {
     "naziv": "Splav",
     "upute": "Lijevo i desno okrećeš kormilo, ali splav malo kasni za njim.\nSkreni na vrijeme i izbjegavaj stijene, bivole i obalu.",

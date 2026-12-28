@@ -72,6 +72,8 @@ export interface DioPrice {
   gospodin?: 'budan' | 'spava';
   /** Glazba stane usred takta ili krene ispočetka. */
   glazba?: Kraj | null;
+  /** Gospodin u snu digne pečat. */
+  pecat?: boolean;
   /** Mate sjedne na pod. */
   sjedni?: boolean;
   /** Koliko milisekundi nitko ništa ne kaže. */
@@ -94,12 +96,27 @@ export interface Prizor {
   dijelovi: DioPrice[];
 }
 
-/** Kratak povrat: nekoliko mjesta s puta, jedno za drugim. */
-export interface Povrat {
-  povrat: { mjesto: ImeMjesta; opis: string; kisa?: boolean; /** Mate prolazi na prstima umjesto da stoji. */ prstima?: boolean }[];
+/** Mjesto s puta, ili slika koju je igrač već jednom vidio. */
+export interface SlikaPovrata {
+  mjesto?: ImeMjesta;
+  slika?: string;
+  opis?: string;
+  kisa?: boolean;
+  /** Mate prolazi na prstima umjesto da stoji. */
+  prstima?: boolean;
 }
 
-export type Korak = Prizor | Povrat;
+/** Kratak povrat: nekoliko slika, jedna za drugom. */
+export interface Povrat {
+  povrat: SlikaPovrata[];
+}
+
+/** Pečat udari po onome što je od kulena ostalo. */
+export interface Izbliza {
+  izbliza: 'kulen' | 'ruksak';
+}
+
+export type Korak = Prizor | Povrat | Izbliza;
 
 export interface Zavrsetak {
   id: string;
@@ -116,25 +133,38 @@ export const zavrseci = podaci.zavrseci as Zavrsetak[];
 interface Strana {
   pozornica: PodaciPozornice;
   gospodin: Gospodin;
-  dijelovi: DioPrice[];
+  /** Do mamine rečenice o Splitu, i od nje do buđenja. */
+  otkrivanje: DioPrice[];
+  budjenje: DioPrice[];
   /** Tko gdje stoji nakon povrata. */
   poslije: Partial<PodaciPozornice>;
 }
+
+type Zajednicko = Record<'razgovor' | 'glas' | 'pristojno' | 'hrana' | 'hranaMalo' | 'kraj', DioPrice[]> & Record<'polazak' | 'stolac' | 'putem', SlikaPovrata[]>;
+
+/** Ispod ovoga nema se što pečatirati, pa pečat dobije ruksak. */
+const MALO_KULENA = 20;
 
 /**
  * Zadnji prizori prije završetka. Počnu na palubi, a tko zakasni, na praznom molu;
  * od trenutka kad se gospodin probudi, priča je svima ista.
  */
-export function obrat(stigao: boolean): Korak[] {
-  const { otkrice, putem, pitanje, sapat, kraj } = podaci.obrat as unknown as Record<'otkrice' | 'pitanje' | 'kraj', DioPrice[]> & Record<'putem' | 'sapat', Povrat['povrat']>;
-  const { pozornica, gospodin, dijelovi, poslije } = podaci.obrat[stigao ? 'stigao' : 'kasno'] as unknown as Strana;
-  const nakon: PodaciPozornice = { ...pozornica, ...poslije, glazba: null, gospodin: { ...gospodin, budan: true } };
+export function obrat(stigao: boolean, kulen: number): Korak[] {
+  const o = podaci.obrat as unknown as Zajednicko;
+  const { pozornica, gospodin, otkrivanje, budjenje, poslije } = podaci.obrat[stigao ? 'stigao' : 'kasno'] as unknown as Strana;
+  const nakon: PodaciPozornice = { ...pozornica, ...poslije, gospodin };
+  const budan: PodaciPozornice = { ...nakon, glazba: null, gospodin: { ...gospodin, budan: true } };
+  const malo = kulen < MALO_KULENA;
   return [
-    { pozornica: { ...pozornica, gospodin }, dijelovi: [...dijelovi, ...otkrice] },
-    { povrat: putem },
-    { pozornica: nakon, dijelovi: pitanje },
-    { povrat: sapat },
-    { pozornica: nakon, dijelovi: kraj },
+    { pozornica: { ...pozornica, gospodin }, dijelovi: otkrivanje },
+    { povrat: o.polazak },
+    { pozornica: nakon, dijelovi: [...budjenje, ...o.razgovor] },
+    { povrat: o.stolac },
+    { pozornica: budan, dijelovi: o.glas },
+    { povrat: o.putem },
+    { pozornica: budan, dijelovi: o.pristojno },
+    { izbliza: malo ? 'ruksak' : 'kulen' },
+    { pozornica: budan, dijelovi: [...(malo ? o.hranaMalo : o.hrana), ...o.kraj] },
   ];
 }
 
@@ -161,10 +191,11 @@ export function odaberiZavrsetak({ minute, kulen, suveniri, mamaPozivi }: Ishod)
   )!;
 }
 
-/** Mamina dodatna rečenica, ako je propušteno previše poziva. */
-export function mamaPamti({ mamaPozivi }: Pick<Stanje, 'mamaPozivi'>): Redak[] {
+/** Mamina dodatna rečenica, ako je propušteno previše poziva. Mjesta kroz koja Mate nije prošao se ne broje. */
+export function mamaPamti({ mamaPozivi, odluke }: Pick<Stanje, 'mamaPozivi' | 'odluke'>): Redak[] {
   const { propustenihOd, redak } = podaci.mama;
-  const propusteno = MAMINIH_POZIVA - mamaPozivi.length;
+  const ukupno = Object.keys(odluke).filter(zove).length;
+  const propusteno = ukupno - mamaPozivi.length;
   if (propusteno < propustenihOd) return [];
-  return [{ ...(redak as Redak), tekst: popuni(redak.tekst, { broj: propusteno, ukupno: MAMINIH_POZIVA }) }];
+  return [{ ...(redak as Redak), tekst: popuni(redak.tekst, { broj: propusteno, ukupno }) }];
 }

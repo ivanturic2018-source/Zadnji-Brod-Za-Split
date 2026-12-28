@@ -20,8 +20,8 @@ const DUBINA_NEBA = 2;
 /** Publika u tri reda, lijevo i desno od stola. */
 const PUBLIKA = { redova: 3, y: 139, razmak: 7, lijevo: 8, desno: 214, sirina: 98 };
 
-/** Kako se zove gospodin s novinama otkad se predstavio. */
-const BUDAN: ImeLika = 'sudac';
+/** Isti gospodin, bez novina na licu. */
+const BUDAN: ImeLika = 'gospodin-h';
 
 /** Prizor bez hodanja: likovi stoje na pozornici i razgovaraju, a ponetko uđe ili izađe. */
 export class Pozornica {
@@ -33,6 +33,8 @@ export class Pozornica {
   private readonly predmeti = new Map<string, Phaser.GameObjects.Sprite>();
   private readonly glumci = new Map<string, Phaser.GameObjects.Sprite>();
   private readonly spavac?: Phaser.GameObjects.Sprite;
+  /** Dok stoji, jastučić drži pod rukom. */
+  private jastucic?: Phaser.GameObjects.Image;
 
   constructor(
     private readonly scena: Phaser.Scene,
@@ -68,7 +70,7 @@ export class Pozornica {
   }
 
   /** Jedan dio priče: tko uđe, što se pomakne i što se pritom kaže. */
-  async odigraj({ odlazi, klizi, kadar, ulazi, makni = [], pokazi = [], gospodin, glazba, sjedni, stanka, slavlje, vatromet, redci }: DioPrice): Promise<void> {
+  async odigraj({ odlazi, klizi, kadar, ulazi, makni = [], pokazi = [], gospodin, glazba, pecat, sjedni, stanka, slavlje, vatromet, redci }: DioPrice): Promise<void> {
     if (glazba !== undefined) pustiGlazbu(glazba);
     if (odlazi) {
       await this.prijedi(odlazi.lik, odlazi.x);
@@ -85,6 +87,7 @@ export class Pozornica {
     for (const slika of makni) await this.makni(slika);
     for (const slika of pokazi) this.predmet(slika).setVisible(true);
     if (gospodin) this.gospodin(gospodin);
+    if (pecat) this.digniPecat();
     if (sjedni) this.mate.stop().setFrame(KADAR_SJEDI);
     if (stanka) await cekaj(this.scena, stanka);
     if (slavlje) this.slavi();
@@ -96,8 +99,16 @@ export class Pozornica {
   private gospodin(stanje: 'budan' | 'spava'): void {
     const { x, y } = this.p.gospodin!;
     if (stanje === 'budan' && !this.glumci.has(BUDAN)) this.dodajGlumca(BUDAN, x, y, x > this.p.mate.x);
+    this.jastucic ??= this.scena.add.image(x + 6, y - 10, 'jastucic').setDepth(y + 1).setTint(this.svjetlo);
+    this.jastucic.setVisible(stanje === 'budan');
     this.glumci.get(BUDAN)?.setVisible(stanje === 'budan');
     this.spavac?.setVisible(stanje === 'spava');
+  }
+
+  private digniPecat(): void {
+    const { x, y } = this.p.gospodin!;
+    const pecat = this.scena.add.image(x + 6, y - 14, 'pecat-u-ruci').setOrigin(0.5, 1).setDepth(y - 1).setTint(this.svjetlo);
+    if (!manjePokreta()) this.scena.tweens.add({ targets: pecat, y: { from: y - 6, to: y - 17 }, duration: 1400, ease: 'Sine.easeOut' });
   }
 
   private predmet(slika: string): Phaser.GameObjects.Sprite {

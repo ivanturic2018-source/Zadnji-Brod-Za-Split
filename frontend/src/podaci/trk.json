@@ -1,6 +1,6 @@
 {
   "brzina": 104,
-  "kraj": 2830,
+  "kraj": 3186,
   "pocetak": {
     "ime": "Razglas",
     "tekst": "Brod za Split, gat 13. Zadnji poziv. Stvarno zadnji."
@@ -112,6 +112,25 @@
     {
       "x": 2248,
       "likovi": [
+        "tetalan",
+        "xiaoyu",
+        "stricbo"
+      ],
+      "tekst": "Trči ravno! To je lijevo, pa dolje! I jedi blago!"
+    },
+    {
+      "x": 2426,
+      "likovi": [
+        "huang",
+        "qin",
+        "banana"
+      ],
+      "tko": "huang",
+      "tekst": "Ovo je napokon ravno tlo! Uživajte za sve nas!"
+    },
+    {
+      "x": 2604,
+      "likovi": [
         "chen",
         "yan",
         "luo"
@@ -120,14 +139,14 @@
       "tekst": "Slikam te! Ispast ćeš kao mrlja, ali brza!"
     },
     {
-      "x": 2426,
+      "x": 2782,
       "likovi": [
         "hrkac"
       ],
       "tekst": "Hrrrr... pšššš... (Navija iznutra.)"
     },
     {
-      "x": 2604,
+      "x": 2960,
       "likovi": [
         "mok",
         "kit",

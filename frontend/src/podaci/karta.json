@@ -111,6 +111,26 @@
       "natpis": "gore"
     },
     {
+      "mjesto": "chongqing",
+      "naziv": "Chongqing",
+      "kraj": "chongqing",
+      "valuta": "元",
+      "korak": 8,
+      "lon": 107.2,
+      "lat": 29.2,
+      "natpis": "gore"
+    },
+    {
+      "mjesto": "zhangjiajie",
+      "naziv": "Zhangjiajie",
+      "kraj": "zhangjiajie",
+      "valuta": "元",
+      "korak": 8,
+      "lon": 111,
+      "lat": 29.5,
+      "natpis": "desno"
+    },
+    {
       "mjesto": "guilin",
       "naziv": "Guilin",
       "kraj": "kina",

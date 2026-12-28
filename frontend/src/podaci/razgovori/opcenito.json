@@ -14,7 +14,7 @@
       { "tko": "mate", "tekst": "Samo sam zatvorio oči. Koliko je sati?!" }
     ]
   },
-  "spavac": { "uputa": "Gospodin koji spava" },
+  "spavac": { "uputa": "Gospodin koji hrče", "poslije": "Gospodin H", "od": "xian" },
   "mama": {
     "zaglavlje": "Zvoni mobitel. Zove mama.",
     "javiSe": "Javi se",

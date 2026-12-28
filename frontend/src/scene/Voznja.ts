@@ -57,6 +57,7 @@ const PROLAZNICI: Record<
   koze: { trajanje: 4600, komentar: 0.42, y: 156, ostaje: true },
   'mei-trci': { trajanje: 4600, komentar: 0.42, slika: 'lik-mei', animacija: 'mei-trci' },
   'selo-lampiona': { trajanje: 11000, komentar: 0.36, y: 88, ostaje: true, daleko: true, svjetla: true },
+  'dnevna-soba': { trajanje: 9500, komentar: 0.36, y: 113, ostaje: true },
   // Odbojnik je bliže nego autobus, pa majmuni prođu ispred njega.
   majmuni: { trajanje: 6200, komentar: 0.45, animacija: 'majmuni-masu', ostaje: true, ispred: true },
 };
@@ -75,6 +76,9 @@ const MJESTO_VOZILA: Record<VrstaVozila, { x: number; y: number }> = {
   'spavaci-vlak': { x: -10, y: 180 },
   'bus-brda': { x: 26, y: 173 },
   'vlak-jug': { x: 10, y: 175 },
+  'vlak-zgrada': { x: 14, y: 174 },
+  'stakleno-dizalo': { x: 74, y: 172 },
+  minibus: { x: 54, y: 173 },
   kabina: { x: -6, y: 184 },
 };
 /** Čime se krene; svako vozilo ima svoj znak da je vrijeme. */
@@ -92,6 +96,9 @@ const POLAZAK: Partial<Record<VrstaVozila, Zvuk>> = {
   'spavaci-vlak': 'vlak',
   'bus-brda': 'truba',
   'vlak-jug': 'vlak',
+  'vlak-zgrada': 'vlak',
+  'stakleno-dizalo': 'dizalo',
+  minibus: 'truba',
 };
 /** Slojevi krajolika, od najudaljenijeg do onoga po kojem se ide. */
 const SLOJEVI: Record<PodaciVoznje['krajolik'], [string, string, string]> = {
@@ -105,6 +112,8 @@ const SLOJEVI: Record<PodaciVoznje['krajolik'], [string, string, string]> = {
   padina: ['zid-brda-daleko', 'padina-sredina', 'padina-tlo'],
   terase: ['polja-daleko', 'terase-sredina', 'polja-tlo'],
   sume: ['sume-daleko', 'sume-sredina', 'cesta'],
+  'grad-magla': ['magla-daleko', 'magla-sredina', 'magla-tlo'],
+  stupovi: ['stupovi-daleko', 'stupovi-sredina', 'stupovi-tlo'],
   krs: ['krs-daleko', 'krs-sredina', 'polja-tlo'],
   more: ['pucina-daleko', 'pucina-sredina', 'pucina-tlo'],
   predgrade: ['polja-daleko', 'predgrade-sredina', 'polja-tlo'],

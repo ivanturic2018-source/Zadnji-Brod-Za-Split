@@ -39,6 +39,9 @@ export interface PodaciMjesta {
   mamaZoveX?: number;
   /** Sredina mjesta na kojem spava gospodin s novinama. */
   spavac: number;
+  /** Dno njegove slike, ako ne sjedi na tlu, i koliko se od sredine vozi lijevo i desno. */
+  spavacY?: number;
+  spavacVozi?: number;
   /** Kulena nema u ruksaku, npr. dok trči po gradu. */
   bezKulena?: boolean;
   jozo: Polozaj;
@@ -50,6 +53,8 @@ export interface PodaciMjesta {
   bijeg?: number;
   /** Stalno svjetlo koje ne ovisi o satu, npr. pod zemljom. */
   doba?: DobaDana;
+  /** Uz `doba`: svjetlo otkad je glavni problem riješen, npr. kad se u međuvremenu smrači. */
+  dobaKadRijeseno?: DobaDana;
   kisa?: boolean;
   snijeg?: boolean;
   /** Snijeg nosi jak vjetar, pa pada ukoso i brže. */
@@ -108,6 +113,8 @@ export class Prizor {
   private readonly kazaljke: Phaser.GameObjects.Graphics;
   private nebo: Phaser.GameObjects.Image;
   private doba: DobaDana;
+  /** Svjetlo koje ne ovisi o satu. */
+  private stalno?: DobaDana;
   private readonly mjesto: PodaciMjesta;
 
   constructor(
@@ -117,7 +124,8 @@ export class Prizor {
   ) {
     const mjesto = podaciMjesta(ime);
     this.mjesto = mjesto;
-    this.doba = mjesto.doba ?? dobaDana(minute, ime);
+    this.stalno = mjesto.doba;
+    this.doba = this.stalno ?? dobaDana(minute, ime);
     this.nebo = this.dodajNebo();
     this.dodajOblake();
     for (const { slika, brzina, svjetla } of mjesto.slojevi) {
@@ -168,10 +176,15 @@ export class Prizor {
     this.scena.tweens.add({ targets: predmet, angle: smjer * 16, duration: 700, hold: 900, yoyo: true, ease: 'Sine.easeInOut' });
   }
 
+  /** Otad je ovdje stalno ovo doba dana; vidi se pri idućem `postaviVrijeme`. */
+  neka(doba: DobaDana | undefined): void {
+    if (doba) this.stalno = doba;
+  }
+
   /** Pomiče kazaljke na satu i po potrebi mijenja nebo i svjetlo. */
   postaviVrijeme(minute: number): void {
     if (this.mjesto.sat) nacrtajKazaljke(this.kazaljke, this.mjesto.sat, sat(minute, this.ime));
-    const doba = this.mjesto.doba ?? dobaDana(minute, this.ime);
+    const doba = this.stalno ?? dobaDana(minute, this.ime);
     if (doba === this.doba) return;
 
     this.doba = doba;
