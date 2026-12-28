@@ -1,30 +1,30 @@
 {
   "uvod": [
     {
-      "tko": "sato",
-      "tekst": "Dobro došli u finale. Dvanaesti kat ispod zemlje."
+      "tko": "mori",
+      "tekst": "Izvolite, garaža! Ja sam Mori, gurač. Vlak vozi struja, a putnike vozim ja. Dlanovima."
     },
     {
       "tko": "mate",
-      "tekst": "Rekli ste da je finale večeras."
+      "tekst": "To ste bili vi?! Sedam postaja nisam dotaknuo pod!"
     },
     {
-      "tko": "sato",
-      "tekst": "I jest. Ovdje je uvijek večer. Sunce nema parkirnu kartu."
+      "tko": "mori",
+      "tekst": "Hvala. Danas mi je to najljepše ugurano rame."
     },
     {
       "tko": "mate",
-      "tekst": "A tko vozi? Kulen nema ni vozačku ni noge."
+      "tekst": "A kome se javljam za finale?"
     },
     {
-      "tko": "sato",
-      "tekst": "U zapisniku je kulen vozač. Vi ste upisani kao dodatna oprema."
-    },
+      "tko": "mori",
+      "tekst": "Tražite Reiku, ona je mehaničarka na kraju garaže. Samo je nemojte gurati. Ona gura natrag."
+    }
+  ],
+  "spavac": [
     {
-      "tko": null,
-      "slika": "portret-jozo",
-      "naslov": "Sir Jozo",
-      "tekst": "(Sir Jozo je upisan kao suvozač. Jedini je došao sa šljemom.)"
+      "tko": "mate",
+      "tekst": "Pusti čovjeka, neka spava. Kako uopće može, uz ovu buku?"
     }
   ],
   "mama": {
@@ -34,33 +34,16 @@
         "tekst": "U garaži, mama. Jesam, iz prtljažnika. Kulen je čitav i ide na utrku."
       },
       {
-        "tko": null,
-        "zvuk": "semafor",
-        "tekst": "(Iza mamina glasa pijuče semafor, a netko se jako pristojno zahvaljuje na kupnji.)"
+        "tko": "mama",
+        "tekst": "U prtljažniku se ne jede, Mate. U prtljažniku se vozi rezerva."
       },
       {
         "tko": "mate",
-        "tekst": "Mama, što to pijuče?"
+        "tekst": "Dvanaesti je kat ispod zemlje, mama. Nema kuhinje."
       },
       {
         "tko": "mama",
-        "tekst": "Kanarinac. Od susjeda."
-      },
-      {
-        "tko": "mate",
-        "tekst": "I zahvaljuje se?"
-      },
-      {
-        "tko": "mama",
-        "tekst": "Odgojen je. A ti ispravi leđa, vidi se na ekranu."
-      },
-      {
-        "tko": "mate",
-        "tekst": "Na kojem ekranu?"
-      },
-      {
-        "tko": "mama",
-        "tekst": "Na majčinskom. Ne vozi brzo!"
+        "tekst": "Dvanaest katova?! Pa dok se juha spusti, ohladi se! I ne vozi brzo!"
       }
     ],
     "nacet": [
@@ -73,32 +56,19 @@
         "tekst": "Kulen ne mršavi, Mate. Kulen netko reže."
       },
       {
-        "tko": null,
-        "zvuk": "semafor",
-        "tekst": "(Iza mamina glasa pijuče semafor, a netko se jako pristojno zahvaljuje na kupnji.)"
-      },
-      {
         "tko": "mate",
-        "tekst": "Mama, što to pijuče?"
+        "tekst": "Lakši je u zavoju, mama."
       },
       {
         "tko": "mama",
-        "tekst": "Kanarinac. Od susjeda. A ti ispravi leđa, vidi se na ekranu."
-      },
-      {
-        "tko": "mate",
-        "tekst": "Na kojem ekranu?"
-      },
-      {
-        "tko": "mama",
-        "tekst": "Na majčinskom. I ne vozi brzo!"
+        "tekst": "I ti si lakši, pa što imaš od toga? Prvo jedi, pa onda skreći!"
       }
     ]
   },
   "tocke": {
     "hrana": {
       "uputa": "Kupi curry iz prtljažnika",
-      "prizor": "Curry se kuha u prtljažniku kombija.\nLjutina: treća brzina.",
+      "prizor": "Curry se kuha u prtljažniku kombija.\nLjutina: treća brzina, bez kočnice.",
       "poslije": []
     },
     "posao": {
@@ -118,7 +88,7 @@
           "tko": null,
           "slika": "suvenir-drift",
           "naslov": "Suvenir: kaciga za kulen",
-          "tekst": "Najmanja veličina, s remenom ispod brade. Kulen nema bradu, ali ima remen."
+          "tekst": "Najmanja veličina, s remenom ispod brade. Kulen nema bradu, pa kaciga drži samo iz poštovanja."
         }
       ]
     }
@@ -129,7 +99,7 @@
     "scena": [
       {
         "tko": "reika",
-        "tekst": "U zavoju povuci ručnu i pusti da te zanese. Sudac boduje klizanje, a ne razum."
+        "tekst": "U zavoju povuci ručnu i pusti da te zanese. Boduje se klizanje, a ne razum."
       },
       {
         "tko": "mate",
@@ -139,11 +109,11 @@
         "tko": null,
         "slika": "portret-jozo",
         "naslov": "Sir Jozo",
-        "tekst": "(Sir Jozo sjedne na suvozačko mjesto i podigne strelicu za prvi zavoj.)"
+        "tekst": "(Sir Jozo sjedne na suvozačko mjesto i podigne strelicu za prvi zavoj. Okrenuta je prema curryju.)"
       },
       {
         "tko": "reika",
-        "tekst": "Suvozač ti zna stazu, kulen vozi, a ti samo drži volan!"
+        "tekst": "Suvozač zna stazu, kulen vozi, a ti samo drži volan! I ne diraj ništa što svijetli!"
       }
     ]
   },
@@ -153,7 +123,15 @@
       "prvi": [
         {
           "tko": "mate",
-          "tekst": "Zašto je asfalt mokar? Ovdje ne može pasti kiša."
+          "tekst": "Rekli ste da je finale večeras."
+        },
+        {
+          "tko": "sato",
+          "tekst": "I jest. Ovdje je uvijek večer. Sunce nema parkirnu kartu."
+        },
+        {
+          "tko": "mate",
+          "tekst": "A zašto je asfalt mokar? Ovdje ne može pasti kiša."
         },
         {
           "tko": "sato",
@@ -161,21 +139,29 @@
         },
         {
           "tko": "mate",
-          "tekst": "A tko je sve u finalu?"
+          "tekst": "Tko je sve u finalu?"
         },
         {
           "tko": "sato",
-          "tekst": "Hrenovka u odijelu je već vozila, ali kratko. Salama s mlaznim motorom još putuje. Uglavnom prema gore."
+          "tekst": "Kranjska vodi. Salama s mlaznim motorom još je na stropu dvorane, pa sudjeluje dopisno."
         },
         {
           "tko": "sato",
-          "tekst": "Vodi kranjska. Vaš kulen vozi zadnji, jer je upisan pod slovom V. Kao vozilo."
+          "tekst": "Vaš kulen vozi zadnji, jer je upisan pod slovom V. Kao vozilo. Vi ste upisani kao dodatna oprema."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Dodatna oprema?!"
+        },
+        {
+          "tko": "sato",
+          "tekst": "Između retrovizora i osvježivača zraka. Čestitam!"
         }
       ],
       "poslije": [
         {
           "tko": "sato",
-          "tekst": "Javila se salama. Dobro je, samo ne zna na kojem je katu."
+          "tekst": "Javila se salama. Dobro je. Pita može li se strop priznati kao cilj."
         }
       ]
     },
@@ -192,7 +178,7 @@
         },
         {
           "tko": "trener",
-          "tekst": "Od rođenja. Iznad osam stupnjeva gubi formu."
+          "tekst": "Od rođenja. Iznad osam stupnjeva gubi formu. Doslovno."
         },
         {
           "tko": "mate",
@@ -208,7 +194,11 @@
         },
         {
           "tko": "trener",
-          "tekst": "Vidio sam. Moja sućut. Čaj? Hladan je, zbog nje."
+          "tekst": "Vidio sam. Moja sućut."
+        },
+        {
+          "tko": "trener",
+          "tekst": "Čaj? Hladan je, zbog nje. Sve je hladno zbog nje. Žena mi od svibnja nosi kaput."
         }
       ],
       "poslije": [
@@ -231,7 +221,7 @@
         },
         {
           "tko": "reika",
-          "tekst": "U tome i jest problem. Staza je mokra, otklizao bi do parkinga za bicikle."
+          "tekst": "I kugla izgleda uredno. Dok ne stigne do kraja staze."
         },
         {
           "tko": "mate",
@@ -243,17 +233,17 @@
         },
         {
           "tko": "reika",
-          "tekst": "Čaj? U kanti za ulje je. Ne u toj. U onoj čistoj."
+          "tekst": "Čaj? U kanti za ulje je. Ne u toj. Iz te je pio moj bratić, i otad pali iz prve."
         },
         {
           "tko": "reika",
-          "tekst": "Rezervne gume imam, ali su ispuhane, a ekipa gladna ne radi. Smisli nešto."
+          "tekst": "Rezervne gume imam, ali su ispuhane, a ekipa gladna ne radi. Riješi nešto od toga. Ja ću dotad tješiti autić."
         }
       ],
       "podsjetnik": [
         {
           "tko": "reika",
-          "tekst": "Jesi smislio? Autić te čeka. Bez guma ionako ne može drugo."
+          "tekst": "Jesi smislio? Autić pita. Dobro, ja pitam. On samo curi."
         }
       ],
       "izbor": {
@@ -272,7 +262,7 @@
             },
             {
               "tko": "reika",
-              "tekst": "A gume na kulen. Publika će biti oduševljena. Autić je spreman, javi mi kad si i ti."
+              "tekst": "A gume na kulen. Tko bude vozio iza tebe, stat će na večeru. Autić je spreman, javi mi kad si i ti."
             }
           ]
         },
@@ -286,11 +276,7 @@
             },
             {
               "tko": "reika",
-              "tekst": "Odlično, već se navikavaš na stazu."
-            },
-            {
-              "tko": "reika",
-              "tekst": "Autić je spreman. Javi mi kad ti se prestane vrtjeti."
+              "tekst": "Odlično, već se navikavaš na stazu. Autić je spreman. Javi mi kad garaža stane."
             }
           ]
         },
@@ -317,7 +303,7 @@
           "poslije": [
             {
               "tko": "reika",
-              "tekst": "Polako. Autić ionako ne ide nikamo. To je cijeli problem."
+              "tekst": "Polako. Autić ionako ne ide nikamo. To mu je jedina mana. I gume. I miris."
             }
           ]
         }
@@ -325,7 +311,7 @@
       "rijeseno": [
         {
           "tko": "reika",
-          "tekst": "Gume drže, kočnice drže, kulen je vezan. Jesi li i ti spreman?"
+          "tekst": "Gume drže, kočnice drže, kulen je vezan. Ti si jedini dio bez jamstva. Jesi li spreman?"
         }
       ],
       "obavijest": "Autić je spreman za utrku.\nJavi se Reiki kad želiš na stazu."

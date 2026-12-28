@@ -1,30 +1,34 @@
 {
   "uvod": [
     {
-      "tko": "fen",
-      "tekst": "Gost! Pravi, živi gost!"
+      "tko": "dong",
+      "tekst": "Evo ga, Kineski zid! Treći kotač čeka dolje. On se boji visine."
     },
     {
       "tko": "mate",
-      "tekst": "Dobar dan. Je li ovo ulaz na Kineski zid?"
+      "tekst": "Ovdje nema nikoga. Jesmo li na pravom mjestu?"
     },
     {
-      "tko": "fen",
-      "tekst": "Nije. Ulaz je na kuli 1. Ovo je kula 11, kriva kula."
+      "tko": "dong",
+      "tekst": "Zid je pravi. Kula je kriva. Ovamo se stiže samo greškom, a moje su greške vrlo točne."
     },
     {
       "tko": "mate",
-      "tekst": "A izlaz?"
+      "tekst": "Kako ću onda dalje?"
     },
     {
-      "tko": "fen",
-      "tekst": "Također na kuli 1. Ovamo se dolazi samo greškom. Drugi si ove godine."
+      "tko": "dong",
+      "tekst": "Kroz iduću kulu. Traži čuvaricu Fen, ona ima ključ i stoji na kraju ovog komada zida."
     },
     {
-      "tko": null,
-      "slika": "portret-jozo",
-      "naslov": "Sir Jozo",
-      "tekst": "(Sir Jozo izvadi bilješku iz trokolice. Piše: ne na krivu stranu. Podcrtano je dvaput.)"
+      "tko": "dong",
+      "tekst": "Obradovat će se. Prvi gost ove godine bio sam ja, i to jer sam okretao."
+    }
+  ],
+  "spavac": [
+    {
+      "tko": "mate",
+      "tekst": "Pusti čovjeka, neka spava. Na ovu kulu ionako nitko ne dolazi budan."
     }
   ],
   "mama": {
@@ -34,25 +38,16 @@
         "tekst": "Na Kineskom zidu, mama. Jesam, jaje u čaju. Kulen je čitav."
       },
       {
-        "tko": null,
-        "zvuk": "bicikl",
-        "tekst": "(Iza mamina glasa zazvoni bicikl, a netko viče: \"To se ne računa, vozila si ravno!\")"
+        "tko": "mama",
+        "tekst": "Zid je dugačak. Jesi li uzeo užinu za natrag?"
       },
       {
         "tko": "mate",
-        "tekst": "Mama, tko to viče?"
+        "tekst": "Ima dvadeset tisuća kilometara, mama."
       },
       {
         "tko": "mama",
-        "tekst": "Susjeda. Igramo na karte."
-      },
-      {
-        "tko": "mate",
-        "tekst": "A zvono?"
-      },
-      {
-        "tko": "mama",
-        "tekst": "To je kad netko ima briškulu. Ajde, moram, ostao mi je ključ od cijele ulice!"
+        "tekst": "Onda dvije užine. I ne naslanjaj se, hladan je!"
       }
     ],
     "nacet": [
@@ -65,25 +60,12 @@
         "tekst": "A koliko kraći nego jučer?!"
       },
       {
-        "tko": null,
-        "zvuk": "bicikl",
-        "tekst": "(Iza mamina glasa zazvoni bicikl, a netko viče: \"To se ne računa, vozila si ravno!\")"
-      },
-      {
         "tko": "mate",
-        "tekst": "Mama, tko to viče?"
+        "tekst": "Za jednu kulu."
       },
       {
         "tko": "mama",
-        "tekst": "Susjeda. Igramo na karte."
-      },
-      {
-        "tko": "mate",
-        "tekst": "A zvono?"
-      },
-      {
-        "tko": "mama",
-        "tekst": "To je kad netko ima briškulu. Ajde, moram, ostao mi je ključ od cijele ulice!"
+        "tekst": "Kule se ne jedu, Mate! Pojedi to jaje do kraja!"
       }
     ]
   },
@@ -165,13 +147,13 @@
         },
         {
           "tko": "shi",
-          "tekst": "Samo što se ova vidi i s druge planine."
+          "tekst": "Samo što ovo netko i popravlja."
         }
       ],
       "poslije": [
         {
           "tko": "shi",
-          "tekst": "Jedna opeka nedostaje. Uvijek jedna nedostaje. To me drži na poslu."
+          "tekst": "Jedna opeka nedostaje. Uvijek jedna nedostaje. Sumnjam na onog turista s velikim ruksakom iz 1998."
         }
       ]
     },
@@ -196,7 +178,7 @@
         },
         {
           "tko": "mei",
-          "tekst": "Poslije ručka uzbrdo."
+          "tekst": "Poslije ručka uzbrdo. Da ručak ne pobjegne."
         }
       ],
       "poslije": [
@@ -211,6 +193,24 @@
       "prvi": [
         {
           "tko": "fen",
+          "tekst": "Gost! Pravi, živi gost!"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Dobar dan. Je li ovo ulaz na Kineski zid?"
+        },
+        {
+          "tko": "fen",
+          "tekst": "Nije. Ulaz je na kuli 1. Ovo je kula 11, kriva kula. Drugi si ove godine."
+        },
+        {
+          "tko": null,
+          "slika": "portret-jozo",
+          "naslov": "Sir Jozo",
+          "tekst": "(Sir Jozo izvadi bilješku iz trokolice. Piše: ne na krivu stranu. Podcrtano je dvaput.)"
+        },
+        {
+          "tko": "fen",
           "tekst": "Vrata kule 10 zaključana su od 1998. Zbog propuha."
         },
         {
@@ -219,29 +219,21 @@
         },
         {
           "tko": "fen",
-          "tekst": "Izlaz je na drugom kraju. A zalutali gost ima svoju proceduru."
+          "tekst": "Zalutali gost ima svoju proceduru: knjiga gostiju, razgled, čaj, čaj o razgledu, pa čaj za rastanak."
         },
         {
           "tko": "mate",
-          "tekst": "Kakvu proceduru?"
+          "tekst": "A koliko to traje?"
         },
         {
           "tko": "fen",
-          "tekst": "Knjiga gostiju, razgled, čaj, čaj o razgledu, pa čaj za rastanak. Sve skupa dva dana."
-        },
-        {
-          "tko": "mate",
-          "tekst": "A kraće?"
-        },
-        {
-          "tko": "fen",
-          "tekst": "Kraće ide samo uz jako dobar razlog. Voda je već pristavljena."
+          "tekst": "Dva dana. Kraće ide samo uz jako dobar razlog. A već sam izvadila svečane šalice. Obje."
         }
       ],
       "podsjetnik": [
         {
           "tko": "fen",
-          "tekst": "Prvi čaj je gotov. Drugi se već hladi. Imaš li razlog?"
+          "tekst": "Prvi čaj je gotov. Drugi se hladi. Treći sam popila sama, od sreće. Imaš li razlog?"
         }
       ],
       "izbor": {
@@ -270,7 +262,7 @@
           "poslije": [
             {
               "tko": "fen",
-              "tekst": "Otvaraju se! Nisam ni znala da idu prema van."
+              "tekst": "Otvaraju se! Znači, idu prema van. A ja ih od 1998. guram prema unutra."
             },
             {
               "tko": "mate",

@@ -105,3 +105,10 @@ describe('pohrana', () => {
     expect(procitaj('proba')).toEqual({ a: 1 });
   });
 });
+
+describe('igra spremljena prije nove priče', () => {
+  it('učita se, i kad pamti čamac i razgovore kojih više nema', () => {
+    const stanje = { minute: 1300, novac: 25, energija: 70, kulen: 80, jozoBudio: false, odluke: { tokio: 'B' }, miniIgre: { tokio: 'prolaz' }, suveniri: ['tokio'], mamaPozivi: ['tokio'], obavljeno: ['fuji/camac', 'osaka/camac', 'osaka/yuka'] };
+    expect(provjeriZapis({ verzija: 1, mjesto: 'osaka', gotovaMiniIgra: false, x: 600, stanje })).toEqual({ vrsta: 'igra', mjesto: 'osaka', gotovaMiniIgra: false, x: 600, stanje });
+  });
+});

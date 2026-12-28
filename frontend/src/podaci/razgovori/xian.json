@@ -1,34 +1,34 @@
 {
   "uvod": [
     {
-      "tko": "mate",
-      "tekst": "Ruksak sam spustio samo da slikam ratnike! I nema ga!"
-    },
-    {
-      "tko": "guo",
-      "tekst": "Tiše, molim. Vojska spava."
+      "tko": "bai",
+      "tekst": "Xi'an! Cijelim putem nisam zaspao. Pitajte bilo koga tko je spavao."
     },
     {
       "tko": "mate",
-      "tekst": "Zeleni ruksak! U njemu je kulen!"
+      "tekst": "A gdje mi je ruksak? Zeleni, s kulenom!"
     },
     {
-      "tko": "guo",
-      "tekst": "Kulen... Dakle, tako se zove. Upravo smo ga upisali kao predmet 8001."
+      "tko": "bai",
+      "tekst": "Dao sam ga nosaču iz muzeja. Rekao je da skuplja sve što je staro, tvrdo i dostojanstveno."
     },
     {
       "tko": "mate",
-      "tekst": "To nije predmet, to je kobasica!"
+      "tekst": "Kulen ima šest mjeseci!"
     },
     {
-      "tko": "guo",
-      "tekst": "Stajao je u redu s ratnicima, miran i dostojanstven. Očito je dio nalazišta."
+      "tko": "bai",
+      "tekst": "Drži se starije. Tražite čuvara Guoa, on čuva jamu s ratnicima na kraju grada."
     },
     {
-      "tko": null,
-      "slika": "portret-jozo",
-      "naslov": "Sir Jozo",
-      "tekst": "(Sir Jozo za probu stane mirno. Čuvar ga upiše kao 8002.)"
+      "tko": "bai",
+      "tekst": "I požurite. Što ondje jednom stane u red, stoji dvije tisuće godina."
+    }
+  ],
+  "spavac": [
+    {
+      "tko": "mate",
+      "tekst": "Pusti čovjeka, neka spava. Samo da ga ne upišu kao predmet 8003."
     }
   ],
   "mama": {
@@ -42,25 +42,12 @@
         "tekst": "Lijepo, neka malo vidi kulture."
       },
       {
-        "tko": null,
-        "zvuk": "gong",
-        "tekst": "(Iza mamina glasa zagrmi gong, a netko viče: \"Treći gost ove godine! Stavite vodu za čaj!\")"
-      },
-      {
         "tko": "mate",
-        "tekst": "Mama, kakav je to gong?"
+        "tekst": "Ovdje stoji osam tisuća vojnika od gline, mama. Već dvije tisuće godina."
       },
       {
         "tko": "mama",
-        "tekst": "Poklopac. Ispao mi je iz ruke."
-      },
-      {
-        "tko": "mate",
-        "tekst": "A zašto tako puše?"
-      },
-      {
-        "tko": "mama",
-        "tekst": "Napa. Na najjače. Ajde, moram, izlaz je skroz na drugom kraju!"
+        "tekst": "Dvije tisuće godina na nogama?! I nitko im ništa nije ponudio?!"
       }
     ],
     "nacet": [
@@ -73,25 +60,12 @@
         "tekst": "A gdje je manji?!"
       },
       {
-        "tko": null,
-        "zvuk": "gong",
-        "tekst": "(Iza mamina glasa zagrmi gong, a netko viče: \"Treći gost ove godine! Stavite vodu za čaj!\")"
-      },
-      {
         "tko": "mate",
-        "tekst": "Mama, kakav je to gong?"
+        "tekst": "Probali su ga usput. Čuvaju ga vojnici od gline, mama. Osam tisuća njih."
       },
       {
         "tko": "mama",
-        "tekst": "Poklopac. Ispao mi je iz ruke."
-      },
-      {
-        "tko": "mate",
-        "tekst": "A zašto tako puše?"
-      },
-      {
-        "tko": "mama",
-        "tekst": "Napa. Na najjače. Ajde, moram, izlaz je skroz na drugom kraju!"
+        "tekst": "Osam tisuća?! Pa neće biti ni po kriška!"
       }
     ]
   },
@@ -173,7 +147,11 @@
         },
         {
           "tko": "jin",
-          "tekst": "Pametna žena. Dođi za dasku, pokazat ću ti."
+          "tekst": "I na kojem je?"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Na dvjesto pedeset šestom."
         }
       ],
       "poslije": [
@@ -200,7 +178,7 @@
         },
         {
           "tko": "su",
-          "tekst": "Devet godina. Prošli tjedan je dobio uho."
+          "tekst": "Devet godina. Prošli tjedan je dobio uho. Sad me barem čuje kad uzdišem."
         },
         {
           "tko": "mate",
@@ -223,6 +201,24 @@
       "prvi": [
         {
           "tko": "guo",
+          "tekst": "Tiše, molim. Vojska spava."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Tražim zeleni ruksak! U njemu je kulen!"
+        },
+        {
+          "tko": "guo",
+          "tekst": "Kulen... Dakle, tako se zove. Stajao je u redu s ratnicima, miran i dostojanstven."
+        },
+        {
+          "tko": null,
+          "slika": "portret-jozo",
+          "naslov": "Sir Jozo",
+          "tekst": "(Sir Jozo za probu stane mirno. Čuvar ga upiše kao 8002.)"
+        },
+        {
+          "tko": "guo",
           "tekst": "Predmet 8001: duguljast, čvrst, star barem dvije tisuće godina."
         },
         {
@@ -231,7 +227,7 @@
         },
         {
           "tko": "guo",
-          "tekst": "Tradicionalna izrada, dakle. To samo potvrđuje moju teoriju."
+          "tekst": "Na čavlu? Zapisujem: vjerojatno plemić."
         },
         {
           "tko": "mate",
@@ -239,7 +235,7 @@
         },
         {
           "tko": "guo",
-          "tekst": "Za povrat treba dokaz da nije iz jame. Čaj? Dok se dokazi skupljaju, popijem čajnik. Prošli put sedam."
+          "tekst": "Za povrat treba dokaz da nije iz jame. Čaj? Dok se skupe dokazi, popijem čajnik. Prošli put sedam."
         }
       ],
       "podsjetnik": [
@@ -317,7 +313,7 @@
       "rijeseno": [
         {
           "tko": "guo",
-          "tekst": "U jamama štedimo struju, pa ti dajem lampu. Kad ga nađeš, selimo u iduću jamu. Ima ih pet. Spreman?"
+          "tekst": "U jamama štedimo struju, pa ti dajem lampu. Kad ga nađeš, selimo u iduću jamu. Ima ih pet. O šestoj ne govorimo. Spreman?"
         }
       ],
       "obavijest": "Kulen je službeno opet tvoj.\nJavi se čuvaru Guu kad si spreman za jame."

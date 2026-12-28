@@ -1,7 +1,7 @@
 import podaci from '../podaci/zavrseci.json';
 import mjesta from '../podaci/mjesta.json';
 import pravila from '../podaci/pravila.json';
-import { MJESTA } from './mjesta';
+import { MJESTA, type ImeMjesta } from './mjesta';
 import type { Kraj } from './melodija';
 import type { Stanje } from './pravila';
 import type { ImeLika, Redak } from './razgovori';
@@ -29,11 +29,21 @@ export interface Predmet {
   skriveno?: boolean;
 }
 
+/** Gospodin s novinama: spava na svojoj podlozi, a kad se probudi, stoji pokraj nje. */
+export interface Gospodin {
+  slika: string;
+  /** Sredina podloge. */
+  x: number;
+  y: number;
+  budan?: boolean;
+}
+
 /** Tko i što se vidi u jednom prizoru bez hodanja. */
 export interface PodaciPozornice {
   /** Noć uz sve upaljene lampe svjetlija je od obične; bez ovoga je svjetlo neutralno. */
   svjetlo?: 'svecano';
-  glazba: Kraj;
+  /** Bez melodije (null) prizor teče u tišini. */
+  glazba: Kraj | null;
   /** Koliko je sati, npr. "10.2. 13:00"; brod je tada već isplovio, pa se rok ne piše. */
   sat: string;
   /** Slike preko cijelog ekrana, od najudaljenije. */
@@ -41,6 +51,7 @@ export interface PodaciPozornice {
   predmeti: Predmet[];
   /** Predmeti ispred likova, npr. stol. */
   ispred?: Predmet[];
+  gospodin?: Gospodin;
   mate: Polozaj;
   jozo: Polozaj;
   /** Kulen je na stolu ili na kotačima, pa ne viri iz ruksaka. */
@@ -55,6 +66,16 @@ export interface DioPrice {
   odlazi?: { lik: ImeLika; x: number };
   /** Predmet otklizi na drugo mjesto; razgovor ga ne čeka ako to ne piše. */
   klizi?: { slika: string; x: number; y?: number; od?: number; trajanje: number; zvuk?: Zvuk; cekaj?: boolean };
+  /** Predmet promijeni kadar, npr. čamac iz kojeg je netko izašao. */
+  kadar?: { slika: string; kadar: number };
+  /** Gospodin s novinama se probudi ili opet zaspi. */
+  gospodin?: 'budan' | 'spava';
+  /** Glazba stane usred takta ili krene ispočetka. */
+  glazba?: Kraj | null;
+  /** Mate sjedne na pod. */
+  sjedni?: boolean;
+  /** Koliko milisekundi nitko ništa ne kaže. */
+  stanka?: number;
   /** Netko uđe na pozornicu i stane na zadano mjesto. */
   ulazi?: { lik: ImeLika; x: number; od?: number; y?: number };
   /** Prije nego što itko išta kaže, nebo iznad Rive dobije svoje. */
@@ -73,6 +94,13 @@ export interface Prizor {
   dijelovi: DioPrice[];
 }
 
+/** Kratak povrat: nekoliko mjesta s puta, jedno za drugim. */
+export interface Povrat {
+  povrat: { mjesto: ImeMjesta; opis: string; kisa?: boolean; /** Mate prolazi na prstima umjesto da stoji. */ prstima?: boolean }[];
+}
+
+export type Korak = Prizor | Povrat;
+
 export interface Zavrsetak {
   id: string;
   naziv: string;
@@ -85,11 +113,30 @@ export interface Zavrsetak {
 }
 
 export const zavrseci = podaci.zavrseci as Zavrsetak[];
+interface Strana {
+  pozornica: PodaciPozornice;
+  gospodin: Gospodin;
+  dijelovi: DioPrice[];
+  /** Tko gdje stoji nakon povrata. */
+  poslije: Partial<PodaciPozornice>;
+}
+
 /**
- * Prvi obrat. Tko stigne na vrijeme, na brodu sazna tko ga vozi i tko je u susjednoj kabini.
- * Tko zakasni, mamu sretne na molu, a po njega se kapetan vrati na kraju završetka.
+ * Zadnji prizori prije završetka. Počnu na palubi, a tko zakasni, na praznom molu;
+ * od trenutka kad se gospodin probudi, priča je svima ista.
  */
-export const obrat = (stigao: boolean): Prizor[] => podaci[stigao ? 'stigao' : 'kasno'] as Prizor[];
+export function obrat(stigao: boolean): Korak[] {
+  const { otkrice, putem, pitanje, sapat, kraj } = podaci.obrat as unknown as Record<'otkrice' | 'pitanje' | 'kraj', DioPrice[]> & Record<'putem' | 'sapat', Povrat['povrat']>;
+  const { pozornica, gospodin, dijelovi, poslije } = podaci.obrat[stigao ? 'stigao' : 'kasno'] as unknown as Strana;
+  const nakon: PodaciPozornice = { ...pozornica, ...poslije, glazba: null, gospodin: { ...gospodin, budan: true } };
+  return [
+    { pozornica: { ...pozornica, gospodin }, dijelovi: [...dijelovi, ...otkrice] },
+    { povrat: putem },
+    { pozornica: nakon, dijelovi: pitanje },
+    { povrat: sapat },
+    { pozornica: nakon, dijelovi: kraj },
+  ];
+}
 
 /** Mama zove u svakom mjestu osim u Hong Kongu. */
 const zove = (mjesto: string): boolean => !pravila.bezMaminaPoziva.includes(mjesto);

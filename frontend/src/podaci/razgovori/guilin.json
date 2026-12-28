@@ -1,51 +1,38 @@
 {
   "uvod": [
     {
-      "tko": null,
-      "zvuk": "mobitel",
-      "tekst": "(Stigla je poruka s broda: Zbog tajfuna polazak kasni dva sata. Krećemo 10. siječnja u 21 sat.)"
+      "tko": "gao",
+      "tekst": "Guilin! Zaspao sam samo u lijevim zavojima."
+    },
+    {
+      "tko": "mate",
+      "tekst": "Vi ste spavali?!"
+    },
+    {
+      "tko": "gao",
+      "tekst": "Zato su desni ispali onako lijepo."
+    },
+    {
+      "tko": "gao",
+      "tekst": "Javili su na radiju: zbog tajfuna brod iz Hong Konga kasni dva sata. Kreće 10. siječnja u 21 sat."
     },
     {
       "tko": "mate",
       "tekst": "Još dva sata! Prvo jedan u Šangaju, a sad i dva. Ja samo osvajam!"
     },
     {
-      "tko": "chen",
-      "tekst": "Ti si onaj s vozilom? Došao si u pravi čas. Puklo mi je kormilo."
+      "tko": "gao",
+      "tekst": "Do kolodvora se ide rijekom. Traži ribara Chena i njegovu splav, na kraju obale."
     },
     {
-      "tko": "mate",
-      "tekst": "Ja trebam na kolodvor. Rekli su da je s druge strane."
-    },
-    {
-      "tko": "chen",
-      "tekst": "S druge strane rijeke, niz brzake. Most je lijep, ali je nacrtan."
-    },
-    {
-      "tko": "chen",
-      "tekst": "Mogu te prevesti. Ali za splav trebam nešto dugo, čvrsto i obrađeno na dimu."
-    },
-    {
-      "tko": null,
-      "slika": "portret-jozo",
-      "naslov": "Sir Jozo",
-      "tekst": "(Sir Jozo i kormoran gledaju se već minutu. Nitko nije trepnuo.)"
+      "tko": "gao",
+      "tekst": "Splav nema kormilo. Ali nema ni zavoja koji sam ja prespavao."
     }
   ],
-  "camac": [
+  "spavac": [
     {
       "tko": "mate",
-      "tekst": "Eno ga opet! Isti čamac, ista kapa, isto maše!"
-    },
-    {
-      "tko": "mate",
-      "tekst": "I viče nešto... \"Sve po voznom redu\"? Čudan pozdrav za rijeku."
-    },
-    {
-      "tko": null,
-      "slika": "portret-jozo",
-      "naslov": "Sir Jozo",
-      "tekst": "(Sir Jozo otvori kljun, prvi put na cijelom putu. Pa ga polako zatvori.)"
+      "tekst": "Pusti čovjeka, neka spava. Rijeka ide sama, može i on."
     }
   ],
   "mama": {
@@ -59,25 +46,20 @@
         "tekst": "Neka ne ide odmah nakon jela!"
       },
       {
-        "tko": null,
-        "zvuk": "zvakanje",
-        "tekst": "(Iza mamina glasa nešto veliko zadovoljno žvače, a ženski glas šapće: \"Samo je pustite, gospođo. Ona tako grli.\")"
-      },
-      {
         "tko": "mate",
-        "tekst": "Mama, tko to žvače?"
+        "tekst": "Idemo splavom, mama. Kulen je kormilo."
       },
       {
         "tko": "mama",
-        "tekst": "Ja. Blitvu."
+        "tekst": "Splavom?! A gdje se na splavi jede?"
       },
       {
         "tko": "mate",
-        "tekst": "A tko te grli?"
+        "tekst": "Na sredini."
       },
       {
         "tko": "mama",
-        "tekst": "Kaput. Uzak mi je. Ajde, moram, ne mogu je... ga skinuti!"
+        "tekst": "Dobro. Rub je ionako za tanjure!"
       }
     ],
     "nacet": [
@@ -90,25 +72,12 @@
         "tekst": "Neka ne ide odmah nakon jela!"
       },
       {
-        "tko": null,
-        "zvuk": "zvakanje",
-        "tekst": "(Iza mamina glasa nešto veliko zadovoljno žvače, a ženski glas šapće: \"Samo je pustite, gospođo. Ona tako grli.\")"
-      },
-      {
         "tko": "mate",
-        "tekst": "Mama, tko to žvače?"
+        "tekst": "Nije on jeo, mama. Njega su jeli."
       },
       {
         "tko": "mama",
-        "tekst": "Ja. Blitvu."
-      },
-      {
-        "tko": "mate",
-        "tekst": "A tko te grli?"
-      },
-      {
-        "tko": "mama",
-        "tekst": "Kaput. Uzak mi je. Ajde, moram, ne mogu je... ga skinuti!"
+        "tekst": "Onda neka oni čekaju sat vremena! I ne naginji se!"
       }
     ]
   },
@@ -135,7 +104,7 @@
           "tko": null,
           "slika": "suvenir-guilin",
           "naslov": "Suvenir: svitak s planinama",
-          "tekst": "Luo je naslikao rijeku točno onakvu kakva je bila to jutro. U kutu, sasvim malen, netko iz čamca veselo maše."
+          "tekst": "Luo je naslikao rijeku točno onakvu kakva je bila to jutro. U kutu je sasvim mala mrlja. To je Mate."
         }
       ]
     }
@@ -160,7 +129,7 @@
         "tko": null,
         "slika": "portret-jozo",
         "naslov": "Sir Jozo",
-        "tekst": "(Sir Jozo sjedne u sredinu splavi. Kormoran sjedne pokraj njega. Šute.)"
+        "tekst": "(Sir Jozo sjedne u sredinu splavi. Kormoran sjedne pokraj njega. Jedan od njih je kapetan, i obojica to znaju.)"
       }
     ]
   },
@@ -190,7 +159,7 @@
         },
         {
           "tko": "yan",
-          "tekst": "Jedna je još slobodna."
+          "tekst": "Jedna je još slobodna. Kako se ono zoveš?"
         }
       ],
       "poslije": [
@@ -217,15 +186,15 @@
         },
         {
           "tko": "luo",
-          "tekst": "Magla. Stalno se miče i nikad nije zadovoljna."
+          "tekst": "Magla. Stalno se miče i nikad nije zadovoljna kako je ispala."
         },
         {
           "tko": "mate",
-          "tekst": "A tko je ovaj mali u čamcu?"
+          "tekst": "A što je ova mrlja u kutu?"
         },
         {
           "tko": "luo",
-          "tekst": "Ne znam. Prođe i maše, pa sam ga pustio na sliku. Kaže da je inače na većem."
+          "tekst": "To ste vi. Stali ste mi pred planinu, a ona je bila naručena."
         }
       ],
       "poslije": [
@@ -238,6 +207,28 @@
     "chen": {
       "uputa": "Razgovaraj s ribarom Chenom",
       "prvi": [
+        {
+          "tko": "chen",
+          "tekst": "Ti si onaj s vozilom? Došao si u pravi čas. Puklo mi je kormilo."
+        },
+        {
+          "tko": "mate",
+          "tekst": "Ja trebam na kolodvor. Rekli su da je s druge strane."
+        },
+        {
+          "tko": "chen",
+          "tekst": "S druge strane rijeke, niz brzake. Most je lijep, ali je nacrtan."
+        },
+        {
+          "tko": "chen",
+          "tekst": "Mogu te prevesti. Ali za splav trebam nešto dugo, čvrsto i obrađeno na dimu."
+        },
+        {
+          "tko": null,
+          "slika": "portret-jozo",
+          "naslov": "Sir Jozo",
+          "tekst": "(Sir Jozo i kormoran gledaju se već minutu. Nitko nije trepnuo.)"
+        },
         {
           "tko": "chen",
           "tekst": "Staro kormilo je trajalo četrdeset godina. Onda je naišao turist s idejom."
@@ -303,7 +294,7 @@
             },
             {
               "tko": "chen",
-              "tekst": "Polako. Riba ga je htjela vratiti kući. Javi mi kad si spreman za vodu."
+              "tekst": "Polako. Riba je stalno skretala prema kući. Javi mi kad si spreman za vodu."
             }
           ]
         },
@@ -330,7 +321,7 @@
           "poslije": [
             {
               "tko": "chen",
-              "tekst": "Samo razmisli. Rijeka je čekala i dulje, i to na tišem mjestu."
+              "tekst": "Samo razmisli. Rijeka je čekala i dulje. Kormoran nije."
             }
           ]
         }
@@ -338,7 +329,7 @@
       "rijeseno": [
         {
           "tko": "chen",
-          "tekst": "Kulen je na svom mjestu i drži smjer. Do kolodvora ima nekoliko stijena i dva brzaka. Spreman?"
+          "tekst": "Kulen je na svom mjestu i drži smjer. Do kolodvora su dva brzaka i nekoliko stijena koje se vole družiti. Spreman?"
         }
       ],
       "obavijest": "Kulen je sada kormilo.\nJavi se ribaru Chenu kad si spreman za splav."

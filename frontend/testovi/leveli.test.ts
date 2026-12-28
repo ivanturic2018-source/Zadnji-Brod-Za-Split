@@ -80,7 +80,10 @@ describe('gotovi leveli', () => {
         expect(preduga(razgovor.obavijest, 250)).toEqual([]);
       }
       expect(preduga(t.polazak.zaglavlje, PLOCA)).toEqual([]);
+      for (const l of Object.values(t.likovi)) if ('izbor' in l!) expect(preduga(l.izbor.zaglavlje, 252)).toEqual([]);
     }
+    // Kad nečega nema dovoljno, to piše umjesto naslova, u jednom retku.
+    for (const poruka of Object.values(opciTekstovi.nedostaje)) expect(preduga(poruka, 252)).toEqual([]);
     for (const [ime, { pitanje, odgovori, dolazak, dijelovi }] of Object.entries(voznje) as [string, Voznja][]) {
       expect(preduga(pitanje, PLOCA), ime).toEqual([]);
       expect(preduga(dolazak, 300), ime).toEqual([]);
@@ -126,8 +129,9 @@ describe('gotovi leveli', () => {
 });
 
 describe('uvodna priča', () => {
-  it('pet kadrova, sa zadnjim "Tvoj cilj", i igra kreće u 9:00', () => {
-    expect(uvod.kadrovi.length + 1).toBe(5);
+  it('osam dijelova (utrka su tri slike), zadnji je "Tvoj cilj", i igra kreće u 9:00', () => {
+    expect(uvod.kadrovi.length + 1).toBe(8 + 2);
+    expect(uvod.kadrovi[0]).toMatchObject({ crno: true, tekst: 'Trebalo je trajati tri dana.' });
     expect(uvod.cilj.naslov).toBe('Tvoj cilj');
     expect(danISat(0)).toBe(`8.1. ${uvod.polazak}`);
   });
@@ -140,7 +144,7 @@ describe('uvodna priča', () => {
   });
 
   it('tekst stane na ploču', () => {
-    for (const { tekst } of uvod.kadrovi) expect(sirinaTeksta(tekst), tekst).toBeLessThan(3 * 240 - 60);
+    for (const { tekst } of uvod.kadrovi) expect(tekst.split('\n').reduce((redova, r) => redova + Math.ceil((sirinaTeksta(r) + 20) / 235), 0), tekst).toBeLessThanOrEqual(3);
     const [dan, sat] = danISat(pravila.rok, KRAJ_PUTA).split(' ');
     for (const { tekst } of uvod.cilj.stavke) expect(preduga(popuni(tekst, { novac: 20, dan, sat }), 132)).toEqual([]);
   });

@@ -1,6 +1,5 @@
 import type Phaser from 'phaser';
 import { OSNOVNE, SVJETLO } from '../grafika/palete';
-import type { VrstaVozila } from '../grafika/Vozilo';
 import mjestaJson from '../podaci/mjesta.json';
 import { SIRINA, manjePokreta } from './ekran';
 import { MJESTA, type ImeMjesta } from './mjesta';
@@ -38,14 +37,14 @@ export interface PodaciMjesta {
   tocke: { hrana: number; posao: number; posaoSlika?: string; suvenir: number };
   /** Nema ga u Hong Kongu: ondje mama ne zove. */
   mamaZoveX?: number;
-  /** Kad Mate prvi put prođe ovu točku, u daljini prođe mali čamac; isti ga prati na četiri mjesta. */
-  camacX?: number;
-  /** Dno čamca i sloj iza kojega prolazi, npr. tlo s ogradom; čamac je uvijek na vodi. */
-  camac?: { y: number; iza: string };
+  /** Sredina mjesta na kojem spava gospodin s novinama. */
+  spavac: number;
   /** Kulena nema u ruksaku, npr. dok trči po gradu. */
   bezKulena?: boolean;
   jozo: Polozaj;
-  /** Lik koji u uvodu govori, a zatim odjuri udesno i više ga nema. */
+  /** Tko je Matu dovezao: jedini govori pri dolasku, a zatim ode. */
+  vozac: string;
+  /** Lik koji pri dolasku šuti, a nakon razgovora s vozačem odjuri udesno i više ga nema. */
   odlazi?: { lik: string; x: number };
   /** U uvodu se kulen otkotrlja odavde, a Mate dotrči prekasno. */
   bijeg?: number;
@@ -59,8 +58,6 @@ export interface PodaciMjesta {
   lokve?: number[][];
   /** Predmeti kojih više nema kad je glavni problem riješen. */
   sakrijKadRijeseno?: string[];
-  /** Vozilo kojim je Mate stigao i koje nakon uvoda odlazi; tko dođe pješice, nema ga. */
-  dolazak?: Polozaj & { vozilo: VrstaVozila };
   /** Ispod upute ide tamna podloga, jer se na pijesku ili preko crta na cesti ne bi vidjela. */
   svijetloTlo?: boolean;
   /** Stoji dok igrač ne krene; na mobitelu, ako postoji, ona za gumbe na ekranu. */
@@ -147,13 +144,6 @@ export class Prizor {
     this.slike.push(slika);
     slika.setTint(SVJETLO[this.doba]);
     return slika;
-  }
-
-  /** Kao dodaj, ali slika prolazi iza zadanog sloja, npr. po rijeci iza ograde; bez sloja iza svih predmeta. */
-  dodajIza(slika: Phaser.GameObjects.Sprite, sloj = ''): Phaser.GameObjects.Sprite {
-    const ispred = this.slojevi.get(sloj) ?? this.prviPredmet;
-    if (ispred) this.scena.children.moveBelow(slika as never, ispred as never);
-    return this.dodaj(slika);
   }
 
   get svjetlo(): number {

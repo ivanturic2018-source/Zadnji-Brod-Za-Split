@@ -79,8 +79,8 @@ export interface TekstoviMjesta {
   uvod: Redak[];
   /** Što se kaže kad Mate zaustavi prolaznika. */
   susreti?: Partial<Record<ImeLika, Redak[]>>;
-  /** Što Mate kaže kad mu netko mahne iz malog čamca. */
-  camac?: Redak[];
+  /** Što Mate kaže kad naiđe na gospodina koji spava. */
+  spavac: Redak[];
   /** Matin odgovor mami, ovisno o tome je li kulen još čitav. */
   mama?: Record<'citav' | 'nacet', Redak[]> & { /** Umjesto uobičajenog maminog pitanja. */ pitanje?: Redak };
   tocke: { hrana: Usputno; posao: Usputno; suvenir: { uputa: string; poslije: Redak[] } };
@@ -95,6 +95,7 @@ export const opciTekstovi = opcenito as {
   san: Record<'jozo' | 'prespavao', Redak[]>;
   mama: { zaglavlje: string; javiSe: string; neJaviSe: string; pitanje: Redak; propusteno: Redak[] };
   polazak: { ostani: string };
+  spavac: { uputa: string };
 };
 
 /** Razgovori gotovih mjesta; puni se korak po korak. */

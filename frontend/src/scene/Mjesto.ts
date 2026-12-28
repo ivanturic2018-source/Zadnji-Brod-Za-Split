@@ -2,8 +2,6 @@ import Phaser from 'phaser';
 import { napisi } from '../grafika/font';
 import { uskladiKulen } from '../grafika/likovi';
 import { OSNOVNE } from '../grafika/palete';
-import { napraviVozilo } from '../grafika/napraviVozilo';
-import type { Vozilo } from '../grafika/Vozilo';
 import { kljucMiniIgre, type ImeMiniIgre } from '../miniigre/MiniIgra';
 import dvor from '../podaci/dvor.json';
 import tekstoviPoslova from '../podaci/poslovi.json';
@@ -18,7 +16,7 @@ import { Snijeg } from '../sucelje/Snijeg';
 import { TrakaStanja } from '../sucelje/TrakaStanja';
 import { cekaj, Zatamnjenje } from '../sucelje/Zatamnjenje';
 import { igraSeDodirom, pokaziGumbe, prikazaniGumbi } from '../sustavi/dodir';
-import { SIRINA, VISINA } from '../sustavi/ekran';
+import { manjePokreta, SIRINA, VISINA } from '../sustavi/ekran';
 import { Kontrole } from '../sustavi/kontrole';
 import { Prizor, podaciMjesta, type ImeMjesta, type PodaciMjesta } from '../sustavi/mjesto';
 import { postavke } from '../sustavi/postavke';
@@ -50,6 +48,8 @@ const DOSEG = 22;
 /** Sredina pravog ratnika u Xi'anu, na kraju grada. */
 const PRAVI_X = 1153;
 const RAZMAK_U_RAZGOVORU = 14;
+/** Vozač stoji ovoliko iza Mate, prema rubu s kojeg su došli. */
+const RAZMAK_VOZACA = 30;
 /** Koliko snijeg ide ukoso ondje gdje puše, u pikselima u sekundi. */
 const VJETAR_U_MJESTU = 46;
 /** Uputa pri dnu ekrana; na mobitelu je pomaknuta, da je ne prekriju gumbi za hodanje. */
@@ -103,8 +103,8 @@ export class Mjesto extends Phaser.Scene {
   private uvod?: { kulen: Phaser.GameObjects.Sprite; brzina: number; stao: boolean };
   /** Mate odlazi u mini igru, pa mu se kontrola više ne vraća. */
   private odlazi = false;
-  /** Vozilo kojim je Mate stigao, dok ne ode s ekrana. */
-  private dostava?: Vozilo;
+  /** Tko je Matu dovezao, dok ne ode s ekrana. */
+  private vozac?: { lik: ImeLika; slika: Phaser.GameObjects.Sprite };
   /** Lik iz uvoda koji zatim odjuri, dok ne ode s ekrana. */
   private bjegunac?: { lik: ImeLika; slika: Phaser.GameObjects.Sprite };
   /** Kratka igra dok Mate radi sitan posao. */
@@ -130,7 +130,7 @@ export class Mjesto extends Phaser.Scene {
     this.hodao = 0;
     this.uvod = undefined;
     this.odlazi = false;
-    this.dostava = undefined;
+    this.vozac = undefined;
     this.bjegunac = undefined;
     this.posao = undefined;
     glazbaMjesta(ime);
@@ -147,6 +147,7 @@ export class Mjesto extends Phaser.Scene {
       if (doKoljena) slika.setCrop(0, 0, 16, 19);
       return { lik: lik as ImeLika, slika, okrenutOd };
     });
+    this.dodajSpavaca();
     this.dodajSuvenir();
     if (igra.obavljeno(ime, 'posao')) this.prizor.sakrij(this.mjesto.tocke.posaoSlika);
     if (ime in igra.sada.odluke) this.prizor.sakrij(...(this.mjesto.sakrijKadRijeseno ?? []));
@@ -162,6 +163,7 @@ export class Mjesto extends Phaser.Scene {
     this.odraz = lokve
       ? this.add.image(0, tlo + 5, 'mate').setOrigin(0.5, 0).setFlipY(true).setAlpha(0.4).setTint(0x9fb6d0).setDepth(1)
       : undefined;
+    if (nastavak === undefined) this.dodajVozaca();
     this.dodajSucelje(!uvod);
 
     if (uvod && bijeg !== undefined) {
@@ -171,8 +173,7 @@ export class Mjesto extends Phaser.Scene {
       this.mate.play('mate-trci');
     } else {
       this.mate.play('mate-stoji');
-      // U Tokiju je dolazak bijeg kulena, pa uvoda bez njega nema.
-      if (bijeg === undefined && nastavak === undefined) void this.zauzmi(() => this.stigni());
+      if (nastavak === undefined) void this.zauzmi(() => this.stigni());
     }
   }
 
@@ -186,7 +187,6 @@ export class Mjesto extends Phaser.Scene {
     else if (this.zauzet) this.vodiRazgovor(dt);
     else this.hodaj(dt);
 
-    this.dostava?.osvjezi(dt);
     this.oborine?.osvjezi(dt);
     this.postaviMatu();
     for (const { slika, okrenutOd } of this.osobe) slika.setFlipX(this.x < slika.x !== okrenutOd);
@@ -199,6 +199,13 @@ export class Mjesto extends Phaser.Scene {
     const { jozo } = this.mjesto;
     this.jozo = this.prizor.dodaj(this.add.sprite(jozo.x, jozo.y, 'jozo', 0).setOrigin(0.5, 1));
     this.time.addEvent({ delay: 2900, loop: true, callback: () => this.trepniJozo() });
+  }
+
+  /** Iza svih likova i iza Mate, da nikome ne smeta. */
+  private dodajSpavaca(): void {
+    const { spavac, tlo } = this.mjesto;
+    const slika = this.prizor.dodaj(this.add.sprite(spavac, tlo - 2, `spavac-${this.ime}`).setOrigin(0.5, 1).setDepth(tlo - 2));
+    if (!manjePokreta()) slika.play(`spavac-${this.ime}-dise`);
   }
 
   /** Suvenir je skriven: vidi se samo povremeni odsjaj. */
@@ -244,10 +251,6 @@ export class Mjesto extends Phaser.Scene {
 
     if (this.x >= (this.mjesto.mamaZoveX ?? Infinity) && !igra.obavljeno(this.ime, 'mama')) {
       void this.zauzmi(() => this.mamaZove());
-      return;
-    }
-    if (this.x >= (this.mjesto.camacX ?? Infinity) && !igra.obavljeno(this.ime, 'camac')) {
-      void this.zauzmi(() => this.camacProlazi());
       return;
     }
     const susret = this.mjesto.susreti?.find(({ lik, x, odX }) => this.x >= odX && this.x <= x && !igra.obavljeno(this.ime, lik));
@@ -328,6 +331,7 @@ export class Mjesto extends Phaser.Scene {
         radnja: () => this.uzmiSuvenir(),
       });
     }
+    mete.push({ x: this.mjesto.spavac, vrh: tlo - 46, uputa: opciTekstovi.spavac.uputa, cijena: '', radnja: () => this.razgovor.prikazi(this.tekstovi.spavac) });
     if (this.ime === RATNIK) {
       mete.push({ x: PRAVI_X, vrh: tlo - 47, uputa: dvor.ratnik.uputa, cijena: '', radnja: () => this.nakloniSe() });
     }
@@ -591,38 +595,48 @@ export class Mjesto extends Phaser.Scene {
 
   /** Vodoravni položaj lika na ekranu, ako je u ovom mjestu. */
   private naEkranu(tko: ImeLika): number | undefined {
-    const uVozilu = tko === 'mate' ? undefined : this.dostava?.gdje(tko);
-    if (uVozilu !== undefined) return uVozilu;
-    if (this.bjegunac?.lik === tko) return this.bjegunac.slika.x - this.cameras.main.scrollX;
-    const x = tko === 'mate' ? this.mate.x : this.osobe.find((o) => o.lik === tko && o.slika.visible)?.slika.x;
+    const prolazni = [this.vozac, this.bjegunac].find((o) => o?.lik === tko);
+    const x = tko === 'mate' ? this.mate.x : prolazni ? prolazni.slika.x : this.osobe.find((o) => o.lik === tko && o.slika.visible)?.slika.x;
     return x === undefined ? undefined : x - this.cameras.main.scrollX;
   }
 
   /* ---------- Dolazak i polazak ---------- */
 
-  /** Uvod u mjesto: pozdrav s vozačem, koji zatim ode dalje, ili s onima koji već čekaju. */
+  /** Dolazak: govori samo onaj tko je Matu dovezao; svi ostali čekaju da im Mate priđe. */
   private async stigni(): Promise<void> {
-    const { dolazak, odlazi } = this.mjesto;
+    const { odlazi } = this.mjesto;
     if (odlazi) {
       const { tlo } = this.mjesto;
       const slika = this.prizor.dodaj(this.add.sprite(odlazi.x, tlo - 1, `lik-${odlazi.lik}`).setOrigin(0.5, 1).setDepth(tlo - 1).setFlipX(true)).play(`${odlazi.lik}-stoji`);
       this.bjegunac = { lik: odlazi.lik as ImeLika, slika };
     }
-    const vozilo = dolazak && napraviVozilo(this, dolazak.vozilo, dolazak.x, dolazak.y, this.prizor.svjetlo).setDepth(dolazak.y).bezPutnika();
-    this.dostava = vozilo;
     await cekaj(this, 700);
-    await this.razgovor.prikazi(this.tekstovi.uvod);
+    await this.pricajSVozacem();
     if (this.ime === PORUKA_O_ROKU[0]) igra.zabiljezi(...PORUKA_O_ROKU);
     this.otrci();
-    if (!vozilo) return;
+  }
+
+  private dodajVozaca(): void {
+    const { vozac: lik, pocetakX, tlo } = this.mjesto;
+    const slika = this.prizor.dodaj(this.add.sprite(pocetakX - RAZMAK_VOZACA, tlo - 1, `lik-${lik}`).setOrigin(0.5, 1).setDepth(tlo - 1)).play(`${lik}-stoji`);
+    this.vozac = { lik: lik as ImeLika, slika };
+  }
+
+  /** Vozač kaže koga tražiti i gdje, pa ode odakle je došao. */
+  private async pricajSVozacem(): Promise<void> {
+    this.mate.setFlipX(true);
+    await this.razgovor.prikazi(this.tekstovi.uvod);
+    this.mate.setFlipX(false);
+    if (!this.vozac) return;
+    const { lik, slika } = this.vozac;
+    slika.setFlipX(true).play({ key: `${lik}-trci`, frameRate: 6 });
     this.tweens.add({
-      targets: vozilo,
-      x: vozilo.x + SIRINA * 1.5,
-      duration: 6500,
-      ease: 'Quad.easeIn',
+      targets: slika,
+      x: -14,
+      duration: 1700,
       onComplete: () => {
-        this.dostava = undefined;
-        vozilo.destroy();
+        this.vozac = undefined;
+        slika.setVisible(false);
       },
     });
   }
@@ -649,19 +663,6 @@ export class Mjesto extends Phaser.Scene {
     this.osobe.forEach(({ slika }, i) => {
       if (this.mjesto.likovi[i]?.tekKadRijeseno) slika.setVisible(vidljive);
     });
-  }
-
-  /** Isti čamac prati Matu cijelim putem, a on ga nijednom ne prepozna. */
-  private async camacProlazi(): Promise<void> {
-    igra.zabiljezi(this.ime, 'camac');
-    const { y = 134, iza } = this.mjesto.camac ?? {};
-    const camac = this.prizor.dodajIza(this.add.sprite(-44, y, 'mali-camac').setOrigin(0, 1).setScrollFactor(0), iza);
-    camac.play('camac-mase');
-    sviraj('camac');
-    this.tweens.add({ targets: camac, x: SIRINA + 10, duration: 9000, onComplete: () => camac.setVisible(false) });
-    // Prvo ga se mora vidjeti, tek onda se o njemu priča.
-    await cekaj(this, 3200);
-    await this.razgovor.prikazi(this.tekstovi.camac ?? []);
   }
 
   /** Prolaznik kojeg Mate sam zaustavi. */
@@ -712,7 +713,7 @@ export class Mjesto extends Phaser.Scene {
       this.x = cilj;
       this.uvod = undefined;
       this.kontrole.otpusti();
-      void this.zauzmi(() => this.razgovor.prikazi(this.tekstovi.uvod));
+      void this.zauzmi(() => this.pricajSVozacem());
     }
   }
 

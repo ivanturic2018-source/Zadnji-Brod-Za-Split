@@ -7,3 +7,5 @@ dist/
 *.db
 # Komentari igrača nisu javni, a repozitorij jest.
 feedback/komentari.txt
+# Bilješke i zahtjevi otkrivaju kraj priče.
+spisi_o_igri/

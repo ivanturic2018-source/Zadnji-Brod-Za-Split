@@ -1,34 +1,38 @@
 {
   "uvod": [
     {
-      "tko": "mate",
-      "tekst": "Samo sam ga na sekundu spustio na klupu! Gdje mi je kulen?"
-    },
-    {
-      "tko": "ping",
-      "tekst": "Psssst!"
+      "tko": "bai",
+      "tekst": "Chengdu! Opet ja. I dalje budan. Sve je to volja, i budilnik u lijevoj cipeli."
     },
     {
       "tko": "mate",
-      "tekst": "(šapatom) Gdje mi je kulen?"
+      "tekst": "Samo sam na sekundu spustio kulen na klupu! Gdje je?"
     },
     {
-      "tko": "ping",
-      "tekst": "(šapatom) Zagrlila ga je panda Knedla. I zaspala."
+      "tko": "bai",
+      "tekst": "Zagrlila ga je panda Knedla i zaspala. Priznajem, malo sam joj zavidio."
     },
     {
       "tko": "mate",
       "tekst": "Pa probudite je!"
     },
     {
-      "tko": "ping",
-      "tekst": "Pandu koja spava ne budi nitko. To je u ovom gradu jedino pravilo."
+      "tko": "bai",
+      "tekst": "Pandu koja spava ovdje ne budi nitko. Tražite njegovateljicu Ping, na kraju parka. I šapćite."
     },
     {
-      "tko": null,
-      "slika": "portret-jozo",
-      "naslov": "Sir Jozo",
-      "tekst": "(Sir Jozo prijeđe na vrhove prstiju. Čuje se jednako.)"
+      "tko": "mate",
+      "tekst": "(šapatom) Hvala."
+    },
+    {
+      "tko": "bai",
+      "tekst": "(šapatom) Nema na čemu. Vlaku sam već rekao da trubi na prstima."
+    }
+  ],
+  "spavac": [
+    {
+      "tko": "mate",
+      "tekst": "(šapatom) Pusti čovjeka, neka spava. Ne znam tko tu koga grli."
     }
   ],
   "mama": {
@@ -42,24 +46,20 @@
         "tekst": "Što šapćeš? Jesi u crkvi?"
       },
       {
-        "tko": null,
-        "tekst": "(Iza mamina glasa odjekuje velika dvorana, a netko strogo kaže: \"Gospođo, ratnicima se ne popravlja ovratnik!\")"
-      },
-      {
         "tko": "mate",
-        "tekst": "Mama, kakvi ratnici?"
+        "tekst": "(šapatom) Kod pande, mama. Spava."
       },
       {
         "tko": "mama",
-        "tekst": "Šahovske figure. Igram sa susjedom."
+        "tekst": "Panda? Jel joj hladno? Jel ona jela?"
       },
       {
         "tko": "mate",
-        "tekst": "A ovratnik?"
+        "tekst": "(šapatom) Jede četrnaest sati na dan."
       },
       {
         "tko": "mama",
-        "tekst": "Kralju. Stoji mu krivo već dvije tisuće... dva dana. Ajde, bok!"
+        "tekst": "Eto! Ona stigne sve, a ti ne stigneš ni doručak!"
       }
     ],
     "nacet": [
@@ -72,24 +72,20 @@
         "tekst": "Što šapćeš? Jesi u crkvi?"
       },
       {
-        "tko": null,
-        "tekst": "(Iza mamina glasa odjekuje velika dvorana, a netko strogo kaže: \"Gospođo, ratnicima se ne popravlja ovratnik!\")"
-      },
-      {
         "tko": "mate",
-        "tekst": "Mama, kakvi ratnici?"
+        "tekst": "(šapatom) Kod pande, mama. Spava."
       },
       {
         "tko": "mama",
-        "tekst": "Šahovske figure. Igram sa susjedom."
+        "tekst": "Panda? Jel joj hladno? Jel ona jela?"
       },
       {
         "tko": "mate",
-        "tekst": "A ovratnik?"
+        "tekst": "(šapatom) Dio kulena, bojim se."
       },
       {
         "tko": "mama",
-        "tekst": "Kralju. Stoji mu krivo već dvije tisuće... dva dana. Ajde, bok!"
+        "tekst": "Dobro. Neka netko i jede kako treba!"
       }
     ]
   },
@@ -171,7 +167,11 @@
         },
         {
           "tko": "mate",
-          "tekst": "Najduži čaj u životu, a prošlo je pet sekundi."
+          "tekst": "Promašili ste! Šalica je prazna!"
+        },
+        {
+          "tko": "tao",
+          "tekst": "Nisam. To je bilo za gospodina iza tebe."
         }
       ],
       "poslije": [
@@ -202,7 +202,7 @@
         },
         {
           "tko": "rong",
-          "tekst": "Čula sam. Neka sjedne za stol, pa ćemo vidjeti tko će prvi zaplakati."
+          "tekst": "Čula sam. Neka sjedne za stol, pa ćemo vidjeti tko će prvi zaplakati. Zasad vodi lonac."
         }
       ],
       "poslije": [
@@ -215,6 +215,24 @@
     "ping": {
       "uputa": "Razgovaraj s njegovateljicom Ping",
       "prvi": [
+        {
+          "tko": "ping",
+          "tekst": "Psssst!"
+        },
+        {
+          "tko": "mate",
+          "tekst": "(šapatom) Gdje mi je kulen?"
+        },
+        {
+          "tko": "ping",
+          "tekst": "(šapatom) Kod Knedle u naručju. Ne diši prema njoj."
+        },
+        {
+          "tko": null,
+          "slika": "portret-jozo",
+          "naslov": "Sir Jozo",
+          "tekst": "(Sir Jozo prijeđe na vrhove prstiju. Čuje se jednako.)"
+        },
         {
           "tko": "ping",
           "tekst": "Knedla ga je prvo izazvala na utrku. Gledala sam cijelu."
@@ -233,11 +251,15 @@
         },
         {
           "tko": "ping",
-          "tekst": "Smiješ ga izvući, ako u naručju ostane nešto drugo. Inače se probudi i bude tužna. A tužna panda jede dvostruko."
+          "tekst": "Smiješ ga izvući, ako joj u naručju ostane nešto drugo. Inače se probudi i bude tužna."
+        },
+        {
+          "tko": "mate",
+          "tekst": "I što onda?"
         },
         {
           "tko": "ping",
-          "tekst": "Čaj? Donosi ga Tao. Trebat će mu pola sata, jer hoda tiho."
+          "tekst": "Tužna panda jede dvostruko. Zadnji put je pojela ogradu. I natpis: Ne hranite pande."
         }
       ],
       "podsjetnik": [

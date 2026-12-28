@@ -188,13 +188,17 @@ export function nacrtajPecat(p: Platno): void {
   p.r(14, 18, 4, 2, BIJELA).r(13, 20, 6, 4, BIJELA).r(14, 21, 1, 1, O).r(17, 21, 1, 1, O).r(11, 24, 10, 5, BIJELA).r(13, 25, 1, 4, DRVO.crveno).r(16, 25, 1, 4, DRVO.crveno).r(18, 25, 1, 4, DRVO.crveno);
 }
 
-/** Mali čamac i netko u njemu tko veselo maše. Vidi mu se samo obris. */
-export function nacrtajCamac(p: Platno, kadar: number): void {
-  // Obris: kapa s obodom, glava, ramena i ruka podignuta dalje od glave. Tko je to, sazna se tek na kraju.
+function kapetanUCamcu(p: Platno, kadar: number): void {
   p.r(14, 1, 9, 2, O).r(13, 2, 11, 2, O).r(14, 4, 12, 1, O).r(15, 5, 7, 5, O).r(16, 10, 5, 1, O).r(13, 11, 11, 3, O).r(12, 12, 10, 9, O);
   const [x, y] = kadar ? [34, 4] : [30, 2];
   for (const d of [0, 1, 2]) p.linija(22, 11 + d, x, y + 3 + d, O);
   p.r(x - 1, y, 4, 5, O);
+}
+
+/** Mali čamac kojim kapetan dolazi po zakašnjele. Kadar 2 je prazan čamac. */
+export function nacrtajCamac(p: Platno, kadar: number): void {
+  // Obris: kapa s obodom, glava, ramena i ruka podignuta dalje od glave
+  if (kadar < 2) kapetanUCamcu(p, kadar);
   p.trapez(0, 42, 5, 32, 20, 9, O).trapez(1, 40, 6, 30, 21, 7, '#e0453a').r(2, 21, 38, 2, BIJELA).r(2, 13, 6, 9, O).r(3, 14, 4, 7, '#6b6486').r(3, 14, 4, 2, '#8f95a4').r(0, 28, 42, 1, '#e4f2fb');
 }
 

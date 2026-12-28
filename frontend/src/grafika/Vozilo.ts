@@ -8,8 +8,6 @@ export interface Vozilo extends Phaser.GameObjects.Container {
   /** Vodoravni položaj lika na ekranu, za strelicu razgovora. */
   gdje(tko: ImeLika): number | undefined;
   uspavajMatu(): void;
-  /** Vozač se vraća sam: bez Mate i Joze. */
-  bezPutnika(): this;
   /** Poziva se svaki kadar. */
   osvjezi(dt: number): void;
 }

@@ -1,11 +1,12 @@
 import Phaser from 'phaser';
-import { uskladiKulen } from '../grafika/likovi';
+import { KADAR_SJEDI, uskladiKulen } from '../grafika/likovi';
 import { SVJETLO } from '../grafika/palete';
 import { manjePokreta, SIRINA } from '../sustavi/ekran';
 import type { ImeLika } from '../sustavi/razgovori';
 import { igra } from '../sustavi/stanje';
 import { kulenKadar, suputnici, type DioPrice, type PodaciPozornice, type Predmet } from '../sustavi/zavrsetak';
-import { sviraj } from '../sustavi/zvuk';
+import { cekaj } from './Zatamnjenje';
+import { glazba as pustiGlazbu, sviraj } from '../sustavi/zvuk';
 import { OkvirRazgovora } from './OkvirRazgovora';
 
 /** Rakete redom: gdje se rasprsnu i u kojoj boji. */
@@ -19,6 +20,9 @@ const DUBINA_NEBA = 2;
 /** Publika u tri reda, lijevo i desno od stola. */
 const PUBLIKA = { redova: 3, y: 139, razmak: 7, lijevo: 8, desno: 214, sirina: 98 };
 
+/** Kako se zove gospodin s novinama otkad se predstavio. */
+const BUDAN: ImeLika = 'sudac';
+
 /** Prizor bez hodanja: likovi stoje na pozornici i razgovaraju, a ponetko uđe ili izađe. */
 export class Pozornica {
   readonly razgovor: OkvirRazgovora;
@@ -28,6 +32,7 @@ export class Pozornica {
   private readonly svjetlo: number;
   private readonly predmeti = new Map<string, Phaser.GameObjects.Sprite>();
   private readonly glumci = new Map<string, Phaser.GameObjects.Sprite>();
+  private readonly spavac?: Phaser.GameObjects.Sprite;
 
   constructor(
     private readonly scena: Phaser.Scene,
@@ -44,6 +49,13 @@ export class Pozornica {
     for (const { lik, x, y, lijevo } of p.glumci) this.dodajGlumca(lik, x, y, lijevo);
     for (const predmet of p.ispred ?? []) this.dodajPredmet(predmet, 200);
 
+    if (p.gospodin) {
+      const { slika, x, y, budan } = p.gospodin;
+      this.spavac = scena.add.sprite(x, y, slika).setOrigin(0.5, 1).setDepth(y - 2).setTint(this.svjetlo);
+      if (!manjePokreta()) this.spavac.play(`${slika}-dise`);
+      if (budan) this.gospodin('budan');
+    }
+
     this.jozo = scena.add.sprite(p.jozo.x, p.jozo.y, 'jozo', 0).setOrigin(0.5, 1).setDepth(p.jozo.dubina ?? p.jozo.y).setFlipX(Boolean(p.jozo.lijevo)).setTint(this.svjetlo);
     this.kulen = scena.add.image(0, 0, 'kulen-ruksak').setDepth(p.mate.y).setTint(this.svjetlo).setVisible(!p.bezKulena);
     this.mate = scena.add.sprite(p.mate.x, p.mate.y, 'mate').setOrigin(0.5, 1).setDepth(p.mate.y).setFlipX(Boolean(p.mate.lijevo)).setTint(this.svjetlo).play('mate-stoji');
@@ -56,12 +68,14 @@ export class Pozornica {
   }
 
   /** Jedan dio priče: tko uđe, što se pomakne i što se pritom kaže. */
-  async odigraj({ odlazi, klizi, ulazi, makni = [], pokazi = [], slavlje, vatromet, redci }: DioPrice): Promise<void> {
+  async odigraj({ odlazi, klizi, kadar, ulazi, makni = [], pokazi = [], gospodin, glazba, sjedni, stanka, slavlje, vatromet, redci }: DioPrice): Promise<void> {
+    if (glazba !== undefined) pustiGlazbu(glazba);
     if (odlazi) {
       await this.prijedi(odlazi.lik, odlazi.x);
       this.glumci.get(odlazi.lik)!.setVisible(false);
     }
     if (klizi) await this.otklizi(klizi);
+    if (kadar) this.predmet(kadar.slika).stop().setFrame(kadar.kadar);
     if (ulazi) {
       const { lik, x, od = -20, y = this.p.mate.y } = ulazi;
       if (!this.glumci.has(lik)) this.dodajGlumca(lik, od, y);
@@ -70,9 +84,20 @@ export class Pozornica {
     }
     for (const slika of makni) await this.makni(slika);
     for (const slika of pokazi) this.predmet(slika).setVisible(true);
+    if (gospodin) this.gospodin(gospodin);
+    if (sjedni) this.mate.stop().setFrame(KADAR_SJEDI);
+    if (stanka) await cekaj(this.scena, stanka);
     if (slavlje) this.slavi();
     if (vatromet) await this.vatromet();
     await this.razgovor.prikazi(redci);
+  }
+
+  /** Budan stoji uz svoju podlogu, a kad zaspi, opet je na njoj. */
+  private gospodin(stanje: 'budan' | 'spava'): void {
+    const { x, y } = this.p.gospodin!;
+    if (stanje === 'budan' && !this.glumci.has(BUDAN)) this.dodajGlumca(BUDAN, x, y, x > this.p.mate.x);
+    this.glumci.get(BUDAN)?.setVisible(stanje === 'budan');
+    this.spavac?.setVisible(stanje === 'spava');
   }
 
   private predmet(slika: string): Phaser.GameObjects.Sprite {
@@ -153,9 +178,8 @@ export class Pozornica {
     return new Promise((gotovo) =>
       this.scena.tweens.add({
         targets: predmet,
-        // Zastor se skupi u stranu, kao pravi.
         scaleX: 0,
-        x: predmet.x + (slika === 'zastor' ? predmet.width : predmet.width / 2),
+        x: predmet.x + predmet.width / 2,
         duration: 480,
         ease: 'Quad.easeIn',
         onComplete: () => {
@@ -168,6 +192,8 @@ export class Pozornica {
 
   private gdje(tko: ImeLika): number | undefined {
     if (tko === 'mate') return this.mate.x;
+    // I kad kroz san nešto kaže, zna se odakle dolazi.
+    if (tko === 'hrkac') return this.p.gospodin?.x;
     const slika = this.glumci.get(tko);
     return slika?.visible ? slika.x : undefined;
   }

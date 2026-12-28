@@ -1,31 +1,38 @@
 {
   "uvod": [
     {
-      "tko": null,
-      "zvuk": "zvakanje",
-      "slika": "portret-jelen",
-      "naslov": "Jelen broj 7",
-      "tekst": "(Jelen pristojno priđe, nakloni se i pojede Matinu kartu za brod.)"
+      "tko": "taro",
+      "tekst": "Nara! Koljena su mi se ugrijala taman za kočenje."
     },
     {
       "tko": "mate",
-      "tekst": "Moja karta! Za brod! Iz Hong Konga!"
+      "tekst": "Kako su ovi jeleni pristojni! Ovaj mi se baš sad naklonio."
     },
     {
-      "tko": "ryo",
-      "tekst": "Je li se prvo naklonio?"
+      "tko": "taro",
+      "tekst": "To je broj 7. Dok ste mu odzdravljali, pojeo vam je kartu za brod."
     },
     {
       "tko": "mate",
-      "tekst": "Je, ali..."
+      "tekst": "Moju kartu?! Za Hong Kong?!"
     },
     {
-      "tko": "ryo",
-      "tekst": "Onda je sve bilo po propisu."
+      "tko": "taro",
+      "tekst": "Tražite čuvaricu Midori, na kraju parka. Ona s njim pregovara."
     },
     {
-      "tko": "ryo",
-      "tekst": "I nije ju pojeo do kraja. Kod broja 7 to znači da su počeli pregovori. Pregovara čuvarica Midori, na kraju parka."
+      "tko": "mate",
+      "tekst": "S jelenom se pregovara?"
+    },
+    {
+      "tko": "taro",
+      "tekst": "Od jesenas. Zasad vodi on."
+    }
+  ],
+  "spavac": [
+    {
+      "tko": "mate",
+      "tekst": "Pusti čovjeka, neka spava. Ni jeleni ga ne diraju."
     }
   ],
   "mama": {
@@ -35,25 +42,16 @@
         "tekst": "U Nari, mama. Jesam, rezance. Kulen je čitav, ali karta za brod baš i nije."
       },
       {
-        "tko": null,
-        "zvuk": "grgljanje",
-        "tekst": "(Iza mamina glasa netko dugo srkne, a mirni ženski glas kaže: \"Ispočetka.\")"
+        "tko": "mama",
+        "tekst": "Kako nije čitava? Tko ju je načeo?"
       },
       {
         "tko": "mate",
-        "tekst": "Mama, tko to srče?"
+        "tekst": "Jelen, mama."
       },
       {
         "tko": "mama",
-        "tekst": "Juha. Vruća je."
-      },
-      {
-        "tko": "mate",
-        "tekst": "A tko je rekao \"ispočetka\"?"
-      },
-      {
-        "tko": "mama",
-        "tekst": "Isto juha. Ajde, moram, noge su mi utrnule!"
+        "tekst": "Jelen jede papir?! Siroti. Daj mu sendvič, onaj sa sirom!"
       }
     ],
     "nacet": [
@@ -66,17 +64,12 @@
         "tekst": "Kulen nije jelen, Mate. Jelen naraste natrag."
       },
       {
-        "tko": null,
-        "zvuk": "grgljanje",
-        "tekst": "(Iza mamina glasa netko dugo srkne, a mirni ženski glas kaže: \"Ispočetka.\")"
-      },
-      {
         "tko": "mate",
-        "tekst": "Mama, tko je rekao \"ispočetka\"?"
+        "tekst": "Jelen mi je pojeo i kartu za brod."
       },
       {
         "tko": "mama",
-        "tekst": "Juha. Ajde, moram, noge su mi utrnule!"
+        "tekst": "Zato što mu nitko nije ponudio sendvič!"
       }
     ]
   },
@@ -138,6 +131,22 @@
       "prvi": [
         {
           "tko": "mate",
+          "tekst": "Jelen mi je pojeo kartu za brod!"
+        },
+        {
+          "tko": "ryo",
+          "tekst": "Je li se prvo naklonio?"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Je, ali..."
+        },
+        {
+          "tko": "ryo",
+          "tekst": "Onda je sve bilo po propisu. Broj 7 kartu ne pojede do kraja. To znači da pregovara."
+        },
+        {
+          "tko": "mate",
           "tekst": "Kako ste tako mirni uz ovoliko jelena?"
         },
         {
@@ -150,17 +159,13 @@
         },
         {
           "tko": "ryo",
-          "tekst": "Uglavnom jelene."
-        },
-        {
-          "tko": "ryo",
-          "tekst": "Čaj? Samo ga drži visoko. Jednom sam natočio i jelenu, pa je ostao do proljeća."
+          "tekst": "Uglavnom jelene. Jedan je još u mojim sandalama."
         }
       ],
       "poslije": [
         {
           "tko": "ryo",
-          "tekst": "Tvoj kulen je potpuno smiren. Meni je za to trebalo trideset godina."
+          "tekst": "Čaj? Drži ga visoko. Jednom sam natočio i jelenu, pa je ostao do proljeća i tražio kolače."
         }
       ]
     },
@@ -227,14 +232,22 @@
           "tekst": "Zamjenu. Jednom je turistu uzeo hlače. Vratio ih je, ali uz uvjete."
         },
         {
+          "tko": "mate",
+          "tekst": "Kakve uvjete?"
+        },
+        {
           "tko": "midori",
-          "tekst": "Prima špagu, četkanje i kekse. Novac pojede, pa ga radije ne nudi."
+          "tekst": "Da ih više ne nosi."
+        },
+        {
+          "tko": "midori",
+          "tekst": "Prima špagu, četkanje i kekse. Traži i pisanu molbu. Ne zna čitati, ali inzistira."
         }
       ],
       "podsjetnik": [
         {
           "tko": "midori",
-          "tekst": "Broj 7 još drži kartu. Izgleda da mu se Hong Kong sviđa."
+          "tekst": "Broj 7 još drži kartu. Raspitivao se ima li kabina pogled na more."
         }
       ],
       "izbor": {
@@ -253,7 +266,7 @@
             },
             {
               "tko": "midori",
-              "tekst": "KONG je odnijelo krdo, na drugi kraj parka. Javi mi kad si spreman po njega."
+              "tekst": "KONG je odnijelo krdo, na drugi kraj parka. Dijele ga po obiteljima. Javi mi kad si spreman po njega."
             }
           ]
         },
@@ -263,7 +276,7 @@
           "poslije": [
             {
               "tko": "midori",
-              "tekst": "Ovako sjajni nisu bili ni na razglednici. Evo ti karta."
+              "tekst": "Ovako sjajni nisu bili ni na razglednici. Dvoje se upravo zaručilo. Evo ti karta."
             },
             {
               "tko": "mate",
@@ -271,7 +284,7 @@
             },
             {
               "tko": "midori",
-              "tekst": "KONG je odnijelo krdo, na drugi kraj parka. Javi mi kad si spreman po njega."
+              "tekst": "KONG je odnijelo krdo, na drugi kraj parka. Za uspomenu. Javi mi kad si spreman po njega."
             }
           ]
         },
@@ -298,7 +311,7 @@
           "poslije": [
             {
               "tko": "midori",
-              "tekst": "Samo razmisli. On će zasad žvakati polako."
+              "tekst": "Samo razmisli. On će zasad žvakati polako. To mu je znak dobre volje."
             }
           ]
         }
@@ -306,7 +319,7 @@
       "rijeseno": [
         {
           "tko": "midori",
-          "tekst": "Drugi kraj parka, ravno pa kroz krdo. Jesi li spreman?"
+          "tekst": "Drugi kraj parka, ravno pa kroz krdo. Nakloni se svakome tko izgleda važno. Svi izgledaju važno. Spreman?"
         }
       ],
       "obavijest": "Imaš pola karte, a pola je kod krda.\nJavi se Midori kad si spreman."

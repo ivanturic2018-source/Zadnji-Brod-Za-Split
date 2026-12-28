@@ -1,30 +1,34 @@
 {
   "uvod": [
     {
-      "tko": "taro",
-      "tekst": "Rikša do Nare? Spremna je i podmazana. I ne ide nikamo."
+      "tko": "goro",
+      "tekst": "Dvjesto! Kyoto. Zavoje nosim natrag, trebaju mi za povratak."
     },
     {
       "tko": "mate",
-      "tekst": "Zašto?"
+      "tekst": "Meni se još vrti. Kako ću dalje, do Nare?"
     },
     {
-      "tko": "taro",
-      "tekst": "Gost sam na ceremoniji čaja. Izašao sam samo protegnuti koljena."
+      "tko": "goro",
+      "tekst": "Rikšom. Ali Taro, koji je vozi, gost je na ceremoniji čaja. Počela je jučer."
     },
     {
       "tko": "mate",
-      "tekst": "A kad završava?"
+      "tekst": "I kad završava?"
     },
     {
-      "tko": "taro",
-      "tekst": "Počela je jučer. Fale nam još dva gosta, a bez njih se ne smije ni nastaviti ni prestati."
+      "tko": "goro",
+      "tekst": "Kad majstorica Sayuri natoči svima. Tražite je u čajnoj kući, odmah iza vrta s pijeskom."
     },
     {
-      "tko": null,
-      "slika": "portret-jozo",
-      "naslov": "Sir Jozo",
-      "tekst": "(Sir Jozo krilom pokaže na sebe, pa na Matu.)"
+      "tko": "goro",
+      "tekst": "I ne gazite pijesak. Ja sam jednom skrenuo u njega. Dvjesto i prvi."
+    }
+  ],
+  "spavac": [
+    {
+      "tko": "mate",
+      "tekst": "Pusti čovjeka, neka spava. Ovdje je to valjda dio ceremonije."
     }
   ],
   "mama": {
@@ -34,25 +38,16 @@
         "tekst": "U Kyotu, mama. Jesam, kolač od riže. Još ga jedem. Kulen je čitav."
       },
       {
-        "tko": null,
-        "zvuk": "vjetar",
-        "tekst": "(Iza mamina glasa puše vjetar, a netko šapće: \"Ne diši, voda je mirna!\")"
+        "tko": "mama",
+        "tekst": "Kako još? Koliki je taj kolač?"
       },
       {
         "tko": "mate",
-        "tekst": "Mama, tko to šapće?"
+        "tekst": "Mali. Ovdje se jede polako, iz poštovanja."
       },
       {
         "tko": "mama",
-        "tekst": "(šapće) Televizija. Emisija o patkama."
-      },
-      {
-        "tko": "mate",
-        "tekst": "A zašto ti šapćeš?"
-      },
-      {
-        "tko": "mama",
-        "tekst": "(šapće) Da ne smetam patki. Zovem te opet za pet minuta!"
+        "tekst": "Ja iz poštovanja pojedem dva. Zovem te opet za pet minuta!"
       }
     ],
     "nacet": [
@@ -65,17 +60,12 @@
         "tekst": "Sabran ili oduzet?"
       },
       {
-        "tko": null,
-        "zvuk": "vjetar",
-        "tekst": "(Iza mamina glasa puše vjetar, a netko šapće: \"Ne diši, voda je mirna!\")"
-      },
-      {
         "tko": "mate",
-        "tekst": "Mama, tko to šapće?"
+        "tekst": "Malo oduzet."
       },
       {
         "tko": "mama",
-        "tekst": "(šapće) Televizija. Emisija o patkama. Zovem te opet za pet minuta!"
+        "tekst": "Znači, netko je jeo bez tebe. Zovem te opet za pet minuta!"
       }
     ]
   },
@@ -136,11 +126,29 @@
       "prvi": [
         {
           "tko": "mate",
+          "tekst": "Vozite li za Naru?"
+        },
+        {
+          "tko": "taro",
+          "tekst": "Rikša je spremna i podmazana. I ne ide nikamo. Izašao sam samo protegnuti koljena."
+        },
+        {
+          "tko": "taro",
+          "tekst": "Na ceremoniji fale još dva gosta, a bez njih se ne smije ni nastaviti ni prestati."
+        },
+        {
+          "tko": null,
+          "slika": "portret-jozo",
+          "naslov": "Sir Jozo",
+          "tekst": "(Sir Jozo krilom pokaže na sebe, pa na Matu.)"
+        },
+        {
+          "tko": "mate",
           "tekst": "Je li teško vući rikšu?"
         },
         {
           "tko": "taro",
-          "tekst": "Prvih dvadeset godina. Onda se cesta navikne na tebe."
+          "tekst": "Prvih dvadeset godina. Onda koljena prestanu slati pritužbe."
         },
         {
           "tko": "mate",
@@ -148,17 +156,13 @@
         },
         {
           "tko": "taro",
-          "tekst": "Vozilo u vozilu je vuča. Vuču radim samo nizbrdo."
-        },
-        {
-          "tko": "taro",
-          "tekst": "Bio bih se utrkivao s njim, ali vidio sam ga na televiziji. Ima bolja koljena."
+          "tekst": "Vozilo u vozilu je vuča. Vuču radim samo nizbrdo, i samo ako ono vuče mene."
         }
       ],
       "poslije": [
         {
           "tko": "taro",
-          "tekst": "Čuješ to pucketanje? To su moja koljena. Sayuri misli da je kamin."
+          "tekst": "Čuješ to pucketanje? To su moja koljena. Sayuri misli da je kamin. Dvoje se gostiju već ugrijalo."
         }
       ]
     },
@@ -187,17 +191,17 @@
         },
         {
           "tko": "mate",
-          "tekst": "Pa siječanj je. Odakle list?"
+          "tekst": "Pa s kojeg stabla?"
         },
         {
           "tko": "kenji",
-          "tekst": "To se i ja pitam. On je vrlo uporan."
+          "tekst": "To se i ja pitam. U ovom vrtu nema nijednog."
         }
       ],
       "poslije": [
         {
           "tko": "kenji",
-          "tekst": "Dok smo razgovarali, pala su još dva. Drugi je pao iz znatiželje."
+          "tekst": "Dok smo razgovarali, pala su još dva. Drugi je došao vidjeti što je s prvim."
         }
       ]
     },
@@ -231,17 +235,17 @@
         },
         {
           "tko": "sayuri",
-          "tekst": "Što je veći problem, to je ceremonija dulja. Vaš je, vidim, srednje velik."
+          "tekst": "Samo neka dođe. I ona skida cipele."
         },
         {
           "tko": "sayuri",
-          "tekst": "Smislite kamo s mobitelom, pa ću natočiti."
+          "tekst": "Smislite kamo s mobitelom, pa ću natočiti. Gospodin u kutu od jučer drži praznu šalicu. I osmijeh."
         }
       ],
       "podsjetnik": [
         {
           "tko": "sayuri",
-          "tekst": "Jeste li odlučili? Taro je opet otišao protegnuti koljena."
+          "tekst": "Jeste li odlučili? Taro je opet otišao protegnuti koljena. Čuje se odavde."
         }
       ],
       "izbor": {
@@ -274,7 +278,7 @@
             },
             {
               "tko": "sayuri",
-              "tekst": "Lisice su jako diskretne. Dječak će ga donijeti kad završimo."
+              "tekst": "Lisice su jako diskretne. Dječak će ga donijeti kad završimo. Ili kad mama i lisica završe."
             },
             {
               "tko": "sayuri",
@@ -296,11 +300,11 @@
             },
             {
               "tko": "mate",
-              "tekst": "Vau."
+              "tekst": "Vau!"
             },
             {
               "tko": "sayuri",
-              "tekst": "Možemo početi. Recite samo kada."
+              "tekst": "Tiše. Kutiju ste kupili samo za mobitel. Možemo početi. Recite samo kada."
             }
           ]
         },
@@ -317,7 +321,7 @@
       "rijeseno": [
         {
           "tko": "sayuri",
-          "tekst": "Tišina je potpuna, a gosti su na broju. Počinjemo?"
+          "tekst": "Tišina je potpuna, gosti su na broju, a Tarova smo koljena zamotali u ručnik. Počinjemo?"
         }
       ],
       "obavijest": "Tišina je osigurana.\nJavi se majstorici Sayuri za čaj."

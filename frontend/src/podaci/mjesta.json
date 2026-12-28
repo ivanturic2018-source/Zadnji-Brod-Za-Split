@@ -52,6 +52,11 @@
         "animacija": "ekran-svijetli"
       },
       {
+        "slika": "automat-rukav",
+        "x": 422,
+        "y": 150
+      },
+      {
         "slika": "ramen",
         "x": 470,
         "y": 147,
@@ -102,6 +107,7 @@
         "y": 151
       }
     ],
+    "vozac": "kondo",
     "likovi": [
       {
         "lik": "sato",
@@ -116,6 +122,7 @@
         "x": 948
       }
     ],
+    "spavac": 380,
     "tocke": {
       "hrana": 628,
       "posao": 726,
@@ -234,8 +241,14 @@
         "x": 930,
         "y": 180,
         "svjetla": true
+      },
+      {
+        "slika": "znak-sunce",
+        "x": 92,
+        "y": 150
       }
     ],
+    "vozac": "mori",
     "likovi": [
       {
         "lik": "sato",
@@ -250,6 +263,7 @@
         "x": 948
       }
     ],
+    "spavac": 500,
     "tocke": {
       "hrana": 384,
       "posao": 726,
@@ -380,8 +394,14 @@
         "slika": "bor-snijeg",
         "x": 1086,
         "y": 149
+      },
+      {
+        "slika": "patka-stalak",
+        "x": 196,
+        "y": 150
       }
     ],
+    "vozac": "aoki",
     "likovi": [
       {
         "lik": "emi",
@@ -396,13 +416,13 @@
         "x": 912
       }
     ],
+    "spavac": 530,
     "tocke": {
       "hrana": 382,
       "posao": 586,
       "posaoSlika": "hrpa-snijega",
       "suvenir": 1140
     },
-    "camacX": 250,
     "snijeg": true,
     "jozo": {
       "x": 642,
@@ -410,11 +430,7 @@
     },
     "mamaZoveX": 520,
     "uputa": "Potraži vodiča na početku staze.\nHodaj tiho, Emi čeka savršen odraz.",
-    "svijetloTlo": true,
-    "camac": {
-      "y": 134,
-      "iza": "fuji-tlo"
-    }
+    "svijetloTlo": true
   },
   "kyoto": {
     "naziv": "Kyoto",
@@ -521,8 +537,14 @@
         "slika": "crvena-vrata",
         "x": 1130,
         "y": 152
+      },
+      {
+        "slika": "list-kovceg",
+        "x": 528,
+        "y": 151
       }
     ],
+    "vozac": "goro",
     "likovi": [
       {
         "lik": "taro",
@@ -537,6 +559,7 @@
         "x": 800
       }
     ],
+    "spavac": 310,
     "tocke": {
       "hrana": 470,
       "posao": 640,
@@ -668,8 +691,14 @@
         "slika": "stablo-nara",
         "x": 1100,
         "y": 149
+      },
+      {
+        "slika": "red-jelen",
+        "x": 612,
+        "y": 151
       }
     ],
+    "vozac": "taro",
     "likovi": [
       {
         "lik": "midori",
@@ -684,6 +713,7 @@
         "x": 806
       }
     ],
+    "spavac": 540,
     "tocke": {
       "hrana": 346,
       "posao": 756,
@@ -790,8 +820,14 @@
         "x": 1070,
         "y": 149,
         "svjetla": true
+      },
+      {
+        "slika": "kraj-reda",
+        "x": 1012,
+        "y": 150
       }
     ],
+    "vozac": "endo",
     "likovi": [
       {
         "lik": "yuka",
@@ -806,23 +842,19 @@
         "x": 1062
       }
     ],
+    "spavac": 700,
     "tocke": {
       "hrana": 290,
       "posao": 556,
       "suvenir": 1184
     },
-    "camacX": 470,
     "jozo": {
       "x": 828,
       "y": 60
     },
     "mamaZoveX": 640,
     "uputa": "Kulen je završio na jelovniku.\nKuhar Ren je za štandom s crvenim lampionom.",
-    "svijetloTlo": true,
-    "camac": {
-      "y": 134,
-      "iza": "osaka-tlo"
-    }
+    "svijetloTlo": true
   },
   "sangaj": {
     "naziv": "Šangaj",
@@ -937,8 +969,14 @@
         "x": 1176,
         "y": 150,
         "svjetla": true
+      },
+      {
+        "slika": "usisavac-plese",
+        "x": 232,
+        "y": 151
       }
     ],
+    "vozac": "ling",
     "likovi": [
       {
         "lik": "lan",
@@ -953,6 +991,7 @@
         "x": 970
       }
     ],
+    "spavac": 500,
     "odlazi": {
       "lik": "robot",
       "x": 142
@@ -963,7 +1002,6 @@
       "posaoSlika": "hrpa-kutija",
       "suvenir": 1204
     },
-    "camacX": 180,
     "bezKulena": true,
     "jozo": {
       "x": 760,
@@ -971,11 +1009,7 @@
     },
     "mamaZoveX": 540,
     "uputa": "Robot je usvojio kulen.\nNjegova inženjerka radi kod nebodera.",
-    "svijetloTlo": true,
-    "camac": {
-      "y": 124,
-      "iza": "sangaj-sredina"
-    }
+    "svijetloTlo": true
   },
   "peking": {
     "naziv": "Peking",
@@ -1077,8 +1111,14 @@
         "x": 1062,
         "y": 148,
         "svjetla": true
+      },
+      {
+        "slika": "brzina-bake",
+        "x": 424,
+        "y": 150
       }
     ],
+    "vozac": "robot",
     "likovi": [
       {
         "lik": "zhao",
@@ -1093,6 +1133,7 @@
         "x": 912
       }
     ],
+    "spavac": 310,
     "tocke": {
       "hrana": 492,
       "posao": 690,
@@ -1202,8 +1243,14 @@
         "x": 1020,
         "y": 146,
         "svjetla": true
+      },
+      {
+        "slika": "trazi-se-opeka",
+        "x": 846,
+        "y": 150
       }
     ],
+    "vozac": "dong",
     "likovi": [
       {
         "lik": "shi",
@@ -1218,6 +1265,7 @@
         "x": 996
       }
     ],
+    "spavac": 700,
     "tocke": {
       "hrana": 342,
       "posao": 616,
@@ -1314,8 +1362,14 @@
         "x": 1140,
         "y": 152,
         "animacija": "ratnik-trepne"
+      },
+      {
+        "slika": "ratnik-rucak",
+        "x": 268,
+        "y": 150
       }
     ],
+    "vozac": "bai",
     "likovi": [
       {
         "lik": "jin",
@@ -1330,6 +1384,7 @@
         "x": 956
       }
     ],
+    "spavac": 1046,
     "tocke": {
       "hrana": 352,
       "posao": 482,
@@ -1434,8 +1489,14 @@
         "slika": "stajaliste",
         "x": 1112,
         "y": 152
+      },
+      {
+        "slika": "panda-pauza",
+        "x": 1058,
+        "y": 150
       }
     ],
+    "vozac": "bai",
     "likovi": [
       {
         "lik": "tao",
@@ -1450,6 +1511,7 @@
         "x": 946
       }
     ],
+    "spavac": 315,
     "tocke": {
       "hrana": 480,
       "posao": 684,
@@ -1544,8 +1606,14 @@
         "x": 1090,
         "y": 150,
         "animacija": "bivol-zvace"
+      },
+      {
+        "slika": "kormoran-rucak",
+        "x": 308,
+        "y": 151
       }
     ],
+    "vozac": "gao",
     "likovi": [
       {
         "lik": "luo",
@@ -1560,23 +1628,19 @@
         "x": 1016
       }
     ],
+    "spavac": 602,
     "tocke": {
       "hrana": 396,
       "posao": 694,
       "suvenir": 1202
     },
-    "camacX": 560,
     "jozo": {
       "x": 948,
       "y": 138
     },
     "mamaZoveX": 460,
     "uputa": "Kolodvor je niz rijeku.\nRibar Chen ima splav, ali nema kormilo.",
-    "svijetloTlo": true,
-    "camac": {
-      "y": 134,
-      "iza": "guilin-tlo"
-    }
+    "svijetloTlo": true
   },
   "hong-kong": {
     "naziv": "Hong Kong",
@@ -1660,8 +1724,14 @@
         "x": 1062,
         "y": 148,
         "svjetla": true
+      },
+      {
+        "slika": "galeb-kapetan",
+        "x": 1014,
+        "y": 150
       }
     ],
+    "vozac": "an",
     "likovi": [
       {
         "lik": "lok",
@@ -1676,6 +1746,7 @@
         "x": 570
       }
     ],
+    "spavac": 704,
     "tocke": {
       "hrana": 372,
       "posao": 776,

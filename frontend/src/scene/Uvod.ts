@@ -28,6 +28,7 @@ const TEKST_X = SAT.x + PreklopniSat.SIRINA + 12;
 /** Na zadnjem kadru ploča zauzme lijevu stranu, da ostane mjesta za cilj. */
 const SIRINA_CILJA = 158;
 const TRAJANJE_RUTE = 2600;
+const BOJE_KONFETA = [0xe8392f, 0xffc247, 0x74b345, 0x2ba7b8, 0xff9ab0, 0xffffff];
 const DALJE = ['KeyE', 'Space', 'Enter', 'ArrowRight'];
 
 interface Dio {
@@ -58,6 +59,10 @@ interface Kadar {
   sat: string;
   tekst: string;
   svjetlo: keyof typeof SVJETLO;
+  /** Samo tekst na crnom, bez slike i ploče. */
+  crno?: boolean;
+  /** Bljesak fotoaparata i konfeti. */
+  slavlje?: boolean;
   /** Sredina javnog sata. */
   kazaljke?: { x: number; y: number };
   dijelovi: Dio[];
@@ -66,7 +71,7 @@ interface Kadar {
 const kadrovi = podaci.kadrovi as Kadar[];
 const boja = (hex: string) => Phaser.Display.Color.HexStringToColor(hex).color;
 
-/** Kako je najsporija kobasica na svijetu završila na utrci: pet slika, a između njih se okreće sat. */
+/** Kako je put od tri dana postao put brodom: niz slika, a između njih se okreće sat. */
 export class Uvod extends Phaser.Scene {
   private redni = 0;
   private gotov = false;
@@ -78,6 +83,7 @@ export class Uvod extends Phaser.Scene {
   private cijeli = '';
   private ispisano = 0;
   private naKraju: (() => void)[] = [];
+  private mrak!: Phaser.GameObjects.Rectangle;
   private prolaze: { sloj: Phaser.GameObjects.TileSprite; brzina: number }[] = [];
   private nosac?: { mate: Phaser.GameObjects.Sprite; kulen: Phaser.GameObjects.Image };
 
@@ -99,6 +105,9 @@ export class Uvod extends Phaser.Scene {
     this.znakDalje = this.add.image(SIRINA - 14, VISINA - 9, 'dalje').setOrigin(0).setDepth(10);
     this.sat = new PreklopniSat(this, SAT.x, SAT.y, kadrovi[0]!.sat).setDepth(10);
     this.dodajPreskakanje();
+    // Iznad ploče i slike, a ispod teksta i natpisa za preskakanje
+    this.mrak = this.add.rectangle(0, 0, SIRINA, VISINA, 0x000000).setOrigin(0).setDepth(9).setVisible(false);
+    this.tekst.setDepth(10);
 
     this.input.on('pointerdown', () => this.dalje());
     this.input.keyboard!.addCapture([Phaser.Input.Keyboard.KeyCodes.SPACE]);
@@ -155,7 +164,7 @@ export class Uvod extends Phaser.Scene {
     else void this.zavrsi(true);
   }
 
-  private pokazi({ sat, tekst, svjetlo, kazaljke, dijelovi, zvuk }: Kadar): void {
+  private pokazi({ sat, tekst, svjetlo, kazaljke, dijelovi, zvuk, crno = false, slavlje }: Kadar): void {
     if (zvuk) sviraj(zvuk);
     this.ocisti(sat);
     for (const dio of dijelovi) this.slika.add(this.dodajDio(dio, SVJETLO[svjetlo]));
@@ -167,9 +176,23 @@ export class Uvod extends Phaser.Scene {
     }
     this.tekst.setMaxWidth(SIRINA - TEKST_X - 16).setText(tekst);
     this.cijeli = this.tekst.getTextBounds().wrappedText;
+    this.mrak.setVisible(crno);
+    this.sat.setVisible(!crno);
+    this.tekst.setPosition(crno ? Math.round((SIRINA - this.tekst.width) / 2) : TEKST_X, crno ? 82 : PLOCA_Y + 6);
+    if (slavlje) this.proslavi();
     this.tekst.setMaxWidth(0).setText('');
     this.ispisano = 0;
     this.znakDalje.setVisible(false);
+  }
+
+  private proslavi(): void {
+    if (manjePokreta()) return;
+    this.cameras.main.flash(450, 255, 255, 255);
+    for (let i = 0; i < 48; i++) {
+      const papiric = this.add.rectangle(Phaser.Math.Between(4, SIRINA - 4), -6, 2, i % 3 ? 2 : 3, Phaser.Utils.Array.GetRandom(BOJE_KONFETA));
+      this.slika.add(papiric);
+      this.tweens.add({ targets: papiric, y: PLOCA_Y + 6, x: papiric.x + Phaser.Math.Between(-16, 16), duration: Phaser.Math.Between(1900, 3600), delay: Phaser.Math.Between(0, 1800), repeat: -1 });
+    }
   }
 
   private dodajDio(dio: Dio, svjetlo: number): Phaser.GameObjects.GameObject[] {
@@ -202,6 +225,7 @@ export class Uvod extends Phaser.Scene {
   private pokaziCilj(): void {
     const { sat, naslov, stavke } = podaci.cilj;
     this.ocisti(sat);
+    this.mrak.setVisible(false);
     this.cijeli = '';
     this.ispisano = 0;
     this.tekst.setText('');

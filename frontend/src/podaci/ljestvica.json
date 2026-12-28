@@ -2,7 +2,7 @@
   "naslov": "Ljestvica",
   "stupci": { "nadimak": "Putnik (odaberi za detalje)", "stigao": "Stigao", "kulen": "Kulen", "bodovi": "Bodovi" },
   "ucitava": "Brojimo putnike...",
-  "prazna": "Paluba je prazna. Budi prvi!",
+  "prazna": "Paluba je prazna. Budi prvi, ima mjesta do prozora!",
   "nedostupno": "Ljestvica trenutno nije dostupna",
   "nedostupnoOpis": "Igra radi i bez nje. Brod ne pita za bodove.",
   "tvoje": "Tvoje mjesto: {mjesto}. ({bodovi} bodova)",

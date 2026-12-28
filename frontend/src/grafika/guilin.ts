@@ -152,11 +152,11 @@ export function nacrtajKormorana(p: Platno, kadar: number): void {
   if (kadar) p.trapez(0, 4, 5, 3, 8, 11, O).trapez(1, 2, 5, 2, 9, 9, '#33384a').trapez(17, 4, 13, 3, 8, 11, O).trapez(18, 2, 14, 2, 9, 9, '#33384a');
 }
 
-/** Suvenir: svitak s planinama; u kutu netko maše iz čamca. */
+/** Suvenir: svitak s planinama; mrlja u kutu je Mate. */
 export function nacrtajSvitak(p: Platno): void {
   p.r(3, 2, 26, 4, O).r(4, 3, 24, 2, '#a8432f').r(3, 27, 26, 4, O).r(4, 28, 24, 2, '#a8432f').r(5, 6, 22, 21, O).r(6, 6, 20, 21, '#f6ecd0');
   for (const [x, t, w, boja] of [[12, 10, 7, '#6a9888'], [19, 8, 8, '#55806a'], [23, 13, 5, '#94bcac']] as const) for (let i = 0; i < 20 - t; i++) p.r(x - (w / 2) * Math.min(1, (i / 7) ** 0.5), t + i, w * Math.min(1, (i / 7) ** 0.5), 1, boja);
-  p.r(6, 20, 20, 1, '#8fb8b0').r(9, 23, 7, 2, '#e0453a').r(12, 21, 2, 2, O).r(14, 20, 1, 2, O).r(18, 24, 6, 1, '#8fb8b0').r(23, 22, 2, 2, '#c4302a');
+  p.r(6, 20, 20, 1, '#8fb8b0').r(10, 22, 2, 3, O).r(9, 24, 1, 1, O).r(18, 24, 6, 1, '#8fb8b0').r(23, 22, 2, 2, '#c4302a');
 }
 
 /* ---------- Mini igra: splav ---------- */

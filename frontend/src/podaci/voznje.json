@@ -13,7 +13,7 @@
           },
           {
             "tko": "haruka",
-            "tekst": "To ti je moja kamera. Ja sam ti na drugoj."
+            "tekst": "To je stativ. Ja sam ti na drugoj."
           },
           {
             "tko": "mate",
@@ -21,11 +21,11 @@
           },
           {
             "tko": "haruka",
-            "tekst": "Ne moraš. Pogledaj dolje."
+            "tekst": "Ni za što. Ovdje još nitko nije uspio pasti."
           },
           {
             "tko": null,
-            "tekst": "(Mate ne dira pod. Nitko u vagonu ne dira pod.)"
+            "tekst": "(Mate ne dira pod. Pod u ovom vagonu nitko nije vidio od 1987.)"
           }
         ]
       },
@@ -33,11 +33,11 @@
         "redci": [
           {
             "tko": "hrkac",
-            "tekst": "Hrrrr... pšššš..."
+            "tekst": "...potvrda u tri primjerka... i kiseli krastavac..."
           },
           {
             "tko": "mate",
-            "tekst": "Pa to je onaj iz aviona!"
+            "tekst": "Ovaj gospodin spava još od dvorane."
           },
           {
             "tko": "haruka",
@@ -45,13 +45,13 @@
           },
           {
             "tko": "mate",
-            "tekst": "Spavali smo rame uz rame cijelu noć. Ne znam kako se zove."
+            "tekst": "Samo po disanju."
           },
           {
             "tko": null,
             "slika": "portret-jozo",
             "naslov": "Sir Jozo",
-            "tekst": "(Sir Jozo stoji mu na glavi. Obojici je udobno.)"
+            "tekst": "(Sir Jozo mu stoji na glavi i čita mu novine. Upravo je okrenuo stranicu.)"
           }
         ]
       },
@@ -80,11 +80,11 @@
           },
           {
             "tko": "mate",
-            "tekst": "Imam. I zabranu na tatinom autu."
+            "tekst": "Imam. I zabranu na tatinom autu, doživotnu."
           },
           {
             "tko": "haruka",
-            "tekst": "Savršeno. Kulen je vozač, a ti samo držiš volan."
+            "tekst": "Savršeno! Kulen vozi, a ti samo držiš volan."
           }
         ]
       }
@@ -99,7 +99,7 @@
         "poslije": [
           {
             "tko": null,
-            "tekst": "(Slikali su se svi. Nitko se nije mogao pomaknuti, pa su na slici i svi ostali.)"
+            "tekst": "(Slikali su se svi. Nitko se nije mogao pomaknuti, pa su na slici kulen i šest laktova.)"
           }
         ]
       },
@@ -112,7 +112,7 @@
         "poslije": [
           {
             "tko": "haruka",
-            "tekst": "Kriška je prošla cijeli vagon iz ruke u ruku i vratila se s napojnicom. Ovo je uredna zemlja."
+            "tekst": "Kriška je obišla cijeli vagon, iz ruke u ruku. Vratila se napojnica. I čačkalica."
           }
         ]
       },
@@ -130,7 +130,7 @@
         ]
       }
     ],
-    "dolazak": "Vrata su se otvorila i Mate je ispao na pravoj postaji.\nHaruka kaže da je to ovdje tehnika."
+    "dolazak": "Vrata su se otvorila i Mate je ispao na pravoj postaji.\nNetko u bijelim rukavicama zadovoljno je kimnuo."
   },
   "drift": {
     "vozilo": "brzi-vlak",
@@ -154,7 +154,7 @@
           },
           {
             "tko": "trener",
-            "tekst": "Zbog toga i jest neugodno."
+            "tekst": "Njezin. Zato i jest neugodno."
           }
         ]
       },
@@ -170,7 +170,7 @@
           },
           {
             "tko": "aoki",
-            "tekst": "Molim? Je li to vozilo u ruksaku?"
+            "tekst": "Ne tako glasno, molim. Strojovođa je osjetljiv. Je li to vozilo u ruksaku?"
           },
           {
             "tko": "mate",
@@ -232,7 +232,7 @@
         "poslije": [
           {
             "tko": "aoki",
-            "tekst": "Onda ima pravo na sjedalo do prozora. Izvolite i jastuk za vozilo."
+            "tekst": "Onda ima pravo na sjedalo do prozora. Vi, nažalost, niste sportski."
           }
         ]
       },
@@ -258,7 +258,7 @@
         "poslije": [
           {
             "tko": "aoki",
-            "tekst": "Oldtimer ima popust! Treba samo ispuniti ovih četrnaest obrazaca."
+            "tekst": "Oldtimer ima popust! Ispunite ovih četrnaest obrazaca. Imate šest sekundi."
           }
         ]
       }
@@ -284,7 +284,7 @@
           },
           {
             "tko": "mate",
-            "tekst": "Upisan, ovjeren i malo ljepljiv."
+            "tekst": "Upisan, ovjeren i malo ljepljiv. Kao i ja."
           }
         ]
       },
@@ -423,7 +423,7 @@
           },
           {
             "tko": "taro",
-            "tekst": "To je znak poštovanja. Vratit će se do Nare."
+            "tekst": "To je znak poštovanja. Lijeva se vraća do Nare, a desna kad joj oprostite."
           }
         ]
       },
@@ -439,7 +439,7 @@
           },
           {
             "tko": "taro",
-            "tekst": "Sayuri ga je zadržala. Teta Kata i ona sad razmjenjuju recepte."
+            "tekst": "Sayuri ga je zadržala. Teta Kata i ona sad se natječu tko će dulje šutjeti."
           }
         ]
       },
@@ -461,7 +461,7 @@
           },
           {
             "tko": "taro",
-            "tekst": "Meni sigurno ne. Mene znaju."
+            "tekst": "Meni sigurno ne. Meni dovikuju brojeve fizioterapeuta."
           }
         ]
       },
@@ -492,7 +492,7 @@
         "poslije": [
           {
             "tko": "taro",
-            "tekst": "Samo pjevajte! Od toga još brže bježim."
+            "tekst": "Samo pjevajte! Još nikad nisam ovako brzo bježao od gostiju koje vučem."
           }
         ]
       },
@@ -543,7 +543,7 @@
           },
           {
             "tko": "nana",
-            "tekst": "Na brodu će misliti da je to zaštita od krivotvorenja."
+            "tekst": "Na brodu će misliti da je to zaštita od krivotvorenja. Broj 7 je i nju pojeo."
           }
         ]
       },
@@ -585,7 +585,7 @@
           },
           {
             "tko": "nana",
-            "tekst": "Njega bih na tvom mjestu sakrila."
+            "tekst": "Njega sakrij. Ti nisi dovoljno začinjen."
           }
         ]
       }
@@ -663,7 +663,7 @@
           },
           {
             "tko": "ling",
-            "tekst": "To objašnjava finale. Gledali smo ga svi, dvaput."
+            "tekst": "To objašnjava finale. Gledali smo ga svi, dvaput. Prvi put smo mislili da je kvar."
           }
         ]
       },
@@ -686,23 +686,19 @@
           },
           {
             "tko": "hrkac",
-            "tekst": "Mladiću, pratite li vi mene?"
+            "tekst": "...senf..."
           },
           {
             "tko": "mate",
-            "tekst": "Ja vas?!"
+            "tekst": "Gospodine, vašu smo postaju sigurno već prošli."
           },
           {
-            "tko": "hrkac",
-            "tekst": "Avion, metro, a sad i brod. Da ne spavam ovako čvrsto, zabrinuo bih se."
+            "tko": null,
+            "tekst": "(Gospodin se okrene na drugi bok. Novine se okrenu s njim.)"
           },
           {
             "tko": "mate",
-            "tekst": "A kako se vi uopće zovete?"
-          },
-          {
-            "tko": "hrkac",
-            "tekst": "Ja sam... hrrrr..."
+            "tekst": "Dobro. Laku noć i vama."
           }
         ]
       },
@@ -765,7 +761,7 @@
           },
           {
             "tko": "ling",
-            "tekst": "Šangaj. Ona dva najviša su mi susjedi."
+            "tekst": "Šangaj. Ona dva najviša su mi susjedi. Uzimaju mi sunce od devet do pet."
           }
         ]
       }
@@ -780,7 +776,7 @@
         "poslije": [
           {
             "tko": "ling",
-            "tekst": "Najčišća deklaracija koju sam ikad dobila. Izvolite bon za doručak."
+            "tekst": "Najčišća deklaracija koju sam ikad dobila. Izvolite bon za doručak. Za vozilo."
           }
         ]
       },
@@ -859,7 +855,7 @@
           },
           {
             "tko": "lan",
-            "tekst": "Ovaj vagon. I sljedeća tri."
+            "tekst": "Ovaj vagon. I sljedeća tri. Strojovođa je u drugom redu, lijevo."
           }
         ]
       },
@@ -876,7 +872,7 @@
           },
           {
             "tko": "mate",
-            "tekst": "Znam. Samo kažem."
+            "tekst": "Znam. I ovaj u mojoj kuhinji ima tri brzine, pa nijedna ne radi."
           }
         ]
       },
@@ -892,7 +888,7 @@
           },
           {
             "tko": "robot",
-            "tekst": "Bio je vrlo hrabar."
+            "tekst": "Bio je vrlo hrabar. Ima to od mene."
           }
         ]
       }
@@ -938,7 +934,7 @@
         ]
       }
     ],
-    "dolazak": "Robot je mahao s perona\ndok mu se nije ispraznila baterija."
+    "dolazak": "Robot je prvi izašao i svima otvorio vrata,\niako su već bila otvorena."
   },
   "peking": {
     "vozilo": "trokolica-vozi",
@@ -958,7 +954,7 @@
           },
           {
             "tko": "dong",
-            "tekst": "Drugi je u redu od utorka."
+            "tekst": "Drugi je u redu od utorka. Trećeg ne spominji, čuje nas."
           }
         ]
       },
@@ -983,7 +979,7 @@
           },
           {
             "tko": "dong",
-            "tekst": "Šezdeset jedan. Uvijek jedan više."
+            "tekst": "Šezdeset jedan. Uvijek jedan više. Vozio sam i devedeset. Uzalud."
           }
         ]
       },
@@ -1079,7 +1075,7 @@
           },
           {
             "tko": "fen",
-            "tekst": "Samo do dna, pa natrag. Imam osjećaj da danas dolazi još netko."
+            "tekst": "Samo do dna, pa natrag. Netko mora biti ondje kad stigne treći gost."
           }
         ]
       },
@@ -1185,7 +1181,7 @@
           },
           {
             "tko": "mate",
-            "tekst": "Nitko ga ne poznaje. On samo uvijek stigne prvi."
+            "tekst": "Nitko ga ne poznaje. On samo spava ondje kamo ja tek idem."
           },
           {
             "tko": "su",
@@ -1197,7 +1193,7 @@
           },
           {
             "tko": "su",
-            "tekst": "Znam. Zato će predavanje biti kratko."
+            "tekst": "Znam. Zato će predavanje biti kratko. Rasprava, bojim se, neće."
           }
         ]
       },
@@ -1218,27 +1214,27 @@
           },
           {
             "tko": "su",
-            "tekst": "Vaša. Naša se još kiti."
+            "tekst": "Vaša. Naša se još kiti. Ona uvijek kasni kad se kiti."
           }
         ]
       },
       {
         "redci": [
           {
+            "tko": "mate",
+            "tekst": "Gospodine, recite mi barem kako se zovete!"
+          },
+          {
             "tko": "hrkac",
-            "tekst": "Mladiću, opet vi. Zar vi nikad ne spavate?"
+            "tekst": "...senf..."
           },
           {
             "tko": "mate",
-            "tekst": "Recite mi barem kako se zovete!"
-          },
-          {
-            "tko": "hrkac",
-            "tekst": "Piše na karti, iznad kreveta."
+            "tekst": "Drago mi je. Ja sam Mate."
           },
           {
             "tko": null,
-            "tekst": "(Na karti piše: donji krevet, gospodin H. Ostatak je prekriven jastukom.)"
+            "tekst": "(Gospodin se ne probudi, ali mu novine pristojno zašušte.)"
           }
         ]
       }
@@ -1312,7 +1308,7 @@
           },
           {
             "tko": "gao",
-            "tekst": "Zato i brojim naglas."
+            "tekst": "Zato i brojim naglas. Kad utihnem, netko me gurne."
           }
         ]
       },
@@ -1353,7 +1349,7 @@
           },
           {
             "tko": "gao",
-            "tekst": "Njemu bolje stoji."
+            "tekst": "Njemu bolje stoji. A i zna zavoje."
           }
         ]
       }
@@ -1394,7 +1390,7 @@
         "poslije": [
           {
             "tko": "gao",
-            "tekst": "Tisuću sto četrdeset sedam. Točno, i bez preskakanja! To se plaća."
+            "tekst": "Tisuću sto četrdeset sedam. Točno! Ja ih uvijek dobijem devetsto. To se plaća."
           }
         ]
       }
@@ -1440,7 +1436,7 @@
           },
           {
             "tko": "luo",
-            "tekst": "To je stijena. Vi ste ono lijevo."
+            "tekst": "To je stijena. Vi ste ono lijevo, naopako."
           }
         ]
       },
@@ -1455,22 +1451,18 @@
             "tekst": "To je samo rub tajfuna. Zato i brod čeka."
           },
           {
-            "tko": "an",
-            "tekst": "Jedna gospođa zove na svakoj postaji i pita je li u vagonu propuh."
-          },
-          {
             "tko": "mate",
-            "tekst": "Zvuči kao moja mama."
+            "tekst": "Kapetan bi čekao i bez tajfuna. Njemu je ovo polazna stanica."
           },
           {
             "tko": "an",
-            "tekst": "Sve one zvuče tako."
+            "tekst": "Znam. Zvao je da pita imamo li rezervni volan."
           },
           {
             "tko": null,
             "slika": "portret-jozo",
             "naslov": "Sir Jozo",
-            "tekst": "(Sir Jozo se zagleda u prozor. Predugo.)"
+            "tekst": "(Sir Jozo se zagleda u prozor. Perje mu već stoji u smjeru vjetra.)"
           }
         ]
       }

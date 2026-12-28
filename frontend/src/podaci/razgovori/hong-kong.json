@@ -1,34 +1,34 @@
 {
   "uvod": [
     {
-      "tko": "mate",
-      "tekst": "Hong Kong! Stigli smo! Gdje je brod?"
-    },
-    {
-      "tko": "mok",
-      "tekst": "S druge strane zaljeva. Ali prvo carina. Što prijavljujete?"
+      "tko": "an",
+      "tekst": "Hong Kong, zadnja postaja! Dalje idu samo brodovi i oni koji su zaspali."
     },
     {
       "tko": "mate",
-      "tekst": "Kulen."
+      "tekst": "Stigli smo! Gdje je brod?"
     },
     {
-      "tko": "mok",
-      "tekst": "Hrana ide na šalter 7."
+      "tko": "an",
+      "tekst": "S druge strane zaljeva. Ali prvo carina. Jedan šalter je za hranu, a drugi za vozila."
     },
     {
       "tko": "mate",
-      "tekst": "Ima pečat s Fujija. Službeno je vozilo."
+      "tekst": "A koji je za kulen?"
     },
     {
-      "tko": "mok",
-      "tekst": "Vozila idu na šalter 3. A što s vozilom koje se jede?"
+      "tko": "an",
+      "tekst": "Zid između njih. Tražite carinicu Mok, na sredini obale. Ona radi na oba."
     },
     {
-      "tko": null,
-      "slika": "portret-jozo",
-      "naslov": "Sir Jozo",
-      "tekst": "(Sir Jozo krilom pokaže na zid između šaltera. Ondje je nacrtan obris i upitnik.)"
+      "tko": "an",
+      "tekst": "Evo vam onaj mali ručnik. Na carini se svakome malo oznoji vozilo."
+    }
+  ],
+  "spavac": [
+    {
+      "tko": "mate",
+      "tekst": "Pusti čovjeka, neka spava. Još malo, pa ću i ja."
     }
   ],
   "tocke": {
@@ -74,16 +74,6 @@
       {
         "tko": "mok",
         "tekst": "Za to imamo obrazac. I on je lijep."
-      },
-      {
-        "tko": "mate",
-        "tekst": "Čudno. Mama danas nije zvala."
-      },
-      {
-        "tko": null,
-        "slika": "portret-jozo",
-        "naslov": "Sir Jozo",
-        "tekst": "(Sir Jozo se zakašlje. Dugo i sadržajno.)"
       }
     ]
   },
@@ -113,7 +103,7 @@
         },
         {
           "tko": "lok",
-          "tekst": "Prvaci sjede gore, naprijed, u sredini. Gledao sam finale odande, na tri ekrana odjednom."
+          "tekst": "Prvaci sjede gore, naprijed, u sredini. Odande sam gledao finale. Tramvaj je zasad vozio sam. Bolje nego ja."
         }
       ],
       "poslije": [
@@ -140,27 +130,45 @@
         },
         {
           "tko": "kit",
-          "tekst": "Veseo. Od jutra maše svima. I galebovima. Jednom kontejneru dvaput."
+          "tekst": "Veseo. Od jutra najavljuje stanice. Zasad je najavio more. Dvaput."
         },
         {
           "tko": "mate",
-          "tekst": "Zvuči poznato, a ne znam odakle."
+          "tekst": "To je Stipe! On je prije vozio autobus!"
         },
         {
           "tko": "kit",
-          "tekst": "Tako kažu svi koji ga sretnu četvrti put."
+          "tekst": "Vidi se. Na pramac je stavio retrovizor."
         }
       ],
       "poslije": [
         {
           "tko": "kit",
-          "tekst": "Konop ide ukrug i bez stajanja. Kao i kapetanove priče."
+          "tekst": "Konop ide ukrug i bez stajanja. Kao i kapetan, dok nije našao izlaz iz luke."
         }
       ]
     },
     "mok": {
       "uputa": "Razgovaraj s carinicom Mok",
       "prvi": [
+        {
+          "tko": "mok",
+          "tekst": "Što prijavljujete?"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Kulen. Ima pečat s Fujija. Službeno je vozilo."
+        },
+        {
+          "tko": "mok",
+          "tekst": "Hrana ide na šalter 7, vozila na šalter 3. A što s vozilom koje se jede?"
+        },
+        {
+          "tko": null,
+          "slika": "portret-jozo",
+          "naslov": "Sir Jozo",
+          "tekst": "(Sir Jozo krilom pokaže na zid između šaltera. Ondje je nacrtan obris i upitnik.)"
+        },
         {
           "tko": "mok",
           "tekst": "Šalter 3 kaže da je hrana. Šalter 7 kaže da je vozilo."
@@ -179,17 +187,13 @@
         },
         {
           "tko": "mok",
-          "tekst": "Treba mi dokaz da vozi i dokaz da se jede. Najbolje istodobno."
-        },
-        {
-          "tko": "mok",
-          "tekst": "Čaj? Naš je s mlijekom i jak kao pravilnik. Od njega se ne spava do idućeg obrasca."
+          "tekst": "Treba mi dokaz da vozi i dokaz da se jede. Najbolje istodobno. I molim vas, ne govorite šalteru 3 da ste razgovarali sa mnom."
         }
       ],
       "podsjetnik": [
         {
           "tko": "mok",
-          "tekst": "Danas sam se jedanaest puta preselila sa šaltera na šalter. Imate li dokaz?"
+          "tekst": "Danas sam se jedanaest puta preselila sa šaltera na šalter. Jednom sam se putem i srela. Imate li dokaz?"
         }
       ],
       "izbor": {
@@ -261,7 +265,7 @@
       "rijeseno": [
         {
           "tko": "mok",
-          "tekst": "Papiri su čisti. Preko zaljeva vozi mali trajekt, ali kapetan je otišao po tortice. Možete li pristati sami?"
+          "tekst": "Papiri su čisti. Preko zaljeva vozi mali trajekt, ali njegov je kapetan otišao po tortice. Možete li pristati sami?"
         }
       ],
       "obavijest": "Kulen je prošao carinu.\nJavi se carinici Mok kad si spreman za trajekt."

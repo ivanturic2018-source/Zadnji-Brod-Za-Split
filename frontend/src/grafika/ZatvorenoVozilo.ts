@@ -113,11 +113,6 @@ export class ZatvorenoVozilo extends Phaser.GameObjects.Container implements Voz
     if (!this.raspored.mateVozi) this.mate.setFrame(KADAR_ZMIRI);
   }
 
-  bezPutnika(): this {
-    for (const dio of [this.mate, this.kulen, this.jozo]) dio.setVisible(false);
-    return this;
-  }
-
   osvjezi(dt: number): void {
     this.vrijeme += dt;
     this.tijelo.y = this.raspored.leti ? Math.round(Math.sin(this.vrijeme * 1.7) * 2) : this.vrijeme % 0.36 < 0.08 ? -1 : 0;

@@ -90,7 +90,7 @@
     }
   },
   "hrkac": {
-    "ime": "Gospodin koji hrče",
+    "ime": "Gospodin koji spava",
     "izgled": {
       "koza": "#eeb489",
       "kosa": "#8d83a3",
@@ -99,7 +99,23 @@
       "dolje": "#4a4660",
       "brkovi": true,
       "star": true,
-      "pozadina": "#6b7a9e"
+      "pozadina": "#6b7a9e",
+      "sal": "#b8352f",
+      "novine": true
+    }
+  },
+  "sudac": {
+    "ime": "Sudac H",
+    "izgled": {
+      "koza": "#eeb489",
+      "kosa": "#8d83a3",
+      "frizura": "celav",
+      "gore": "#8a7a5a",
+      "dolje": "#4a4660",
+      "brkovi": true,
+      "star": true,
+      "pozadina": "#6b7a9e",
+      "sal": "#b8352f"
     }
   },
   "reika": {
@@ -679,6 +695,62 @@
       "brkovi": true,
       "star": true,
       "pozadina": "#c9d4b0"
+    }
+  },
+  "kondo": {
+    "ime": "Vozač Kondo",
+    "izgled": {
+      "koza": "#e8b48a",
+      "kosa": "#d8d0dc",
+      "frizura": "kratka",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#c25a2f",
+      "gore": "#c25a2f",
+      "dolje": "#33335c",
+      "brkovi": true,
+      "star": true,
+      "pozadina": "#f2d7a8"
+    }
+  },
+  "mori": {
+    "ime": "Gurač Mori",
+    "izgled": {
+      "koza": "#f0c69c",
+      "kosa": "#2a2036",
+      "frizura": "kratka",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#5a3f7a",
+      "gore": "#5a3f7a",
+      "dolje": "#2c2540",
+      "tregeri": "#fff1d0",
+      "pozadina": "#a9dcc4"
+    }
+  },
+  "endo": {
+    "ime": "Strojovođa Endo",
+    "izgled": {
+      "koza": "#efc096",
+      "kosa": "#8d8494",
+      "frizura": "kratka",
+      "pokrivalo": "silterica",
+      "bojaPokrivala": "#7a3340",
+      "gore": "#7a3340",
+      "dolje": "#33283a",
+      "naocale": true,
+      "pozadina": "#cfe0a0"
+    }
+  },
+  "bai": {
+    "ime": "Strojovođa Bai",
+    "izgled": {
+      "koza": "#e0a878",
+      "kosa": "#3a2a3a",
+      "frizura": "kratka",
+      "brada": true,
+      "pokrivalo": "letacka",
+      "gore": "#4a6a4a",
+      "dolje": "#33404a",
+      "pozadina": "#d9c3e8"
     }
   }
 }

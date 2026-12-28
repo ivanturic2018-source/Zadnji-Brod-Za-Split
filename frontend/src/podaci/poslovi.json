@@ -25,11 +25,11 @@
       "zbunjen": 0.3
     },
     "neuspjeh": {
-      "prizor": "Tko pritisne čaj, sada dobije juhu.\nNitko se zasad nije požalio.",
+      "prizor": "Tko pritisne čaj, sada dobije juhu.\nJedan je gospodin pritisnuo triput i pozvao obitelj.",
       "poslije": [
         {
           "tko": "fumiko",
-          "tekst": "Zanimljiv raspored. Evo ti petsto jena. Po maminom tečaju to je pet."
+          "tekst": "Zanimljiv raspored. Sad ni automat ne zna što želi. Evo ti petsto jena. Po maminom tečaju to je pet."
         }
       ]
     }
@@ -63,7 +63,7 @@
       "poslije": [
         {
           "tko": "reika",
-          "tekst": "Nazvat ćemo to zaštitnim slojem. Evo ti petsto jena. Po maminom tečaju to je pet."
+          "tekst": "Nazvat ćemo to zaštitnim slojem. Štiti od pogleda. Evo ti petsto jena. Po maminom tečaju to je pet."
         }
       ]
     }
@@ -94,7 +94,7 @@
       "poslije": [
         {
           "tko": "hana",
-          "tekst": "Do pola je već pola. Evo ti petsto jena. Po maminom tečaju to je pet."
+          "tekst": "Do pola je već pola. Druga polovica ionako čeka srpanj. Evo ti petsto jena. Po maminom tečaju to je pet."
         }
       ]
     }
@@ -152,7 +152,7 @@
       "poslije": [
         {
           "tko": "nana",
-          "tekst": "Barem se nitko nije mučio s penjanjem. Evo ti petsto jena. Po maminom tečaju to je pet."
+          "tekst": "Barem se nitko nije mučio s penjanjem. Broj 7 ti šalje pozdrav i žlicu. Evo ti petsto jena. Po maminom tečaju to je pet."
         }
       ]
     }
@@ -182,7 +182,7 @@
       "poslije": [
         {
           "tko": "yuka",
-          "tekst": "Barem su se svi za stolovima upoznali. Evo ti petsto jena. Po maminom tečaju to je pet."
+          "tekst": "Barem su se svi za stolovima upoznali. Dvoje se selo zajedno. Evo ti petsto jena. Po maminom tečaju to je pet."
         }
       ]
     }
@@ -212,7 +212,7 @@
       "poslije": [
         {
           "tko": "bo",
-          "tekst": "Tajanstvene kutije se isto prodaju. Evo ti četrdeset juana. Po maminom tečaju to je pet."
+          "tekst": "Tajanstvene kutije se isto prodaju. Jednu sam upravo kupio ja. Evo ti četrdeset juana. Po maminom tečaju to je pet."
         }
       ]
     }
@@ -256,7 +256,7 @@
       "poslije": [
         {
           "tko": "hu",
-          "tekst": "Nije pao, odmara se. Evo ti četrdeset juana. Po maminom tečaju to je pet."
+          "tekst": "Nije pao, odmara se. Krov ga je već zavolio. Evo ti četrdeset juana. Po maminom tečaju to je pet."
         }
       ]
     }
@@ -287,7 +287,7 @@
       "poslije": [
         {
           "tko": "shi",
-          "tekst": "Fali ih sto. Ili je sto previše. Evo ti četrdeset juana. Po maminom tečaju to je pet."
+          "tekst": "Fali ih sto. Ili je sto previše. Zid se zasad ne buni. Evo ti četrdeset juana. Po maminom tečaju to je pet."
         }
       ]
     }
@@ -324,7 +324,7 @@
       "poslije": [
         {
           "tko": "jin",
-          "tekst": "Ovo više nije rezanac, ovo je remen. Evo ti četrdeset juana. Po maminom tečaju to je pet."
+          "tekst": "Ovo više nije rezanac, ovo je remen. Stoji mi. Evo ti četrdeset juana. Po maminom tečaju to je pet."
         }
       ]
     },
@@ -430,7 +430,7 @@
       "poslije": [
         {
           "tko": "kit",
-          "tekst": "Galeb je barem dobro privezan. Evo ti četrdeset pet dolara. Po maminom tečaju to je pet."
+          "tekst": "Galeb je barem dobro privezan. Brod je otišao po uže. Evo ti četrdeset pet dolara. Po maminom tečaju to je pet."
         }
       ]
     }

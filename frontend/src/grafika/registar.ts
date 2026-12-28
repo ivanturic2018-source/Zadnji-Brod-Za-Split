@@ -36,6 +36,8 @@ import { KADAR_OKRET, PLOCICA, nacrtajPlocicu, nacrtajPlocu } from './ploca';
 import { Platno } from './platno';
 import * as putem from './putem';
 import * as sangaj from './sangaj';
+import * as fore from './fore';
+import * as spavac from './spavac';
 import * as split from './split';
 import * as sucelje from './sucelje';
 import * as tokio from './tokio';
@@ -75,7 +77,7 @@ function saSvjetlima(ime: string, sirina: number, visina: number, crtaj: Slika['
  * Sve slike u igri. Ključ je ujedno ime PNG datoteke: kad u public/slike postoji
  * npr. "mate.png" istih dimenzija, igra koristi nju umjesto crteža iz koda.
  */
-const SLIKE: Record<string, Slika> = {
+export const SLIKE: Record<string, Slika> = {
   mate: { sirina: 16, visina: 24, kadrova: BROJ_KADROVA_MATE, crtaj: (p, kadar) => nacrtajMatu(p, kadar, STILOVI[odabrana()]) },
   jozo: { sirina: 16, visina: 16, kadrova: 4, crtaj: nacrtajJozu },
   'portret-jozo': { sirina: 32, visina: 32, crtaj: nacrtajPortretJoze },
@@ -107,6 +109,19 @@ const SLIKE: Record<string, Slika> = {
   ...saSvjetlima('ramen', 112, 88, tokio.nacrtajRamen, tokio.nacrtajSvjetlaRamena),
   ...saSvjetlima('automati', 83, 46, tokio.nacrtajAutomate, tokio.nacrtajSvjetlaAutomata),
   ...saSvjetlima('metro-ulaz', 76, 64, tokio.nacrtajMetroUlaz, tokio.nacrtajSvjetlaMetroa),
+  'znak-sunce': { sirina: 31, visina: 54, crtaj: fore.nacrtajSunceZabranjeno },
+  'patka-stalak': { sirina: 37, visina: 29, crtaj: fore.nacrtajPatku },
+  'list-kovceg': { sirina: 28, visina: 23, crtaj: fore.nacrtajListSKovcegom },
+  'red-jelen': { sirina: 64, visina: 38, crtaj: fore.nacrtajRedSJelenom },
+  'kraj-reda': { sirina: 58, visina: 54, crtaj: fore.nacrtajKrajReda },
+  'usisavac-plese': { sirina: 31, visina: 23, crtaj: fore.nacrtajUsisavac },
+  'brzina-bake': { sirina: 43, visina: 54, crtaj: fore.nacrtajBrzinuZaBake },
+  'trazi-se-opeka': { sirina: 50, visina: 52, crtaj: fore.nacrtajTraziSeOpeka },
+  'ratnik-rucak': { sirina: 31, visina: 46, crtaj: fore.nacrtajRatnikaNaRucku },
+  'panda-pauza': { sirina: 40, visina: 50, crtaj: fore.nacrtajPanduNaPauzi },
+  'kormoran-rucak': { sirina: 70, visina: 34, crtaj: fore.nacrtajKormoranaZaRucak },
+  'galeb-kapetan': { sirina: 34, visina: 42, crtaj: fore.nacrtajGalebaKapetana },
+  'automat-rukav': { sirina: 46, visina: 54, crtaj: tokio.nacrtajAutomatRukav },
   onigiri: { sirina: 64, visina: 54, crtaj: tokio.nacrtajOnigiri },
   kamera: { sirina: 27, visina: 38, crtaj: tokio.nacrtajKameru },
   semafor: { sirina: 19, visina: 64, crtaj: tokio.nacrtajSemafor },
@@ -164,7 +179,7 @@ const SLIKE: Record<string, Slika> = {
   'hrpa-snijega': { sirina: 54, visina: 30, crtaj: fuji.nacrtajHrpu },
   snjegovic: { sirina: 29, visina: 37, crtaj: fuji.nacrtajSnjegovica },
   'suvenir-fuji': { sirina: 32, visina: 32, crtaj: fuji.nacrtajPecat },
-  'mali-camac': { sirina: 42, visina: 30, kadrova: 2, crtaj: fuji.nacrtajCamac },
+  'mali-camac': { sirina: 42, visina: 30, kadrova: 3, crtaj: fuji.nacrtajCamac },
   'znak-staze': { sirina: 24, visina: 14, kadrova: 4, crtaj: fuji.nacrtajZnakStaze },
   'dvoriste-snijeg': { sirina: 320, visina: 165, crtaj: fuji.nacrtajDvoriste },
   lopata: { sirina: 25, visina: 25, crtaj: fuji.nacrtajLopatu },
@@ -437,8 +452,21 @@ const SLIKE: Record<string, Slika> = {
   dok: { sirina: hongkong.DOK.sirina, visina: 180, kadrova: hongkong.DOK.vrsta, crtaj: hongkong.nacrtajDok },
   mostic: { sirina: 74, visina: 53, crtaj: hongkong.nacrtajMostic },
 
-  kabine: { sirina: 320, visina: 180, crtaj: kraj.nacrtajKabine },
-  zastor: { sirina: 118, visina: 130, crtaj: kraj.nacrtajZastor },
+  'paluba-brod': { sirina: 320, visina: 180, crtaj: kraj.nacrtajPalubuMaestrala },
+  'spavac-tokio': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('tokio') },
+  'spavac-drift': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('drift') },
+  'spavac-fuji': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('fuji') },
+  'spavac-kyoto': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('kyoto') },
+  'spavac-nara': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('nara') },
+  'spavac-osaka': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('osaka') },
+  'spavac-sangaj': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('sangaj') },
+  'spavac-peking': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('peking') },
+  'spavac-zid': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('zid') },
+  'spavac-guilin': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('guilin') },
+  'spavac-hong-kong': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('hong-kong') },
+  'spavac-brod': { ...spavac.SPAVAC, kadrova: 2, crtaj: spavac.nacrtajSpavaca('brod') },
+  'spavac-xian': { ...spavac.SPAVAC_SIROKI, kadrova: 2, crtaj: spavac.nacrtajSpavacaXian },
+  'spavac-chengdu': { ...spavac.SPAVAC_SIROKI, kadrova: 2, crtaj: spavac.nacrtajSpavacaChengdu },
   'kuhinja-velika': { sirina: 320, visina: 180, crtaj: kraj.nacrtajKuhinjuVeliku },
   'stol-kuhinja': { sirina: 170, visina: 44, crtaj: kraj.nacrtajStolKuhinja },
   pladanj: { sirina: 54, visina: 24, kadrova: 4, crtaj: kraj.nacrtajPladanj },
@@ -453,12 +481,15 @@ const SLIKE: Record<string, Slika> = {
   'paluba-teretni': { sirina: 320, visina: 180, crtaj: kraj.nacrtajPalubu },
 
   karta: { sirina: 320, visina: 180, crtaj: nacrtajKartu },
-  'uvod-kuhinja': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajKuhinju },
-  'uvod-karta': { ...uvod.UVOD_KARTA, crtaj: uvod.nacrtajKartuZaLet },
-  'uvod-avion': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajAvion },
-  'uvod-sjedala': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajSjedala },
+  'uvod-kuhinja': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajMaminuKuhinju },
+  'uvod-aerodrom': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajAerodrom },
   'uvod-dvorana': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajDvoranu },
   'uvod-staza': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajStazu },
+  'uvod-nizbrdo': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajNizbrdo },
+  'uvod-par': { ...uvod.UVOD_PAR, crtaj: uvod.nacrtajPar },
+  'uvod-cilj': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajCiljUtrke },
+  'uvod-stolica': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajUzStolicu },
+  'uvod-poziv': { ...uvod.UVOD_SLIKA, crtaj: uvod.nacrtajPoziv },
 
   'more-daleko': { sirina: putem.KRUG, visina: 180, crtaj: split.nacrtajMore },
   'split-sredina': { sirina: 720, visina: 180, crtaj: (p) => split.nacrtajSredinu(p, 720) },

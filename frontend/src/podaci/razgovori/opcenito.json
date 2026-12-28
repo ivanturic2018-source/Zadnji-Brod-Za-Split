@@ -1,26 +1,27 @@
 {
   "nedostaje": {
-    "novac": "Za to nemaš dovoljno novca.",
-    "kulen": "Za to nemaš dovoljno kulena."
+    "novac": "Nemaš dovoljno novca. Mate je brojio dvaput.",
+    "kulen": "Nemaš dovoljno kulena. Špaga se ne računa."
   },
   "san": {
     "jozo": [
       { "tko": null, "zvuk": "pijetao", "tekst": "Mate je zaspao na nogama. Jozo mu je kukuriknuo ravno u uho." },
       { "tko": "mate", "tekst": "Budan sam! Budan sam." },
-      { "tko": null, "tekst": "Jozo ga gleda. Taj pogled kaže: idući put spavaš." }
+      { "tko": null, "tekst": "Jozo ga gleda. Taj pogled kaže: idući put naplaćujem." }
     ],
     "prespavao": [
-      { "tko": null, "tekst": "Mate je zaspao od umora i prespavao puna 3 sata." },
+      { "tko": null, "tekst": "Mate je zaspao od umora i prespavao puna 3 sata. Sanjao je da je stigao na vrijeme." },
       { "tko": "mate", "tekst": "Samo sam zatvorio oči. Koliko je sati?!" }
     ]
   },
+  "spavac": { "uputa": "Gospodin koji spava" },
   "mama": {
     "zaglavlje": "Zvoni mobitel. Zove mama.",
     "javiSe": "Javi se",
     "neJaviSe": "Pravi se da ne čuješ",
     "pitanje": { "tko": "mama", "tekst": "Di si? Jesi jeo? Jel kulen čitav?" },
     "propusteno": [
-      { "tko": null, "tekst": "Mobitel je prestao zvoniti. Mama to pamti, i pamtit će." }
+      { "tko": null, "tekst": "Mobitel je prestao zvoniti. Mama to pamti. Vodi i bilježnicu." }
     ]
   },
   "polazak": {

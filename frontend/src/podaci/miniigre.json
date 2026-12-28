@@ -58,13 +58,13 @@
       "pardon": [
         "Pardon!",
         "Oprostite!",
-        "Moja greška!",
-        "Ispričavam se!"
+        "Opet vi!",
+        "Lijep ruksak!"
       ],
       "bijeg": "Opet je preko!"
     },
     "komentari": {
-      "odlicno": "Haruka: \"Kao da si odrastao ovdje. Stavljam te u špicu.\"",
+      "odlicno": "Haruka: \"Kao da si odrastao ovdje. Semafor te već pozdravlja.\"",
       "prolaz": "Haruka: \"Svi su ti se ispričali. Čak i oni koje nisi ni taknuo.\"",
       "lose": "Haruka: \"Na kraju je kulen prešao k tebi. Čekao je zeleno.\""
     }
@@ -108,7 +108,7 @@
       "suparnik": "{ime}: {broj}",
       "suparnici": {
         "odlicno": "Kranjska",
-        "prolaz": "Hrenovka"
+        "prolaz": "Debrecinka"
       },
       "kreni": "Kreni!",
       "upisano": "Upisano: {broj}",
@@ -117,7 +117,7 @@
     },
     "komentari": {
       "odlicno": "Sato: \"Rekord staze. Kranjska traži da se mjeri i duljina.\"",
-      "prolaz": "Sato: \"Kranjskoj je istekao rok. Zlato ide kulenu.\"",
+      "prolaz": "Sato: \"Kranjskoj je istekao rok. Trajanja. Zlato ide kulenu.\"",
       "lose": "Sato: \"Ostali su odustali ili su pojedeni. Čestitam.\""
     }
   },
@@ -185,8 +185,8 @@
       "cilj": "Cilj: {broj} s"
     },
     "komentari": {
-      "odlicno": "Daichi: \"Pečat je još topao. I vi ste.\"",
-      "prolaz": "Daichi: \"Uredno ste stigli. Udahnite, pa pečat.\"",
+      "odlicno": "Daichi: \"Rekord. Planina vas nije ni primijetila.\"",
+      "prolaz": "Daichi: \"Prvo udahnite. Pečat ne ide na plavo.\"",
       "lose": "Daichi: \"Ured je zatvoren, ali kulen je ušao kroz sandučić.\""
     }
   },
@@ -239,7 +239,7 @@
     },
     "komentari": {
       "odlicno": "Sayuri: \"Tako tiho nije bilo ni kad nas nema.\"",
-      "prolaz": "Sayuri: \"Čaj je dobar. Pod je popio svoj dio.\"",
+      "prolaz": "Sayuri: \"Čaj je dobar. Pod je popio svoj dio i zahvalio.\"",
       "lose": "Sayuri: \"Vidimo se sutra. Isti čaj, ispočetka.\""
     }
   },
@@ -299,7 +299,7 @@
     },
     "komentari": {
       "odlicno": "Midori: \"Krdo te primilo. Sutra imaš prvu smjenu.\"",
-      "prolaz": "Midori: \"Karta je cijela. Džepovi su bili suvišni.\"",
+      "prolaz": "Midori: \"Karta je cijela. Hlače više nisu, ali tko gleda.\"",
       "lose": "Midori: \"Vratili su ti KONG. Ostalo su zadržali.\""
     }
   },
@@ -344,7 +344,7 @@
     },
     "komentari": {
       "odlicno": "Ren: \"Red je sit. To se nije dogodilo od otvaranja.\"",
-      "prolaz": "Ren: \"Pola reda te hvali, a pola još žvače.\"",
+      "prolaz": "Ren: \"Pola reda te hvali, a pola još žvače istu kuglicu.\"",
       "lose": "Ren: \"Ugljen su kupili kao suvenir. Računa se.\""
     },
     "prstima": {
@@ -662,7 +662,7 @@
     },
     "komentari": {
       "odlicno": "Guo: \"Oko sokolovo. Hoćeš li posao?\"",
-      "prolaz": "Guo: \"Našao si ga. Ratnici ti opraštaju.\"",
+      "prolaz": "Guo: \"Našao si ga. Trojica traže ispriku, pismeno.\"",
       "lose": "Guo: \"Upalili smo svjetla. Stajao je odmah do tebe.\""
     }
   },
@@ -890,7 +890,7 @@
     },
     "komentari": {
       "odlicno": "Mok: \"Bez obrasca! Prvi put ove godine.\"",
-      "prolaz": "Mok: \"Pristali ste. Boja će se osušiti.\"",
+      "prolaz": "Mok: \"Pristali ste. Pristan nije, ali naviknut će se.\"",
       "lose": "Mok: \"Donijela sam obrasce. Cijeli kovčeg.\""
     }
   },

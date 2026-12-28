@@ -7,40 +7,27 @@ const O = OSNOVNE.obrub;
 const BIJELA = '#fffaf0';
 const KULEN = { osnovna: '#a82a2f', svijetla: '#dc5642', tamna: '#7d1f2b', spaga: '#f3dba8' };
 
-/* ---------- Kabine na brodu ---------- */
+/* ---------- Paluba Maestrala ---------- */
 
-/** Dvije kabine u presjeku. Zid je tanak, i to je važno. */
-export function nacrtajKabine(p: Platno): void {
-  p.r(0, 0, 320, 180, '#1f7288').r(0, 24, 320, 3, '#7fdbe0');
-  for (const [x, w] of [[8, 176], [192, 120]] as const) {
-    p.r(x, 28, w, 132, O).r(x + 1, 29, w - 2, 130, '#f3e3c0').r(x + 1, 134, w - 2, 25, '#a5623f').r(x + 1, 134, w - 2, 1, O).r(x + 1, 128, w - 2, 6, '#d98a5a');
-    for (let k = x + 12; k < x + w - 4; k += 16) p.r(k, 29, 1, 99, '#e3cd9e');
-    for (let k = x + 6; k < x + w; k += 22) p.r(k, 135, 1, 24, '#7d432f');
+/** Paluba noću: ograda, žaruljice i pojas s imenom broda. */
+export function nacrtajPalubuMaestrala(p: Platno): void {
+  p.r(0, 134, 320, 46, O).r(0, 135, 320, 45, '#b07a4a');
+  for (let y = 141; y < 180; y += 8) p.r(0, y, 320, 1, '#8a5a34');
+  for (let x = 0; x < 320; x += 46) for (let y = 135, i = 0; y < 180; y += 8, i++) p.r(x + (i % 2) * 22, y, 1, 7, '#8a5a34');
+  for (const y of [112, 122]) p.r(0, y, 320, 3, O).r(0, y + 1, 320, 1, BIJELA);
+  for (let x = 6; x < 320; x += 34) p.r(x, 110, 4, 26, O).r(x + 1, 111, 2, 24, BIJELA);
+  // Pojas za spašavanje
+  p.krug(292, 122, 12, O).krug(292, 122, 11, '#e8392f').krug(292, 122, 6, O).krug(292, 122, 5, '#2b3f7a');
+  for (const [x, y] of [[290, 111], [290, 129], [281, 120], [299, 120]] as const) p.r(x, y, 4, 4, BIJELA);
+  // Zid nadgrađa s vratima i natpisom
+  p.r(0, 60, 74, 78, O).r(0, 61, 73, 76, '#f3ecd8').r(0, 61, 73, 3, BIJELA).r(0, 128, 73, 9, '#27407a').r(18, 84, 24, 54, O).r(19, 85, 22, 52, '#3f7ac4').krug(30, 97, 5, O).krug(30, 97, 4, '#ffe9a0').tekst('MAESTRAL', 8, 66, '#27407a');
+  p.krug(58, 98, 7, O).krug(58, 98, 6, '#e8b43c').krug(58, 98, 4, '#ffe9a0');
+  // Žaruljice od nadgrađa do kraja palube
+  for (let x = 74; x < 320; x++) {
+    const y = 78 + Math.round(Math.sin(((x - 74) % 82) / 82 * Math.PI) * 9);
+    p.r(x, y, 1, 1, O);
+    if ((x - 74) % 14 === 6) p.r(x - 1, y + 1, 3, 3, '#ffe27a').r(x, y + 1, 1, 1, '#ffffff');
   }
-  // Okrugli prozori s morem
-  for (const x of [96, 252]) {
-    p.krug(x, 66, 19, O).krug(x, 66, 18, '#e8b43c').krug(x, 66, 14, O).krug(x, 66, 13, '#5f78cc');
-    for (let y = 68; y < 80; y++) {
-      const pola = Math.floor(Math.sqrt(Math.max(0, 169 - (y - 66) ** 2)));
-      p.r(x - pola, y, pola * 2 + 1, 1, y % 4 ? '#3a4f9a' : '#6f86cc');
-    }
-    p.r(x - 5, 58, 1, 1, BIJELA).r(x + 4, 61, 1, 1, BIJELA);
-  }
-  // Matin krevet
-  p.r(14, 108, 64, 5, O).r(14, 98, 5, 46, O).r(15, 99, 3, 44, DRVO.svijetlo).r(74, 108, 5, 36, O).r(75, 109, 3, 34, DRVO.svijetlo).r(19, 109, 55, 14, O).r(20, 110, 53, 5, BIJELA).r(20, 114, 53, 8, '#3f7ac4').r(22, 103, 18, 7, O).r(23, 104, 16, 5, '#ffffff');
-  // Mjesto za vozilo, s crtama kao na parkiralištu
-  p.r(120, 122, 50, 6, O).r(121, 123, 48, 4, DRVO.svijetlo).r(124, 128, 4, 18, O).r(162, 128, 4, 18, O).r(122, 121, 1, 2, '#ffd23f').r(168, 121, 1, 2, '#ffd23f');
-  p.okvir(122, 78, 46, 20, '#27407a', O).tekst('VOZILA', 129, 81, '#ffd66a');
-  // Susjedna kabina: isti krevet, zrcalno
-  p.r(268, 108, 40, 5, O).r(303, 98, 5, 46, O).r(304, 99, 3, 44, DRVO.svijetlo).r(268, 109, 35, 14, O).r(269, 110, 33, 5, BIJELA).r(269, 114, 33, 8, '#d8643c');
-  p.r(170, 30, 8, 5, '#fff2c0').r(228, 30, 14, 5, '#fff2c0');
-}
-
-/** Zastor na susjednoj kabini; iza njega netko šuška vrećicom. */
-export function nacrtajZastor(p: Platno): void {
-  p.r(0, 0, 118, 130, O).r(1, 1, 116, 128, '#c4392f');
-  for (let x = 1; x < 117; x += 8) p.r(x, 1, 3, 128, '#e8604a').r(x + 5, 1, 2, 128, '#8f2a2a');
-  p.r(0, 0, 118, 5, O).r(1, 1, 116, 3, '#e8b43c').okvir(34, 44, 50, 24, BIJELA, O).tekst('Zauzeto', 41, 50, O);
 }
 
 /* ---------- Kuhinja tete Kate ---------- */
@@ -51,7 +38,7 @@ const STROP = 50;
 /** Ista kuhinja kao na početku, samo s više zida, jer sad ima što na njega objesiti. */
 export function nacrtajKuhinjuVeliku(p: Platno): void {
   p.r(0, 0, 320, 180, '#c9805a').r(0, 0, 320, STROP, '#f5dfae');
-  p.pomaknuto(0, STROP, (q) => nacrtajKuhinju(q, 0, true));
+  p.pomaknuto(0, STROP, (q) => nacrtajKuhinju(q));
   for (const [y, pomak] of [[STROP + 99, 0], [STROP + 114, 16]] as const) {
     p.r(0, y, 320, 1, '#a5623f');
     for (let x = pomak; x < 320; x += 40) p.r(x, y, 1, 18, '#a5623f');

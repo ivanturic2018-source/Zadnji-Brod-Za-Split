@@ -54,8 +54,9 @@
   "dolazak": [
     { "tko": "mate", "tekst": "Ove su zidine maloprije bile stare." },
     { "tko": null, "tekst": "(Sad nisu. Boja je još mokra. Na mobitelu piše: 210. prije Krista. Signala nema, ali punjač navodno stiže.)" },
+    { "tko": null, "tekst": "(Lampion se okrene. Na papiru sitno piše: \"Traži cara, na kraju dvora, na prijestolju. Ne kucaj. Nema vrata.\")" },
     { "tko": "mate", "tekst": "A gdje je Sir Jozo?" },
-    { "tko": null, "tekst": "(U daljini netko ushićeno viče: \"Ne miči se! Savršeno! Još malo kljun!\")" }
+    { "tko": null, "tekst": "(Lampion okrene i drugu stranu: \"Kokot je zadržan. Umjetnost.\" Pa se smjesti na svoju kuku, kao da je radno vrijeme gotovo.)" }
   ],
   "hua": {
     "uputa": "Razgovaraj s majstoricom Huom",
@@ -80,7 +81,7 @@
       { "tko": null, "tekst": "(Kipar pogleda Matu s prijekorom. Pa Jozu, s divljenjem. Pa krene ispočetka.)" }
     ],
     "poslije": [
-      { "tko": null, "slika": "portret-jozo-general", "naslov": "Sir Jozo", "tekst": "(Kip je gotov do krijeste. Krijesta je, kaže kipar, životno djelo.)" }
+      { "tko": null, "slika": "portret-jozo-general", "naslov": "Sir Jozo", "tekst": "(Kip je gotov do krijeste. Za krijestu je kipar zatražio još tri godine i mir.)" }
     ]
   },
   "wen": {
@@ -96,7 +97,7 @@
       { "tko": "mate", "tekst": "Ništa. Samo izdržite." }
     ],
     "poslije": [
-      { "tko": "wen", "tekst": "Svoju si posjetu dobio na dva štapića. To je više nego prošla žetva." }
+      { "tko": "wen", "tekst": "Tvoj je posjet dobio dva štapića. Prošla žetva je dobila jedan, a pobuna nijedan, jer sam bio na ručku." }
     ]
   },
   "car": {
@@ -158,10 +159,11 @@
       { "tko": null, "zvuk": "uspjeh", "slika": "suvenir-dvor", "naslov": "Suvenir: kulen od terakote", "tekst": "Težak je, ne miriše i nitko ga ne može pojesti. Mama će reći da je napokon jedan stigao čitav." }
     ],
     "opet": [
-      { "tko": "car", "tekst": "Vječnost je riješena. Sad me muči samo što je za večeru." }
+      { "tko": "car", "tekst": "Vječnost je riješena. Sad me muči samo što je za večeru. Ovaj se kulen ne da načeti." }
     ],
     "opetHua": [
-      { "tko": "hua", "tekst": "Ostalo mi je pet lijevih ruku. Ako znaš koga, neka se javi." }
+      { "tko": "hua", "tekst": "Ostalo mi je pet lijevih ruku. Znaš li koga kome bi trebale?" },
+      { "tko": "mate", "tekst": "Znam jedan automat u Tokiju. Prodaje samo lijeve rukave." }
     ],
     "uputa": "Vrati se za lampionom",
     "obavijest": "Lampion te čeka kod vrata."

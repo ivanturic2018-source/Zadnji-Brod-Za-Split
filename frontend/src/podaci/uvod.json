@@ -4,8 +4,15 @@
   "polazak": "09:00",
   "kadrovi": [
     {
-      "sat": "12:10",
-      "tekst": "Mate je nećak tete Kate, a njezin kulen prvak je svijeta. U sandučiću je osvanula karta za Tokio: Putnik, Kulen, g.",
+      "sat": "04:59",
+      "tekst": "Trebalo je trajati tri dana.",
+      "svjetlo": "dan",
+      "crno": true,
+      "dijelovi": []
+    },
+    {
+      "sat": "05:00",
+      "tekst": "Mate: \"Mama, samo tri dana.\"\nMama: \"Onda šest sendviča.\"",
       "svjetlo": "dan",
       "dijelovi": [
         {
@@ -14,70 +21,61 @@
           "y": 0
         },
         {
-          "slika": "lik-kata",
-          "x": 196,
+          "slika": "mate",
+          "x": 86,
           "dno": 118,
-          "animacija": "kata-stoji",
+          "animacija": "mate-stoji",
+          "nosiKulen": true
+        },
+        {
+          "slika": "lik-mama",
+          "x": 200,
+          "dno": 118,
+          "animacija": "mama-stoji",
           "lijevo": true
         },
         {
-          "slika": "mate",
-          "x": 100,
-          "dno": 118,
-          "animacija": "mate-stoji"
-        },
-        {
           "slika": "jozo",
-          "x": 70,
+          "x": 52,
           "dno": 119
-        },
-        {
-          "slika": "uvod-karta",
-          "x": 12,
-          "y": 8,
-          "naKraju": true
         }
       ]
     },
     {
-      "sat": "23:40",
-      "tekst": "Kulen sjedi do prozora. Mate je u sredini, uz gospodina koji hrče. Sir Jozo čita sigurnosne upute.",
+      "sat": "06:10",
+      "tekst": "Jozo prvi prođe kontrolu. Teta Kata maše.\nKata: \"Ne vraćajte se bez pobjede.\"",
       "svjetlo": "dan",
+      "zvuk": "razglas",
       "dijelovi": [
         {
-          "slika": "uvod-avion",
+          "slika": "uvod-aerodrom",
           "x": 0,
           "y": 0
+        },
+        {
+          "slika": "lik-kata",
+          "x": 18,
+          "dno": 118,
+          "animacija": "kata-stoji"
         },
         {
           "slika": "mate",
-          "x": 141,
-          "dno": 90,
-          "animacija": "mate-stoji"
-        },
-        {
-          "slika": "lik-hrkac",
-          "x": 188,
-          "dno": 91,
-          "kadar": 1
-        },
-        {
-          "slika": "uvod-sjedala",
-          "x": 0,
-          "y": 0
+          "x": 116,
+          "dno": 118,
+          "animacija": "mate-stoji",
+          "nosiKulen": true
         },
         {
           "slika": "jozo",
-          "x": 250,
-          "dno": 76,
+          "x": 220,
+          "dno": 119,
           "lijevo": true
         }
-      ],
-      "zvuk": "avion"
+      ]
     },
     {
-      "sat": "07:30",
-      "tekst": "Pozvan je na Svjetsko prvenstvo za najbržu kobasicu. Najsporija stvar na svijetu: visio je pola godine na istom čavlu.",
+      "sat": "08:30",
+      "tekst": "Protivnici: hrenovka u odijelu, salama s mlaznim motorom i kranjska s trenerom. Sudac na cilju čita novine. Licem.",
       "svjetlo": "dan",
       "dijelovi": [
         {
@@ -87,24 +85,25 @@
         },
         {
           "slika": "mate",
-          "x": 262,
-          "dno": 120,
+          "x": 240,
+          "dno": 118,
           "animacija": "mate-stoji",
           "lijevo": true,
           "nosiKulen": true
         },
         {
           "slika": "jozo",
-          "x": 282,
+          "x": 248,
           "dno": 121,
           "lijevo": true
         }
       ]
     },
     {
-      "sat": "08:50",
-      "tekst": "\"Pobjednik se smatra vozilom\", čita službenik. Mate se nasmije. To mu je zadnji put taj dan.",
+      "sat": "08:47",
+      "tekst": "Start! Mate se sagne zavezati cipelu. Ruksak se otvori, a kulen krene bez njega.",
       "svjetlo": "dan",
+      "zvuk": "zvizdaljka",
       "dijelovi": [
         {
           "slika": "uvod-staza",
@@ -112,17 +111,10 @@
           "y": 0
         },
         {
-          "slika": "lik-sato",
-          "x": 92,
-          "dno": 62,
-          "animacija": "sato-stoji",
-          "lijevo": true
-        },
-        {
           "slika": "mate",
           "x": 56,
           "dno": 58,
-          "animacija": "mate-slavi"
+          "animacija": "mate-stoji"
         },
         {
           "slika": "jozo",
@@ -138,6 +130,103 @@
           "ideDo": 330,
           "ideDoY": 122,
           "trajanje": 2600
+        }
+      ]
+    },
+    {
+      "sat": "08:48",
+      "tekst": "Salama odleti u strop. Kranjska skrene, iz navike. Ostanu kulen i hrenovka, rame uz rame.",
+      "svjetlo": "dan",
+      "zvuk": "kotrljanje",
+      "dijelovi": [
+        {
+          "slika": "uvod-nizbrdo",
+          "x": 0,
+          "y": 0,
+          "brzina": 260
+        },
+        {
+          "slika": "uvod-par",
+          "x": 30,
+          "y": 68,
+          "ideDo": 120,
+          "trajanje": 6000
+        }
+      ]
+    },
+    {
+      "sat": "08:49",
+      "tekst": "Cilj! Bljesak, konfeti i tišina. Svi pogledaju prema sucu.",
+      "svjetlo": "dan",
+      "zvuk": "uspjeh",
+      "slavlje": true,
+      "dijelovi": [
+        {
+          "slika": "uvod-cilj",
+          "x": 0,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "sat": "08:52",
+      "tekst": "Službenik pogleda suca, slegne ramenima i uzme mu pečat iz džepa: \"Kulen! Pobjednik se smatra vozilom.\"",
+      "svjetlo": "dan",
+      "zvuk": "zig",
+      "dijelovi": [
+        {
+          "slika": "uvod-stolica",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "slika": "lik-sato",
+          "x": 124,
+          "dno": 101,
+          "animacija": "sato-stoji",
+          "lijevo": true
+        },
+        {
+          "slika": "mate",
+          "x": 164,
+          "dno": 118,
+          "animacija": "mate-stoji"
+        },
+        {
+          "slika": "jozo",
+          "x": 184,
+          "dno": 119
+        }
+      ]
+    },
+    {
+      "sat": "08:56",
+      "tekst": "Vozila ne smiju u avion. Zvoni mobitel.\nStipe: \"Di si, mali! Sad sam kapetan. Čekam te u Hong Kongu.\"",
+      "svjetlo": "dan",
+      "zvuk": "mobitel",
+      "dijelovi": [
+        {
+          "slika": "uvod-poziv",
+          "x": 0,
+          "y": 0
+        },
+        {
+          "slika": "mate",
+          "x": 62,
+          "dno": 118,
+          "animacija": "mate-stoji"
+        },
+        {
+          "slika": "jozo",
+          "x": 42,
+          "dno": 119
+        },
+        {
+          "slika": "lik-stipe",
+          "x": 240,
+          "dno": 118,
+          "animacija": "stipe-stoji",
+          "lijevo": true
         }
       ]
     }

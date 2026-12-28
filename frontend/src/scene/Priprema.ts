@@ -1,7 +1,7 @@
 import Phaser from 'phaser';
 import { napraviFont } from '../grafika/font';
 import { KADAR_SLAVI, KADAR_SPAVA } from '../grafika/likovi';
-import { nacrtajOstale, ucitajZamjene } from '../grafika/registar';
+import { nacrtajOstale, SLIKE, ucitajZamjene } from '../grafika/registar';
 import { precac } from '../sustavi/precac';
 import { likovi } from '../sustavi/razgovori';
 
@@ -83,6 +83,10 @@ export class Priprema extends Phaser.Scene {
     this.anims.create({ key: 'kulen-kotrlja', frames: kadrovi('kulen-kotrlja', 0, 3), frameRate: 14, repeat: -1 });
     this.anims.create({ key: 'ekran-svijetli', frames: kadrovi('zgrada-ekran', 0, 3), frameRate: 5, repeat: -1 });
     this.anims.create({ key: 'navijaci-masu', frames: kadrovi('navijaci', 0, 1), frameRate: 3, repeat: -1 });
+    // Diše polako, i u svakom mjestu jednako mirno.
+    for (const ime of Object.keys(SLIKE).filter((s) => s.startsWith('spavac-'))) {
+      this.anims.create({ key: `${ime}-dise`, frames: [{ key: ime, frame: 0, duration: 1500 }, { key: ime, frame: 1, duration: 1100 }], repeat: -1 });
+    }
     this.anims.create({ key: 'camac-mase', frames: kadrovi('mali-camac', 0, 1), frameRate: 4, repeat: -1 });
     this.anims.create({ key: 'hobotnica-mase', frames: kadrovi('kuca-hobotnica', 0, 1), frameRate: 2, repeat: -1 });
     this.anims.create({ key: 'stapici-mijesaju', frames: [0, 1, 2, 1].map((frame) => ({ key: 'kuca-zdjela', frame })), frameRate: 3, repeat: -1 });

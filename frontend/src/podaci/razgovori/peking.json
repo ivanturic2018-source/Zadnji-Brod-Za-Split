@@ -1,34 +1,34 @@
 {
   "uvod": [
     {
-      "tko": "zhao",
-      "tekst": "Stani! Je li to taj kulen?"
+      "tko": "robot",
+      "tekst": "Peking, u sekundu točno. Zadnji kilometar vozio sam ja. Strojovođi sam natočio čaj do samog ruba."
     },
     {
       "tko": "mate",
-      "tekst": "Je. Nije na prodaju, nije nadjev i nije ničiji sin."
+      "tekst": "Ti znaš voziti vlak?!"
     },
     {
-      "tko": "zhao",
-      "tekst": "A nije ni brz. Gledala sam finale. Dobio je na klizanje."
+      "tko": "robot",
+      "tekst": "Vlak je pladanj na tračnicama."
     },
     {
       "tko": "mate",
-      "tekst": "Pa to je i bila utrka u klizanju!"
+      "tekst": "Dobro. A kako ću odavde do Kineskog zida?"
     },
     {
-      "tko": "zhao",
-      "tekst": "U ovoj ulici nitko me nije prestigao od 1974. Danas vozi protiv mene."
+      "tko": "robot",
+      "tekst": "Ulica je zaključana. Ključ ima baka Zhao. Tražite je odmah tu, na početku ulice, prije nego što ona nađe vas."
     },
     {
-      "tko": "zhao",
-      "tekst": "Dok se ne odvozi utrka, vrata ulice su zaključana. Ključ je kod mene."
-    },
+      "tko": "robot",
+      "tekst": "A ti, sine, slušaj Matu. I drži leđa ravno."
+    }
+  ],
+  "spavac": [
     {
-      "tko": null,
-      "slika": "portret-jozo",
-      "naslov": "Sir Jozo",
-      "tekst": "(Sir Jozo pogleda bakin bicikl, pa baku. Pa polako zategne remen na šljemu.)"
+      "tko": "mate",
+      "tekst": "Pusti čovjeka, neka spava. Budnoga bi ga baka izazvala na utrku."
     }
   ],
   "mama": {
@@ -38,25 +38,16 @@
         "tekst": "U Pekingu, mama. Jesam, voće sa šećerom. Kulen je čitav i ima bicikl. Skoro."
       },
       {
-        "tko": null,
-        "zvuk": "zvono",
-        "tekst": "(Iza mamina glasa zazvoni dizalo, a limeni glas kaže: \"Dobro došla, nova mama.\")"
+        "tko": "mama",
+        "tekst": "Voće sa šećerom je dodatak, Mate. Dodatak čemu?"
       },
       {
         "tko": "mate",
-        "tekst": "Mama, tko to tebi kaže nova mama?"
+        "tekst": "Utrci, mama. Vozim protiv jedne bake."
       },
       {
         "tko": "mama",
-        "tekst": "Mikrovalna. Pokvarila se."
-      },
-      {
-        "tko": "mate",
-        "tekst": "A dizalo?"
-      },
-      {
-        "tko": "mama",
-        "tekst": "Ista mikrovalna. Ajde, moram, traži da ga uspavam!"
+        "tekst": "Baka vozi utrke? Znači, ta jede. Pitaj je što!"
       }
     ],
     "nacet": [
@@ -69,21 +60,12 @@
         "tekst": "Bio je on aerodinamičan i cijeli!"
       },
       {
-        "tko": null,
-        "zvuk": "zvono",
-        "tekst": "(Iza mamina glasa zazvoni dizalo, a limeni glas kaže: \"Dobro došla, nova mama.\")"
-      },
-      {
         "tko": "mate",
-        "tekst": "Mama, tko to tebi kaže nova mama?"
+        "tekst": "Vozim protiv jedne bake, mama."
       },
       {
         "tko": "mama",
-        "tekst": "Mikrovalna. Pokvarila se."
-      },
-      {
-        "tko": "mama",
-        "tekst": "Ajde, moram, traži da ga uspavam!"
+        "tekst": "Protiv bake ne možeš natašte! Ona je sigurno ručala!"
       }
     ]
   },
@@ -161,11 +143,19 @@
         },
         {
           "tko": "mate",
-          "tekst": "Letio je! Cijelu noć, do prozora."
+          "tekst": "Letio je! Cijelu noć, do Tokija."
         },
         {
           "tko": "hu",
-          "tekst": "Onda znaš: nije važno tko leti, nego tko drži."
+          "tekst": "I tko je držao špagu?"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Ja. Spavao sam."
+        },
+        {
+          "tko": "hu",
+          "tekst": "Onda je dobro da je bio vezan za vas."
         }
       ],
       "poslije": [
@@ -200,19 +190,41 @@
         },
         {
           "tko": "dong",
-          "tekst": "Pješice."
+          "tekst": "Pješice. S vrećicama."
         }
       ],
       "poslije": [
         {
           "tko": "dong",
-          "tekst": "Čuješ kako motor prede? To je zato što unutra spava mačka."
+          "tekst": "Čuješ kako motor prede? To je zato što unutra spava mačka. Kad se probudi, idemo brže."
         }
       ]
     },
     "zhao": {
       "uputa": "Razgovaraj s bakom Zhao",
       "prvi": [
+        {
+          "tko": "zhao",
+          "tekst": "Stani! Je li to taj kulen?"
+        },
+        {
+          "tko": "mate",
+          "tekst": "Je. Nije na prodaju, nije nadjev i nije ničiji sin."
+        },
+        {
+          "tko": "zhao",
+          "tekst": "A nije ni brz. Gledala sam finale. Dobio je na klizanje."
+        },
+        {
+          "tko": "zhao",
+          "tekst": "U ovoj ulici nitko me nije prestigao od 1974. Dok se ne odvozi utrka, vrata su zaključana."
+        },
+        {
+          "tko": null,
+          "slika": "portret-jozo",
+          "naslov": "Sir Jozo",
+          "tekst": "(Sir Jozo pogleda bakin bicikl, pa baku. Pa polako zategne remen na šljemu.)"
+        },
         {
           "tko": "zhao",
           "tekst": "I? Gdje mu je bicikl?"
@@ -241,7 +253,7 @@
       "podsjetnik": [
         {
           "tko": "zhao",
-          "tekst": "Još si pješice? Ja sam u međuvremenu prestigla autobus."
+          "tekst": "Još si pješice? Ja sam u međuvremenu prestigla autobus. Dvaput, jer me prvi put nije vidio."
         }
       ],
       "izbor": {
@@ -274,7 +286,7 @@
             },
             {
               "tko": "zhao",
-              "tekst": "Takav sam i ja imala prvih dvadeset godina."
+              "tekst": "Takav sam i ja imala prvih dvadeset godina. Onda mi je netko pokazao kočnicu. Nije mi se svidjela."
             },
             {
               "tko": "zhao",
@@ -305,7 +317,7 @@
           "poslije": [
             {
               "tko": "zhao",
-              "tekst": "Samo razmišljaj. Ja se zagrijavam."
+              "tekst": "Samo razmišljaj. Ja ću dotad obići grad."
             }
           ]
         }
@@ -313,7 +325,7 @@
       "rijeseno": [
         {
           "tko": "zhao",
-          "tekst": "Vozimo do kule na kraju ulice. Tko prvi stigne, tome ključ. Spreman?"
+          "tekst": "Vozimo do kule na kraju ulice. Tko prvi stigne, tome ključ. Tko stigne drugi, nosi mi vrećice. Spreman?"
         }
       ],
       "obavijest": "Kulen napokon ima bicikl.\nJavi se baki Zhao kad si spreman za utrku."

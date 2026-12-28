@@ -27,6 +27,10 @@ export interface Izgled {
   tartan?: string;
   naocale?: boolean;
   star?: boolean;
+  /** Boja šala. */
+  sal?: string;
+  /** Novine preko lica: tko ih nosi, spava. */
+  novine?: boolean;
 }
 
 const MARAMA = { crvena: '#d8432f', tocke: '#fff1d0' };
@@ -115,6 +119,8 @@ export function nacrtajOsobu(p: Platno, l: Izgled, kadar: number): void {
     for (const x of [2, 13, 15]) p.r(x, 3, 1, 1, '#ffe48f').r(x, 5, 1, 1, '#b8352f').r(x, 7, 1, 1, '#ffe48f');
   }
   if (l.pokrivalo === 'beretka') p.r(3, 0, 10, 4, O).r(4, 1, 8, 2, l.bojaPokrivala ?? '#c4303a').r(6, 0, 1, 1, l.bojaPokrivala ?? '#c4303a');
+  if (l.sal) p.r(4, 9, 9, 3, O).r(5, 10, 7, 1, l.sal).r(9, 11, 2, 4, l.sal);
+  if (l.novine) p.r(6, 1, 10, 9, O).r(7, 2, 8, 7, '#f7f1df').r(8, 3, 6, 1, '#3a3048').r(8, 5, 3, 1, '#a39a8e').r(8, 7, 3, 1, '#a39a8e').r(12, 5, 2, 3, '#8d9ab4');
 }
 
 /** Zaobljeni pravokutnik: kutovi su odrezani za po jedan ili dva piksela. */
@@ -145,6 +151,8 @@ export function nacrtajPortret(p: Platno, l: Izgled, kadar: number): void {
   if (l.pregaca) p.r(8, 28, 2, 4, l.pregaca).r(22, 28, 2, 4, l.pregaca).r(10, 30, 12, 2, l.pregaca);
   if (l.tartan) for (let i = 0; i < 5; i++) p.linija(5 + i, 27, 13 + i, 32, i % 2 ? l.tartan : l.dolje);
   if (!l.tregeri && !l.pregaca) p.linija(12, 26, 15, 29, sjena(l.gore)).linija(19, 26, 16, 29, sjena(l.gore));
+
+  if (l.sal) p.r(7, 24, 18, 5, O).r(8, 25, 16, 3, l.sal).r(17, 27, 5, 5, O).r(18, 27, 3, 5, l.sal);
 
   // Glava i uši
   p.r(5, 12, 22, 6, O).r(6, 13, 20, 4, l.koza).r(6, 15, 1, 2, kozaSjena).r(25, 15, 1, 2, kozaSjena);
@@ -237,5 +245,12 @@ export function nacrtajPortret(p: Platno, l: Izgled, kadar: number): void {
     const kapa = l.bojaPokrivala ?? '#c4303a';
     oblo(p, 4, 1, 22, 7, kapa);
     p.r(8, 2, 9, 1, sjena(kapa, -0.3)).r(14, 0, 2, 2, O);
+  }
+  if (l.novine) {
+    // Kad promrmlja, novine se odignu
+    const y = 6 - kadar;
+    p.r(4, y, 24, 19, O).r(5, y + 1, 22, 17, '#f7f1df').r(7, y + 3, 18, 2, '#3a3048').r(16, y + 1, 1, 17, '#ddd3bb').r(18, y + 7, 7, 6, '#8d9ab4').r(20, y + 9, 3, 4, '#5a6680');
+    for (let v = y + 7; v < y + 17; v += 2) p.r(7, v, 8, 1, '#a39a8e');
+    p.r(18, y + 15, 7, 1, '#a39a8e');
   }
 }

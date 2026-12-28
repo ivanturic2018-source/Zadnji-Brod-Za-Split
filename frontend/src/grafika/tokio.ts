@@ -207,6 +207,16 @@ export function nacrtajAutomate(p: Platno): void {
   for (const [x, boja] of [[0, '#d8432f'], [28, '#f4eef6'], [56, '#3f6cb8']] as const) automat(p, x, boja);
 }
 
+/** Automat koji prodaje samo jedan proizvod: lijevi rukav. Desna strana je rasprodana. */
+export function nacrtajAutomatRukav(p: Platno): void {
+  p.r(0, 0, 46, 52, O).r(1, 1, 44, 50, '#8a5bb0').r(1, 1, 44, 1, '#c49ae0').r(1, 1, 2, 50, '#a878cc').r(3, 52, 6, 2, O).r(37, 52, 6, 2, O);
+  p.okvir(3, 3, 40, 13, '#fff1d0', O).tekst('Rukavi', 7, 3, '#8a3a6a');
+  // Lijevo visi jedini primjerak, desno samo prazna kuka
+  p.okvir(3, 18, 19, 24, '#e9fbff', O).okvir(24, 18, 19, 24, '#6b6486', O).r(12, 19, 1, 3, O).r(33, 19, 1, 3, '#2a2447').r(33, 22, 2, 1, '#2a2447');
+  p.poligon([[8, 22], [17, 22], [16, 39], [9, 39]], () => '#d8432f').r(8, 22, 9, 1, '#ff8a72').r(8, 36, 9, 3, '#fff1d0').r(8, 28, 9, 1, '#a92c33').linija(26, 21, 40, 39, '#d8432f').linija(27, 21, 41, 39, '#d8432f').linija(40, 21, 26, 39, '#d8432f').linija(41, 21, 27, 39, '#d8432f');
+  p.r(5, 45, 14, 4, O).r(6, 46, 12, 2, '#3a3048').r(30, 44, 3, 5, O).r(36, 45, 4, 3, '#ffc247');
+}
+
 export function nacrtajSvjetlaAutomata(p: Platno): void {
   for (const x of [0, 28, 56]) p.r(x + 4, 6, 19, 22, '#e9fbff90');
 }
