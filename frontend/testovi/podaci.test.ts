@@ -63,7 +63,7 @@ describe('znakovi', () => {
 describe('tekstovi stanu u okvire', () => {
   it('opis kartice ima najviše dva retka i ne dođe do Mate', () => {
     const { nema, ostecena, igra, ...kamo } = izbornik.nastavi;
-    const spremljene = Object.values(kamo).map((k) => popuni(igra, { vrijeme: '30.12. 20:00', novac: 1888, valuta: 'juan', kulen: 100, kamo: k }));
+    const spremljene = Object.values(kamo).map((k) => popuni(igra, { vrijeme: '30.12. 20:00', novac: 1888, valuta: 'HK$', kulen: 100, kamo: k }));
     for (const opis of [...izbornik.stavke.map((s) => s.opis), izbornik.zakljucano.opis, nema.opis, ostecena.opis, ...spremljene]) {
       expect(preduga(opis, 168)).toEqual([]);
       expect(opis.split('\n').length).toBeLessThanOrEqual(2);

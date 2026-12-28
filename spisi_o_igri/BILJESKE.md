@@ -177,6 +177,17 @@ Provjere na kraju: 345 testova za igru i 105 za backend, provjera tipova bez gre
 - [x] Imena na karti sama nađu slobodno mjesto (`sucelje/natpisiKarte`); test provjerava da se ni na jednoj od 12 karata ne preklapaju
 - [x] U "Usponu" Mate na lijevoj stazi uvijek gleda desno, a na desnoj lijevo
 
+### Druge primjedbe
+- [x] "Naklon" je lakši za oko 30 % (izmjereno brojem pogrešaka): sporije, jeleni rjeđe, krdo dalje, dopušten je i jedan ugriz više
+- [x] "Splav" je lakša za oko 20 %: malo sporija struja, redovi stijena rjeđi, prolaz širi
+- [x] Mali čamac je uvijek na vodi, iza ograde i obale (`camac` u `mjesta.json`)
+- [x] Sir Jozo posvuda stoji na nečemu što se miče zajedno s mjestom, a ne na zgradama u pozadini
+- [x] Na neonskoj zgradi u Hong Kongu natpisi više ne režu prozore
+- [x] Juan ima svoj znak: 元. Znak ¥ vrijedi i za juan, ali bi se onda miješao s jenom
+- [x] Tajni level ima okvir: crveni lak, zlatni meandar i žad
+- [x] Najbrži na Rivi: kulen vozi po Rivi, a natpis stoji na stupovima
+- [x] Ljestvica otvorena iz izbornika vraća u izbornik; prije je pamtila ulaz iz špice
+
 ### Kako je određen rok
 | Put | Minuta od početka |
 |---|---|
@@ -196,14 +207,14 @@ Udio ocjena Odlično / Prolaz / Loše. "Spretan" i "spor" su procjena ljudi, a n
 | Drift | 100 / 0 / 0 % | 73 / 28 / 0 % | 0 / 90 / 10 % | 78 / 23 / 0 % |
 | Uspon | 83 / 18 / 0 % | 53 / 47 / 0 % | 1 / 84 / 16 % | 16 / 85 / 0 % |
 | Čaj | 100 / 0 / 0 % | 81 / 20 / 0 % | 0 / 79 / 22 % | 12 / 88 / 0 % |
-| Naklon | 100 / 0 / 0 % | 77 / 23 / 0 % | 25 / 68 / 7 % | 33 / 66 / 1 % |
+| Naklon | 100 / 0 / 0 % | 92 / 8 / 0 % | 32 / 68 / 0 % | 43 / 57 / 0 % |
 | Kuglice | 100 / 0 / 0 % | 69 / 31 / 0 % | 0 / 77 / 23 % | 1 / 98 / 1 % |
 | Dizalo | 83 / 17 / 0 % | 58 / 41 / 1 % | 29 / 63 / 7 % | 50 / 49 / 1 % |
 | Utrka biciklima | 93 / 7 / 0 % | 77 / 23 / 0 % | 31 / 68 / 1 % | 98 / 2 / 0 % |
 | Stube | 100 / 0 / 0 % | 84 / 16 / 0 % | 17 / 77 / 6 % | 81 / 19 / 0 % |
 | Tko je pravi | 100 / 0 / 0 % | 73 / 27 / 0 % | 7 / 81 / 12 % | 58 / 40 / 2 % |
 | Tiho | 97 / 4 / 0 % | 85 / 16 / 0 % | 24 / 68 / 9 % | 73 / 27 / 0 % |
-| Splav | 95 / 5 / 0 % | 58 / 42 / 0 % | 2 / 71 / 27 % | 32 / 66 / 2 % |
+| Splav | 98 / 2 / 0 % | 72 / 28 / 0 % | 7 / 80 / 13 % | 41 / 57 / 1 % |
 | Trajekt | 100 / 0 / 0 % | 77 / 23 / 0 % | 11 / 66 / 23 % | 87 / 13 / 0 % |
 | Slaganje ratnika | 93 / 7 / 0 % | 55 / 45 / 0 % | 7 / 84 / 9 % | 29 / 69 / 1 % |
 

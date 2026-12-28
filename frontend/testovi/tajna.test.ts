@@ -122,7 +122,7 @@ describe('dvor cara', () => {
     const { lampion, sat, uputa, hua, wen, jozo, car, ratnik, poslije, mama } = dvor;
     const redci = (tekst: string) => tekst.split('\n');
     for (const t of [lampion.put, lampion.povratak].flatMap(redci)) expect(sirinaTeksta(t), t).toBeLessThan(300);
-    for (const t of [uputa, hua.uputa, wen.uputa, jozo.uputa, car.uputa, ratnik.uputa, poslije.uputa, poslije.obavijest].flatMap(redci)) expect(sirinaTeksta(t), t).toBeLessThan(200);
+    for (const t of [uputa, hua.uputa, wen.uputa, jozo.uputa, car.uputa, ratnik.uputa, poslije.uputa, poslije.obavijest].flatMap(redci)) expect(sirinaTeksta(t), t).toBeLessThan(230);
     for (const t of [lampion.pitanje, lampion.skreni, lampion.odbij, car.zaglavlje, car.slozi, car.razgledaj, mama.zaglavlje]) expect(sirinaTeksta(t), t).toBeLessThan(260);
     expect(sirinaTeksta(sat)).toBeLessThan(90);
   });

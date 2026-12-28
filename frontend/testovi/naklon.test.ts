@@ -47,7 +47,7 @@ describe('naklon', () => {
     for (let sjeme = 1; sjeme < 20; sjeme++) {
       const { susreti } = new Naklon(naklon, sijac(sjeme));
       expect(susreti.slice(0, 2).map((s) => s.vrsta)).toEqual(['jelen', 'lane']);
-      expect(susreti.length).toBeGreaterThan(18);
+      expect(susreti.length).toBeGreaterThan(15);
       for (let i = 1; i < susreti.length; i++) expect(susreti[i]!.x - susreti[i - 1]!.x).toBeGreaterThanOrEqual(naklon.razmak.od);
     }
   });

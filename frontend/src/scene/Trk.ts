@@ -148,6 +148,6 @@ export class Trk extends Phaser.Scene {
     this.jozo.stop().setFrame(0);
     await this.tama.zatamni();
     await cekaj(this, 350);
-    this.scene.start('Zavrsetak');
+    this.scene.start('Zavrsetak', {});
   }
 }

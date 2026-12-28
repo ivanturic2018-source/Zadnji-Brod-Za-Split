@@ -40,6 +40,8 @@ export interface PodaciMjesta {
   mamaZoveX?: number;
   /** Kad Mate prvi put prođe ovu točku, u daljini prođe mali čamac; isti ga prati na četiri mjesta. */
   camacX?: number;
+  /** Dno čamca i sloj iza kojega prolazi, npr. tlo s ogradom; čamac je uvijek na vodi. */
+  camac?: { y: number; iza: string };
   /** Kulena nema u ruksaku, npr. dok trči po gradu. */
   bezKulena?: boolean;
   jozo: Polozaj;
@@ -99,6 +101,7 @@ export function nacrtajKazaljke(
  */
 export class Prizor {
   private readonly slike: Obojivo[] = [];
+  private readonly slojevi = new Map<string, Phaser.GameObjects.Image>();
   /** Predmeti po imenu slike; kod ponovljenih (npr. bala) ostaje zadnji. */
   private readonly predmeti = new Map<string, Phaser.GameObjects.Sprite>();
   /** Svjetla se ne zatamnjuju s ostatkom prizora. */
@@ -121,7 +124,9 @@ export class Prizor {
     this.nebo = this.dodajNebo();
     this.dodajOblake();
     for (const { slika, brzina, svjetla } of mjesto.slojevi) {
-      this.dodaj(scena.add.image(0, 0, slika).setOrigin(0).setScrollFactor(brzina, 0));
+      const sloj = scena.add.image(0, 0, slika).setOrigin(0).setScrollFactor(brzina, 0);
+      this.dodaj(sloj);
+      this.slojevi.set(slika, sloj);
       if (svjetla) this.svjetla.push(scena.add.image(0, 0, `${slika}-svjetla`).setOrigin(0).setScrollFactor(brzina, 0));
     }
     for (const { slika, x, y, svjetla, svijetli, animacija } of mjesto.predmeti) {
@@ -144,9 +149,10 @@ export class Prizor {
     return slika;
   }
 
-  /** Kao dodaj, ali slika prolazi iza svih predmeta, npr. po jezeru. */
-  dodajIzaPredmeta(slika: Phaser.GameObjects.Sprite): Phaser.GameObjects.Sprite {
-    if (this.prviPredmet) this.scena.children.moveBelow(slika as never, this.prviPredmet as never);
+  /** Kao dodaj, ali slika prolazi iza zadanog sloja, npr. po rijeci iza ograde; bez sloja iza svih predmeta. */
+  dodajIza(slika: Phaser.GameObjects.Sprite, sloj = ''): Phaser.GameObjects.Sprite {
+    const ispred = this.slojevi.get(sloj) ?? this.prviPredmet;
+    if (ispred) this.scena.children.moveBelow(slika as never, ispred as never);
     return this.dodaj(slika);
   }
 

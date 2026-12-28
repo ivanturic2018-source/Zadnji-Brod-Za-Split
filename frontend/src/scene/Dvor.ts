@@ -158,20 +158,21 @@ export class Dvor extends Phaser.Scene {
   }
 
   private dodajSucelje(): void {
+    this.add.image(0, 15, 'okvir-dvor').setOrigin(0).setScrollFactor(0).setDepth(DUBINA.oznake - 1);
     new TrakaStanja(this, tekstovi.sat);
     this.tama = new Zatamnjenje(this, true);
     this.razgovor = new OkvirRazgovora(this, (tko) => {
       const x = tko === 'mate' ? this.mate.x : this.osobe.get(tko)?.x;
       return x === undefined ? undefined : x - this.cameras.main.scrollX;
     });
-    const x = igraSeDodirom() ? 64 : 10;
+    const x = igraSeDodirom() ? 70 : 20;
     this.podloga = this.add
-      .rectangle(x - 4, 156, 10, 23, Phaser.Display.Color.HexStringToColor(OSNOVNE.plocaTamna).color)
+      .rectangle(x - 4, 158, 10, 13, Phaser.Display.Color.HexStringToColor(OSNOVNE.plocaTamna).color)
       .setOrigin(0)
       .setScrollFactor(0)
       .setDepth(DUBINA.oznake)
       .setVisible(false);
-    this.uputa = napisi(this, x, 156, '', OSNOVNE.krema).setLineSpacing(-1).setScrollFactor(0).setDepth(DUBINA.oznake);
+    this.uputa = napisi(this, x, 158, '', OSNOVNE.krema).setLineSpacing(-1).setScrollFactor(0).setDepth(DUBINA.oznake);
     this.oblacic = this.add.image(0, 0, 'oblacic').setOrigin(0.5, 1).setDepth(DUBINA.oznake).setVisible(false);
   }
 
@@ -220,7 +221,7 @@ export class Dvor extends Phaser.Scene {
   private postaviUputu(tekst: string): void {
     if (this.uputa.text === tekst) return;
     this.uputa.setText(tekst);
-    this.podloga.setVisible(tekst !== '').setSize(this.uputa.width + 8, tekst.includes('\n') ? 23 : 13);
+    this.podloga.setVisible(tekst !== '').setSize(this.uputa.width + 8, 13);
   }
 
   private async zauzmi(radnja: () => Promise<void>): Promise<void> {

@@ -222,7 +222,7 @@ export class Ljestvica extends Phaser.Scene {
   }
 
   private natrag(): void {
-    // Tko je stigao iz špice, još nije vidio karticu "Kraj".
+    // Tko je stigao iz špice, još nije vidio karticu "Kraj". Iz izbornika se vraća ravno u izbornik.
     this.scene.start(this.moj ? 'Kraj' : 'Izbornik');
   }
 }

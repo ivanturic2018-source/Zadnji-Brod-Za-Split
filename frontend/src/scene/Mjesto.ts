@@ -654,7 +654,8 @@ export class Mjesto extends Phaser.Scene {
   /** Isti čamac prati Matu cijelim putem, a on ga nijednom ne prepozna. */
   private async camacProlazi(): Promise<void> {
     igra.zabiljezi(this.ime, 'camac');
-    const camac = this.prizor.dodajIzaPredmeta(this.add.sprite(-44, 134, 'mali-camac').setOrigin(0, 1).setScrollFactor(0));
+    const { y = 134, iza } = this.mjesto.camac ?? {};
+    const camac = this.prizor.dodajIza(this.add.sprite(-44, y, 'mali-camac').setOrigin(0, 1).setScrollFactor(0), iza);
     camac.play('camac-mase');
     sviraj('camac');
     this.tweens.add({ targets: camac, x: SIRINA + 10, duration: 9000, onComplete: () => camac.setVisible(false) });

@@ -82,7 +82,13 @@ export function nacrtajTlo(p: Platno, sirina: number): void {
 /** Neonska kuća: ribe, čajnik i mjesec, svatko na svom katu. */
 export function nacrtajNeonsku(p: Platno): void {
   p.r(6, 8, 108, 126, O).r(7, 9, 106, 125, '#5a4a78').r(7, 9, 4, 125, '#7a68a0');
-  for (let y = 20; y < 88; y += 17) for (let x = 16; x < 106; x += 18) p.r(x, y, 12, 11, O).r(x + 1, y + 1, 10, 9, '#7f8cb0').r(x + 1, y + 1, 10, 2, '#a4b0cc').r(x - 1, y + 11, 14, 2, '#3f3458');
+  for (let y = 20; y < 88; y += 17) for (let x = 16; x < 106; x += 18) {
+    // Prozora nema ondje gdje su neonski natpisi, da ih ne režu napola.
+    const podRibom = x < 52 && y < 50;
+    const podCajnikom = x > 48 && y > 32 && y < 78;
+    if (podRibom || podCajnikom) continue;
+    p.r(x, y, 12, 11, O).r(x + 1, y + 1, 10, 9, '#7f8cb0').r(x + 1, y + 1, 10, 2, '#a4b0cc').r(x - 1, y + 11, 14, 2, '#3f3458');
+  }
   // Izlog i ulaz
   p.r(12, 94, 96, 40, O).r(13, 95, 94, 39, '#2f2848').r(17, 100, 52, 28, '#a4d4e0').r(17, 100, 52, 3, BIJELA).r(76, 100, 26, 34, O).r(77, 101, 24, 33, '#c4392f').r(88, 101, 1, 33, O);
   for (const [x, boja] of [[22, '#e8963c'], [34, '#d8564a'], [46, '#e3bb6a'], [58, '#6fa84f']] as const) p.r(x, 114, 8, 13, O).r(x + 1, 115, 6, 12, boja);

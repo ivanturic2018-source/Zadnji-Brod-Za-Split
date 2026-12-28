@@ -253,36 +253,37 @@
     ],
     "trajanje": 60,
     "put": 2900,
-    "brzina": 88,
-    "ubrzanje": 0.5,
+    "brzina": 74,
+    "ubrzanje": 0.35,
     "uNaklonu": 0.42,
     "razmak": {
-      "od": 64,
-      "do": 98
+      "od": 98,
+      "do": 146
     },
-    "lanadi": 0.36,
+    "lanadi": 0.3,
     "krdo": {
-      "brzina": 67,
+      "brzina": 52,
       "pocetak": 86,
       "najvise": 100
     },
-    "posrce": 0.7,
+    "posrce": 0.5,
     "udaraca": {
       "odlicno": 1,
-      "prolaz": 6
+      "prolaz": 7
     },
     "lakse": {
-      "brzina": 74,
-      "ubrzanje": 0.25,
+      "brzina": 60,
+      "ubrzanje": 0.2,
       "razmak": {
-        "od": 92,
-        "do": 150
+        "od": 145,
+        "do": 225
       },
       "krdo": {
-        "brzina": 52,
+        "brzina": 39,
         "pocetak": 90,
         "najvise": 115
-      }
+      },
+      "lanadi": 0.24
     },
     "natpisi": {
       "ugrizi": "Ugrizi: {broj}",
@@ -746,20 +747,20 @@
     ],
     "trajanje": 75,
     "put": 3500,
-    "brzina": 86,
+    "brzina": 82,
     "skrece": 330,
     "otpor": 2.6,
     "razmak": {
-      "od": 142,
-      "do": 184
+      "od": 154,
+      "do": 202
     },
-    "prolaz": 54,
+    "prolaz": 60,
     "stijena": 4,
     "brzaci": {
       "broj": 2,
       "dugi": 300,
       "brze": 1.4,
-      "nosi": 55
+      "nosi": 50
     },
     "bivola": 3,
     "posrce": 0.8,
@@ -768,12 +769,12 @@
       "prolaz": 9
     },
     "lakse": {
-      "brzina": 70,
+      "brzina": 64,
       "razmak": {
-        "od": 165,
-        "do": 215
+        "od": 182,
+        "do": 236
       },
-      "prolaz": 74,
+      "prolaz": 82,
       "stijena": 2,
       "brzaci": {
         "broj": 2,

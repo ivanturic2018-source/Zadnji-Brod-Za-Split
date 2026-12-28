@@ -113,7 +113,7 @@ export class Izbornik extends Phaser.Scene {
     } else if (id === 'tajna' && prosaoIgru()) {
       this.scene.start('Tajna');
     } else if (id === 'ljestvica') {
-      this.scene.start('Ljestvica');
+      this.scene.start('Ljestvica', {});
     } else if (id === 'postavke') {
       this.scene.launch('Postavke', { iz: this.scene.key });
       this.scene.pause();

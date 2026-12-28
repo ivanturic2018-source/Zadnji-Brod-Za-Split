@@ -50,7 +50,7 @@
     ]
   },
   "sat": "210. pr. Kr.",
-  "uputa": "Ovdje vrijeme stoji mirno, kao i vojska.\nRazgovori ne koštaju ništa.",
+  "uputa": "Ovdje vrijeme stoji. Razgovori ne koštaju.",
   "dolazak": [
     { "tko": "mate", "tekst": "Ove su zidine maloprije bile stare." },
     { "tko": null, "tekst": "(Sad nisu. Boja je još mokra. Na mobitelu piše: 210. prije Krista. Signala nema, ali punjač navodno stiže.)" },
@@ -164,6 +164,6 @@
       { "tko": "hua", "tekst": "Ostalo mi je pet lijevih ruku. Ako znaš koga, neka se javi." }
     ],
     "uputa": "Vrati se za lampionom",
-    "obavijest": "Lampion te čeka kod vrata,\nna početku dvora."
+    "obavijest": "Lampion te čeka kod vrata."
   }
 }

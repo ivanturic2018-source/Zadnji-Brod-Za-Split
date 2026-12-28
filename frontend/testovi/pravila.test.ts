@@ -27,7 +27,7 @@ describe('početak', () => {
 
 describe('valuta', () => {
   it('jen u Japanu, juan u Kini, a na kraju hongkonški dolar', () => {
-    expect(karta.ruta.map(({ mjesto }) => valutaU(mjesto))).toEqual([...Array(6).fill('¥'), ...Array(6).fill('juan'), 'HK$']);
+    expect(karta.ruta.map(({ mjesto }) => valutaU(mjesto))).toEqual([...Array(6).fill('¥'), ...Array(6).fill('元'), 'HK$']);
   });
 });
 

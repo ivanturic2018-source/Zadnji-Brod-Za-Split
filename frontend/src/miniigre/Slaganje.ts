@@ -17,7 +17,7 @@ import { MiniIgra } from './MiniIgra';
 const boja = (hex: string) => Phaser.Display.Color.HexStringToColor(hex).color;
 /** Sredina poda; lijevo od njega visi svitak. */
 const SREDINA = 192;
-const SVITAK_X = 6;
+const SVITAK_X = 13;
 const SVITAK_Y = 34;
 /** Dno ratnika na svitku; dijelovi su isti kao pravi, samo što nitko ne pada. */
 const NALOG = { x: SVITAK_X + SVITAK.sirina / 2, y: SVITAK_Y + 84 };
@@ -84,6 +84,7 @@ export class Slaganje extends MiniIgra<'slaganje'> {
     this.podloge = this.add.graphics().setDepth(DUBINA.oznake);
     const natpis = () => napisi(this, 0, 17, '', OSNOVNE.krema).setDepth(DUBINA.oznake);
     [this.natpisVrijeme, this.natpisRatnik] = [natpis(), natpis()];
+    this.add.image(0, 15, 'okvir-dvor').setOrigin(0).setDepth(DUBINA.oznake - 1);
     this.napisiNalog();
     this.prikazi(0);
   }
@@ -207,10 +208,10 @@ export class Slaganje extends MiniIgra<'slaganje'> {
         this.okvir.fillRect(sx > 0 ? ux : ux - 5, uy, 6, 1).fillRect(ux, sy > 0 ? uy : uy - 5, 1, 6);
       }
     }
-    this.natpisVrijeme.setText(this.jos(Math.max(0, trajanje - pravila.vrijeme))).setX(8);
+    this.natpisVrijeme.setText(this.jos(Math.max(0, trajanje - pravila.vrijeme))).setX(20);
     this.natpisRatnik.setText(popuni(natpisi.ratnik, { broj: Math.min(pravila.slozeno + 1, pravila.ukupno), ukupno: pravila.ukupno })).setTint(boja(OSNOVNE.zlatna));
     // Odmah uz vrijeme, da ne prekrije dijelove koji vire sa skele.
-    this.natpisRatnik.x = this.natpisVrijeme.width + 20;
+    this.natpisRatnik.x = this.natpisVrijeme.width + 32;
     this.podloge.clear().fillStyle(boja(OSNOVNE.plocaTamna), 0.85);
     for (const { x: od, width } of [this.natpisVrijeme, this.natpisRatnik]) this.podloge.fillRect(od - 4, 18, width + 8, 12);
   }

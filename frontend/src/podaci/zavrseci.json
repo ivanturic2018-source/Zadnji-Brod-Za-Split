@@ -205,43 +205,43 @@
               {
                 "slika": "natpis-riva",
                 "x": 85,
-                "y": 112
+                "y": 146
               },
               {
                 "slika": "cilj-riva",
                 "x": 210,
-                "y": 158
+                "y": 150
               }
             ],
             "mate": {
               "x": 124,
-              "y": 160
+              "y": 150
             },
             "jozo": {
               "x": 146,
-              "y": 162
+              "y": 152
             },
             "bezKulena": true,
             "glumci": [
               {
                 "lik": "kata",
                 "x": 50,
-                "y": 160
+                "y": 150
               },
               {
                 "lik": "mama",
                 "x": 74,
-                "y": 160
+                "y": 150
               },
               {
                 "lik": "stipe",
                 "x": 98,
-                "y": 160
+                "y": 150
               },
               {
                 "lik": "sato",
                 "x": 290,
-                "y": 160,
+                "y": 150,
                 "lijevo": true
               }
             ]
@@ -271,7 +271,7 @@
               "klizi": {
                 "slika": "kulen-kotaci",
                 "x": 204,
-                "y": 172,
+                "y": 161,
                 "od": -64,
                 "trajanje": 8500,
                 "zvuk": "kotrljanje"

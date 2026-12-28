@@ -95,9 +95,10 @@ export function nacrtajCavao(p: Platno, kadar: number): void {
 
 /* ---------- Riva ---------- */
 
-/** Natpis dobrodošlice između dviju palmi. */
+/** Natpis dobrodošlice na dva stupa ukopana u Rivu. */
 export function nacrtajNatpisRive(p: Platno): void {
-  p.r(0, 0, 2, 30, O).r(148, 0, 2, 30, O).r(0, 2, 150, 17, O).r(1, 3, 148, 15, BIJELA).r(1, 3, 148, 2, '#e8392f').r(1, 16, 148, 2, '#27407a').tekst('DOBRO DOŠAO, KULENE!', 24, 5, '#27407a');
+  for (const x of [0, 146]) p.r(x, 0, 4, 60, O).r(x + 1, 1, 2, 58, '#c9a06a').r(x + 1, 1, 1, 58, '#e8c48a').r(x - 2, 57, 8, 5, O).r(x - 1, 58, 6, 3, '#9a96a4');
+  p.r(0, 2, 150, 17, O).r(1, 3, 148, 15, BIJELA).r(1, 3, 148, 2, '#e8392f').r(1, 16, 148, 2, '#27407a').tekst('DOBRO DOŠAO, KULENE!', 24, 5, '#27407a');
 }
 
 export function nacrtajStolRiva(p: Platno): void {

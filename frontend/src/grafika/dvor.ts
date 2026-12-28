@@ -307,6 +307,29 @@ export function nacrtajSkele(p: Platno, skela: number, pod: number): void {
   for (let i = 0; i < 90; i++) p.r(rnd() * 318, pod + 4 + rnd() * 20, 2 + rnd() * 6, 1, rnd() < 0.5 ? '#bc8e68' : '#8a6048');
 }
 
+/** Okvir cijelog tajnog levela: crveni lak, zlatni meandar i žad u kutovima. */
+export const OKVIR_DVORA = { sirina: 320, visina: 165, rub: 9 };
+export function nacrtajOkvir(p: Platno): void {
+  const { sirina: w, visina: h, rub: r } = OKVIR_DVORA;
+  for (const [x, y, sx, sy] of [[0, 0, w, r], [0, h - r, w, r], [0, 0, r, h], [w - r, 0, r, h]] as const) p.r(x, y, sx, sy, CRVENA.osnovna);
+  // Vanjski i unutarnji zlatni rub, pa tamna crta prema slici
+  for (const [d, boja] of [[0, O], [1, ZLATO.osnovno], [r - 2, ZLATO.svijetlo], [r - 1, O]] as const) p.r(d, d, w - 2 * d, 1, boja).r(d, h - 1 - d, w - 2 * d, 1, boja).r(d, d, 1, h - 2 * d, boja).r(w - 1 - d, d, 1, h - 2 * d, boja);
+  p.r(2, 2, w - 4, 1, CRVENA.svijetla).r(2, 2, 1, h - 4, CRVENA.svijetla);
+  // Meandar: isti zavoj, okrenut prema gore pa prema dolje
+  const zavoj = (x: number, y: number, dolje: boolean) => {
+    const red = (k: number) => y + (dolje ? 3 - k : k);
+    p.r(x, red(0), 6, 1, ZLATO.osnovno).r(x + 5, y, 1, 4, ZLATO.osnovno).r(x + 2, red(3), 4, 1, ZLATO.osnovno).r(x + 2, red(2), 1, 1, ZLATO.osnovno);
+  };
+  for (let x = 26, i = 0; x < w - 30; x += 8, i++) for (const y of [3, h - 7]) zavoj(x, y, i % 2 === 1);
+  for (let y = 26, i = 0; y < h - 28; y += 8, i++) for (const x of [2, w - 8]) p.r(x + 1, y, 4, 1, ZLATO.osnovno).r(x + (i % 2 ? 1 : 4), y, 1, 5, ZLATO.osnovno).r(x + 2, y + 4, 2, 1, ZLATO.osnovno);
+  // Kutovi: zlatna ploča sa žadom i dva oblaka uz nju
+  for (const [x, y, dx, dy] of [[0, 0, 1, 1], [w - 1, 0, -1, 1], [0, h - 1, 1, -1], [w - 1, h - 1, -1, -1]] as const) {
+    const [cx, cy] = [x + dx * 7, y + dy * 7];
+    for (const [ox, oy] of [[x + dx * 18, y + dy * 5], [x + dx * 5, y + dy * 18]] as const) p.krug(ox, oy, 4, O).krug(ox, oy, 3, ZLATO.osnovno).krug(ox, oy, 1, CRVENA.tamna);
+    p.krug(cx, cy, 8, O).krug(cx, cy, 7, ZLATO.osnovno).krug(cx, cy, 5, ZLATO.tamno).krug(cx, cy, 4, '#4f9a88').krug(cx - 1, cy - 1, 2, '#8fdcc0').r(cx, cy, 1, 1, O);
+  }
+}
+
 /** Svitak na kojem je naslikan naručeni ratnik; (0, 0) je lijevi gornji kut. */
 export const SVITAK = { sirina: 58, visina: 104 };
 export function nacrtajSvitak(p: Platno): void {
